@@ -1,0 +1,1001 @@
+order_id,customer_id,brand,product_name,category,processor,ram,storage,screen_size,os,original_price,discount_percent,final_price,quantity,total_amount,payment_method,city,order_date,order_status,rating
+ORD0001,CUST0112,HP,HP Gaming Ryzen,Gaming,AMD Ryzen 5,8GB,512GB SSD,14.0,Windows 11,154737.93,20,123790.34,1,123790.34,Debit Card,Mumbai,2022-07-19,Returned,2.6
+ORD0002,CUST0111,Apple,Apple Workstation M1,Workstation,Apple M1,8GB,1TB HDD,17.3,macOS,217603.18,0,217603.18,1,217603.18,UPI,Delhi,2023-07-23,Delivered,3.2
+ORD0003,CUST0322,MSI,MSI Gaming Ryzen,Gaming,AMD Ryzen 7,16GB,2TB HDD,15.6,Windows 11,162162.45,20,129729.96,1,129729.96,EMI,Pune,2024-02-13,Returned,3.2
+ORD0004,CUST0182,Apple,Apple Gaming i3,Gaming,Intel i3,8GB,1TB SSD,13.3,Windows 10,181307.71,15,154111.55,2,308223.1,Debit Card,Hyderabad,2023-11-15,Delivered,2.9
+ORD0005,CUST0394,Lenovo,Lenovo Workstation i9,Workstation,Intel i9,8GB,1TB HDD,16.0,macOS,248218.97,25,186164.23,3,558492.69,Credit Card,Chennai,2024-04-18,Delivered,3.3
+ORD0006,CUST0127,Acer,Acer Budget Ryzen,Budget,AMD Ryzen 5,4GB,512GB SSD,17.3,macOS,26378.8,15,22421.98,2,44843.96,Cash on Delivery,Hyderabad,2022-08-21,Returned,3.2
+ORD0007,CUST0217,MSI,MSI Workstation M1,Workstation,Apple M1,16GB,512GB SSD,14.0,Linux,95454.6,0,95454.6,1,95454.6,EMI,Delhi,2022-11-05,Cancelled,4.5
+ORD0008,CUST0151,MSI,MSI Workstation M2,Workstation,Apple M2,64GB,1TB SSD,17.3,Windows 11,195648.18,0,195648.18,3,586944.54,Net Banking,Bangalore,2024-05-18,Cancelled,3.4
+ORD0009,CUST0251,Dell,Dell Ultrabook i7,Ultrabook,Intel i7,64GB,256GB SSD,15.6,Windows 10,65283.93,5,62019.73,3,186059.19,Credit Card,Delhi,2022-09-25,Processing,4.0
+ORD0010,CUST0485,Asus,Asus Business i3,Business,Intel i3,8GB,2TB HDD,13.3,Windows 11,98552.61,0,98552.61,3,295657.83,EMI,Bangalore,2022-03-25,Processing,4.1
+ORD0011,CUST0302,MSI,MSI Business i9,Business,Intel i9,16GB,1TB HDD,15.6,Linux,111969.13,15,95173.76,1,95173.76,EMI,Chennai,2022-04-08,Returned,3.3
+ORD0012,CUST0277,Apple,Apple Gaming i5,Gaming,Intel i5,4GB,512GB SSD,13.3,Windows 11,180348.96,0,180348.96,3,541046.88,Debit Card,Ahmedabad,2024-05-08,Shipped,3.7
+ORD0013,CUST0051,Samsung,Samsung Budget i9,Budget,Intel i9,4GB,256GB SSD,16.0,macOS,32707.36,15,27801.26,3,83403.78,Credit Card,Kolkata,2024-11-02,Processing,5.0
+ORD0014,CUST0439,HP,HP Business i9,Business,Intel i9,8GB,2TB HDD,16.0,Windows 10,73750.53,10,66375.48,2,132750.96,EMI,Delhi,2023-02-08,Delivered,4.5
+ORD0015,CUST0136,Dell,Dell Gaming i9,Gaming,Intel i9,8GB,1TB HDD,16.0,Linux,89924.62,15,76435.93,1,76435.93,Net Banking,Hyderabad,2022-07-06,Cancelled,5.0
+ORD0016,CUST0272,Samsung,Samsung Business i9,Business,Intel i9,16GB,512GB SSD,13.3,Windows 11,99838.04,0,99838.04,1,99838.04,Debit Card,Mumbai,2024-08-19,Returned,4.8
+ORD0017,CUST0215,HP,HP Business i5,Business,Intel i5,64GB,256GB SSD,14.0,Linux,49590.93,20,39672.74,1,39672.74,Cash on Delivery,Pune,2022-10-19,Processing,4.0
+ORD0018,CUST0038,Apple,Apple Ultrabook i9,Ultrabook,Intel i9,16GB,1TB HDD,14.0,macOS,95722.46,0,95722.46,1,95722.46,EMI,Chennai,2024-10-15,Returned,5.0
+ORD0019,CUST0342,Asus,Asus Business Ryzen,Business,AMD Ryzen 7,4GB,512GB SSD,15.6,macOS,52619.75,20,42095.8,3,126287.4,EMI,Hyderabad,2024-10-10,Delivered,3.8
+ORD0020,CUST0437,Lenovo,Lenovo Ultrabook i5,Ultrabook,Intel i5,4GB,512GB SSD + 1TB HDD,17.3,Windows 10,77234.82,20,61787.86,1,61787.86,UPI,Ahmedabad,2022-06-23,Processing,4.2
+ORD0021,CUST0219,Dell,Dell Gaming M1,Gaming,Apple M1,16GB,256GB SSD,13.3,macOS,167956.69,25,125967.52,2,251935.04,EMI,Mumbai,2023-12-06,Delivered,3.9
+ORD0022,CUST0128,HP,HP Business i3,Business,Intel i3,16GB,2TB HDD,17.3,Windows 10,74382.94,0,74382.94,2,148765.88,Cash on Delivery,Delhi,2023-01-12,Processing,3.0
+ORD0023,CUST0416,MSI,MSI Workstation i7,Workstation,Intel i7,8GB,512GB SSD,14.0,Linux,84213.68,25,63160.26,2,126320.52,Debit Card,Hyderabad,2024-07-26,Shipped,4.7
+ORD0024,CUST0143,HP,HP Budget i3,Budget,Intel i3,32GB,512GB SSD,14.0,Linux,30489.75,5,28965.26,1,28965.26,Credit Card,Hyderabad,2022-11-01,Processing,3.5
+ORD0025,CUST0403,MSI,MSI Workstation Ryzen,Workstation,AMD Ryzen 7,4GB,256GB SSD,15.6,Windows 10,178700.25,10,160830.23,1,160830.23,UPI,Kolkata,2023-10-04,Returned,3.4
+ORD0026,CUST0187,HP,HP Budget i9,Budget,Intel i9,16GB,256GB SSD,16.0,Windows 11,35597.61,20,28478.09,3,85434.27,Net Banking,Delhi,2024-12-24,Processing,4.2
+ORD0027,CUST0195,Acer,Acer Gaming Ryzen,Gaming,AMD Ryzen 5,64GB,1TB SSD,16.0,macOS,116336.05,10,104702.45,3,314107.35,Cash on Delivery,Bangalore,2023-04-05,Returned,4.2
+ORD0028,CUST0110,Asus,Asus Budget i3,Budget,Intel i3,16GB,1TB SSD,14.0,Linux,43572.76,20,34858.21,3,104574.63,EMI,Ahmedabad,2023-08-11,Shipped,3.6
+ORD0029,CUST0394,HP,HP Ultrabook Ryzen,Ultrabook,AMD Ryzen 7,4GB,512GB SSD,15.6,Windows 10,130656.29,5,124123.48,1,124123.48,Credit Card,Ahmedabad,2023-04-02,Cancelled,4.0
+ORD0030,CUST0026,Apple,Apple Budget M2,Budget,Apple M2,32GB,512GB SSD,14.0,Windows 11,46779.79,0,46779.79,2,93559.58,EMI,Chennai,2024-03-08,Delivered,3.8
+ORD0031,CUST0465,Samsung,Samsung Business M2,Business,Apple M2,64GB,2TB HDD,17.3,macOS,116003.17,15,98602.69,3,295808.07,EMI,Ahmedabad,2024-12-27,Shipped,3.6
+ORD0032,CUST0172,Samsung,Samsung Budget Ryzen,Budget,AMD Ryzen 5,8GB,512GB SSD + 1TB HDD,15.6,Linux,38802.45,10,34922.21,2,69844.42,UPI,Delhi,2023-12-03,Shipped,3.1
+ORD0033,CUST0216,Lenovo,Lenovo Business M1,Business,Apple M1,8GB,512GB SSD + 1TB HDD,14.0,Windows 11,73189.43,10,65870.49,3,197611.47,Net Banking,Mumbai,2022-07-15,Returned,3.0
+ORD0034,CUST0140,MSI,MSI Budget i3,Budget,Intel i3,16GB,1TB SSD,16.0,Linux,36146.62,25,27109.97,3,81329.91,Net Banking,Ahmedabad,2022-10-26,Delivered,3.7
+ORD0035,CUST0070,MSI,MSI Ultrabook M1,Ultrabook,Apple M1,8GB,1TB HDD,14.0,Windows 11,140692.89,20,112554.31,3,337662.93,Net Banking,Bangalore,2022-01-22,Delivered,4.1
+ORD0036,CUST0241,Asus,Asus Budget Ryzen,Budget,AMD Ryzen 7,8GB,1TB HDD,15.6,macOS,42836.89,15,36411.36,2,72822.72,Credit Card,Mumbai,2023-07-25,Processing,4.6
+ORD0037,CUST0112,Apple,Apple Gaming i3,Gaming,Intel i3,4GB,512GB SSD,14.0,Windows 11,146986.99,5,139637.64,1,139637.64,Net Banking,Hyderabad,2022-11-16,Processing,3.9
+ORD0038,CUST0304,Lenovo,Lenovo Workstation i5,Workstation,Intel i5,8GB,1TB SSD,13.3,Windows 11,237910.82,20,190328.66,3,570985.98,Cash on Delivery,Chennai,2024-07-13,Delivered,3.0
+ORD0039,CUST0422,Asus,Asus Workstation i5,Workstation,Intel i5,64GB,256GB SSD,15.6,Linux,192458.63,0,192458.63,3,577375.89,Net Banking,Delhi,2022-06-21,Cancelled,4.6
+ORD0040,CUST0166,Acer,Acer Budget i7,Budget,Intel i7,32GB,512GB SSD,17.3,macOS,38477.37,20,30781.9,2,61563.8,Debit Card,Delhi,2024-07-15,Processing,4.0
+ORD0041,CUST0175,Samsung,Samsung Business M2,Business,Apple M2,64GB,2TB HDD,16.0,macOS,42296.0,10,38066.4,1,38066.4,UPI,Hyderabad,2023-04-16,Returned,4.5
+ORD0042,CUST0406,Dell,Dell Workstation i9,Workstation,Intel i9,4GB,512GB SSD,16.0,Linux,174379.96,5,165660.96,3,496982.88,Credit Card,Delhi,2024-11-16,Processing,3.7
+ORD0043,CUST0360,Apple,Apple Budget i9,Budget,Intel i9,16GB,512GB SSD + 1TB HDD,17.3,macOS,34197.81,20,27358.25,2,54716.5,Net Banking,Hyderabad,2024-12-14,Processing,3.3
+ORD0044,CUST0269,Asus,Asus Business i5,Business,Intel i5,8GB,1TB SSD,13.3,Windows 10,55323.28,25,41492.46,2,82984.92,EMI,Hyderabad,2024-12-09,Delivered,4.9
+ORD0045,CUST0484,Apple,Apple Ultrabook i9,Ultrabook,Intel i9,16GB,512GB SSD,15.6,Windows 11,120801.85,5,114761.76,2,229523.52,Debit Card,Ahmedabad,2024-01-02,Delivered,3.2
+ORD0046,CUST0206,Dell,Dell Workstation Ryzen,Workstation,AMD Ryzen 5,32GB,1TB HDD,16.0,macOS,111341.82,0,111341.82,2,222683.64,Net Banking,Delhi,2022-08-28,Returned,4.6
+ORD0047,CUST0195,Dell,Dell Business i7,Business,Intel i7,64GB,1TB SSD,13.3,Windows 10,49476.12,15,42054.7,3,126164.1,Net Banking,Ahmedabad,2022-10-20,Processing,4.4
+ORD0048,CUST0039,MSI,MSI Ultrabook i3,Ultrabook,Intel i3,64GB,512GB SSD + 1TB HDD,13.3,Windows 10,112551.5,10,101296.35,3,303889.05,Debit Card,Mumbai,2022-03-03,Cancelled,2.9
+ORD0049,CUST0404,Samsung,Samsung Workstation M2,Workstation,Apple M2,16GB,256GB SSD,14.0,macOS,200182.49,25,150136.87,2,300273.74,Cash on Delivery,Chennai,2022-11-03,Cancelled,4.8
+ORD0050,CUST0240,HP,HP Workstation i9,Workstation,Intel i9,8GB,1TB SSD,14.0,Windows 11,90138.47,10,81124.62,3,243373.86,Cash on Delivery,Hyderabad,2023-10-24,Cancelled,3.6
+ORD0051,CUST0493,Asus,Asus Workstation M2,Workstation,Apple M2,32GB,256GB SSD,17.3,Windows 11,231201.89,25,173401.42,2,346802.84,Cash on Delivery,Mumbai,2022-05-20,Processing,2.7
+ORD0052,CUST0210,Dell,Dell Business M2,Business,Apple M2,64GB,512GB SSD + 1TB HDD,16.0,macOS,54519.13,20,43615.3,2,87230.6,UPI,Pune,2022-08-21,Delivered,3.7
+ORD0053,CUST0423,Lenovo,Lenovo Ultrabook M1,Ultrabook,Apple M1,32GB,1TB SSD,16.0,Windows 11,95482.59,10,85934.33,2,171868.66,Credit Card,Ahmedabad,2023-02-11,Cancelled,4.7
+ORD0054,CUST0015,Dell,Dell Business Ryzen,Business,AMD Ryzen 7,64GB,1TB HDD,16.0,Windows 11,56284.66,20,45027.73,1,45027.73,Cash on Delivery,Chennai,2024-08-10,Shipped,3.7
+ORD0055,CUST0367,Asus,Asus Workstation i3,Workstation,Intel i3,64GB,1TB HDD,13.3,Windows 10,248683.71,0,248683.71,2,497367.42,UPI,Hyderabad,2022-11-04,Cancelled,3.7
+ORD0056,CUST0405,Samsung,Samsung Budget i9,Budget,Intel i9,32GB,2TB HDD,14.0,Linux,25718.31,20,20574.65,3,61723.95,Net Banking,Pune,2022-03-24,Returned,3.2
+ORD0057,CUST0279,Asus,Asus Gaming Ryzen,Gaming,AMD Ryzen 5,16GB,2TB HDD,17.3,Linux,181136.48,15,153966.01,3,461898.03,Net Banking,Ahmedabad,2023-06-16,Processing,3.9
+ORD0058,CUST0254,Apple,Apple Business M1,Business,Apple M1,8GB,1TB HDD,13.3,macOS,99576.41,25,74682.31,2,149364.62,Credit Card,Bangalore,2024-11-13,Returned,5.0
+ORD0059,CUST0136,Acer,Acer Gaming M2,Gaming,Apple M2,4GB,2TB HDD,16.0,Windows 11,161142.14,15,136970.82,3,410912.46,UPI,Kolkata,2023-02-05,Delivered,4.5
+ORD0060,CUST0223,Acer,Acer Workstation M1,Workstation,Apple M1,16GB,512GB SSD + 1TB HDD,16.0,Windows 11,184968.11,5,175719.7,3,527159.1,Credit Card,Delhi,2022-05-22,Cancelled,4.4
+ORD0061,CUST0406,Lenovo,Lenovo Ultrabook i3,Ultrabook,Intel i3,4GB,1TB SSD,13.3,macOS,85846.33,15,72969.38,1,72969.38,Debit Card,Bangalore,2023-09-08,Shipped,3.9
+ORD0062,CUST0342,HP,HP Workstation M1,Workstation,Apple M1,64GB,512GB SSD + 1TB HDD,14.0,Linux,235180.93,5,223421.88,1,223421.88,Credit Card,Ahmedabad,2023-11-15,Processing,3.6
+ORD0063,CUST0196,Lenovo,Lenovo Gaming M2,Gaming,Apple M2,16GB,2TB HDD,15.6,Linux,156643.89,15,133147.31,2,266294.62,EMI,Pune,2023-07-07,Returned,2.8
+ORD0064,CUST0181,Asus,Asus Ultrabook i3,Ultrabook,Intel i3,32GB,1TB SSD,13.3,Windows 11,141061.7,25,105796.28,2,211592.56,Debit Card,Chennai,2022-05-27,Returned,4.0
+ORD0065,CUST0090,Asus,Asus Business i5,Business,Intel i5,4GB,1TB SSD,16.0,Windows 11,86365.9,25,64774.42,1,64774.42,Debit Card,Bangalore,2023-05-03,Returned,4.4
+ORD0066,CUST0116,Acer,Acer Workstation Ryzen,Workstation,AMD Ryzen 5,8GB,1TB SSD,16.0,macOS,206915.09,10,186223.58,1,186223.58,Cash on Delivery,Kolkata,2022-02-15,Returned,4.4
+ORD0067,CUST0327,Acer,Acer Gaming M1,Gaming,Apple M1,4GB,1TB SSD,17.3,Windows 11,123670.04,25,92752.53,3,278257.59,UPI,Delhi,2024-05-22,Shipped,3.5
+ORD0068,CUST0020,Samsung,Samsung Gaming Ryzen,Gaming,AMD Ryzen 7,64GB,512GB SSD,13.3,Linux,187314.27,10,168582.84,3,505748.52,UPI,Ahmedabad,2022-02-14,Delivered,2.6
+ORD0069,CUST0316,HP,HP Business i7,Business,Intel i7,32GB,1TB HDD,15.6,Linux,86987.23,25,65240.42,1,65240.42,Net Banking,Hyderabad,2022-11-14,Delivered,4.6
+ORD0070,CUST0098,Acer,Acer Business M2,Business,Apple M2,32GB,512GB SSD,15.6,Windows 11,118474.22,10,106626.8,3,319880.4,Credit Card,Ahmedabad,2022-06-21,Delivered,3.5
+ORD0071,CUST0417,Apple,Apple Workstation i3,Workstation,Intel i3,4GB,1TB SSD,14.0,Windows 10,213786.28,5,203096.97,1,203096.97,Debit Card,Pune,2022-09-27,Shipped,4.0
+ORD0072,CUST0009,Dell,Dell Ultrabook i7,Ultrabook,Intel i7,8GB,2TB HDD,15.6,Windows 10,60992.63,0,60992.63,1,60992.63,Debit Card,Hyderabad,2022-06-01,Delivered,4.0
+ORD0073,CUST0402,Lenovo,Lenovo Budget i5,Budget,Intel i5,4GB,1TB HDD,16.0,macOS,35397.14,0,35397.14,2,70794.28,Cash on Delivery,Hyderabad,2024-04-17,Cancelled,2.6
+ORD0074,CUST0065,Dell,Dell Gaming M2,Gaming,Apple M2,32GB,1TB HDD,13.3,Linux,159736.18,15,135775.75,1,135775.75,UPI,Pune,2024-06-03,Cancelled,2.9
+ORD0075,CUST0049,Asus,Asus Budget M1,Budget,Apple M1,4GB,512GB SSD + 1TB HDD,13.3,Windows 10,32902.1,5,31256.99,2,62513.98,UPI,Kolkata,2023-08-11,Processing,3.5
+ORD0076,CUST0301,Asus,Asus Ultrabook i7,Ultrabook,Intel i7,32GB,256GB SSD,13.3,Windows 11,59323.01,0,59323.01,3,177969.03,EMI,Pune,2022-06-24,Delivered,3.9
+ORD0077,CUST0434,MSI,MSI Ultrabook M1,Ultrabook,Apple M1,4GB,1TB SSD,17.3,macOS,85164.62,20,68131.7,3,204395.1,Credit Card,Pune,2024-03-07,Returned,3.7
+ORD0078,CUST0391,Acer,Acer Gaming Ryzen,Gaming,AMD Ryzen 5,64GB,512GB SSD,16.0,Windows 11,145259.29,25,108944.47,3,326833.41,UPI,Pune,2022-01-09,Processing,3.2
+ORD0079,CUST0215,Dell,Dell Business i7,Business,Intel i7,64GB,512GB SSD + 1TB HDD,16.0,Windows 11,51349.97,25,38512.48,1,38512.48,Net Banking,Pune,2024-12-03,Shipped,3.0
+ORD0080,CUST0218,Acer,Acer Ultrabook Ryzen,Ultrabook,AMD Ryzen 7,64GB,2TB HDD,13.3,Windows 11,65557.99,20,52446.39,1,52446.39,Net Banking,Ahmedabad,2023-02-22,Cancelled,3.6
+ORD0081,CUST0203,Asus,Asus Business i5,Business,Intel i5,16GB,1TB HDD,13.3,macOS,94257.43,20,75405.94,2,150811.88,EMI,Mumbai,2023-11-17,Delivered,2.6
+ORD0082,CUST0361,Apple,Apple Ultrabook i9,Ultrabook,Intel i9,8GB,1TB SSD,15.6,macOS,61998.43,15,52698.67,3,158096.01,Debit Card,Pune,2022-03-14,Delivered,3.5
+ORD0083,CUST0208,MSI,MSI Gaming M1,Gaming,Apple M1,4GB,1TB HDD,13.3,macOS,140606.28,20,112485.02,2,224970.04,Credit Card,Pune,2023-11-23,Shipped,3.2
+ORD0084,CUST0171,Samsung,Samsung Ultrabook i5,Ultrabook,Intel i5,32GB,256GB SSD,14.0,Linux,108887.13,20,87109.7,1,87109.7,Debit Card,Delhi,2024-05-13,Returned,3.3
+ORD0085,CUST0336,HP,HP Workstation i9,Workstation,Intel i9,16GB,1TB SSD,14.0,Windows 10,97476.77,10,87729.09,1,87729.09,Credit Card,Bangalore,2022-10-06,Cancelled,4.4
+ORD0086,CUST0324,Samsung,Samsung Workstation M2,Workstation,Apple M2,64GB,512GB SSD + 1TB HDD,17.3,macOS,226921.97,25,170191.48,2,340382.96,UPI,Hyderabad,2022-08-05,Returned,3.7
+ORD0087,CUST0197,Dell,Dell Ultrabook i5,Ultrabook,Intel i5,16GB,1TB HDD,16.0,Windows 11,55689.01,10,50120.11,1,50120.11,Net Banking,Mumbai,2024-02-21,Cancelled,4.0
+ORD0088,CUST0127,Apple,Apple Ultrabook M2,Ultrabook,Apple M2,64GB,512GB SSD,13.3,Linux,60350.19,10,54315.17,3,162945.51,Cash on Delivery,Ahmedabad,2024-09-03,Cancelled,2.9
+ORD0089,CUST0286,Lenovo,Lenovo Ultrabook Ryzen,Ultrabook,AMD Ryzen 7,16GB,1TB HDD,16.0,macOS,117889.77,0,117889.77,3,353669.31,Cash on Delivery,Kolkata,2022-06-21,Processing,3.3
+ORD0090,CUST0363,Asus,Asus Workstation i7,Workstation,Intel i7,16GB,256GB SSD,17.3,Windows 10,235846.9,10,212262.21,3,636786.63,Credit Card,Hyderabad,2023-11-23,Returned,2.8
+ORD0091,CUST0071,MSI,MSI Ultrabook i7,Ultrabook,Intel i7,64GB,256GB SSD,16.0,macOS,51823.05,10,46640.75,1,46640.75,Debit Card,Delhi,2023-06-07,Processing,3.0
+ORD0092,CUST0023,HP,HP Workstation i3,Workstation,Intel i3,16GB,2TB HDD,14.0,Linux,106222.97,5,100911.82,3,302735.46,Net Banking,Pune,2022-10-25,Shipped,4.3
+ORD0093,CUST0237,Samsung,Samsung Workstation Ryzen,Workstation,AMD Ryzen 5,32GB,512GB SSD,17.3,Windows 10,132609.54,15,112718.11,1,112718.11,UPI,Kolkata,2024-11-12,Returned,5.0
+ORD0094,CUST0146,MSI,MSI Business i9,Business,Intel i9,64GB,512GB SSD,15.6,Windows 11,91294.32,10,82164.89,3,246494.67,Credit Card,Bangalore,2024-12-04,Processing,4.6
+ORD0095,CUST0198,Samsung,Samsung Workstation i7,Workstation,Intel i7,32GB,256GB SSD,14.0,Linux,230387.06,0,230387.06,2,460774.12,Credit Card,Pune,2024-07-02,Shipped,3.4
+ORD0096,CUST0316,Dell,Dell Ultrabook i5,Ultrabook,Intel i5,16GB,512GB SSD,14.0,Windows 11,78687.94,15,66884.75,3,200654.25,Credit Card,Delhi,2024-03-27,Delivered,3.7
+ORD0097,CUST0328,Asus,Asus Business i7,Business,Intel i7,64GB,512GB SSD + 1TB HDD,17.3,Linux,48894.95,10,44005.46,1,44005.46,EMI,Ahmedabad,2022-02-10,Delivered,3.1
+ORD0098,CUST0341,HP,HP Budget i3,Budget,Intel i3,64GB,2TB HDD,14.0,Windows 10,28738.16,0,28738.16,3,86214.48,Cash on Delivery,Delhi,2024-04-12,Returned,3.5
+ORD0099,CUST0376,Acer,Acer Gaming i3,Gaming,Intel i3,32GB,1TB HDD,13.3,Linux,197345.52,10,177610.97,3,532832.91,Cash on Delivery,Delhi,2022-06-01,Returned,3.4
+ORD0100,CUST0070,Acer,Acer Business i3,Business,Intel i3,16GB,2TB HDD,15.6,Windows 10,106430.69,25,79823.02,2,159646.04,Credit Card,Ahmedabad,2024-08-23,Delivered,3.0
+ORD0101,CUST0183,Asus,Asus Business i3,Business,Intel i3,8GB,256GB SSD,15.6,macOS,81230.69,20,64984.55,2,129969.1,Credit Card,Pune,2024-01-09,Processing,3.0
+ORD0102,CUST0266,HP,HP Ultrabook M1,Ultrabook,Apple M1,32GB,512GB SSD + 1TB HDD,16.0,Linux,83903.66,5,79708.48,2,159416.96,UPI,Delhi,2023-08-23,Cancelled,4.8
+ORD0103,CUST0086,HP,HP Budget i7,Budget,Intel i7,64GB,1TB SSD,15.6,Windows 11,22402.07,25,16801.55,2,33603.1,Cash on Delivery,Ahmedabad,2024-08-10,Processing,4.3
+ORD0104,CUST0488,Samsung,Samsung Gaming Ryzen,Gaming,AMD Ryzen 7,64GB,1TB HDD,15.6,Windows 11,70505.76,25,52879.32,2,105758.64,Credit Card,Bangalore,2024-09-12,Returned,4.2
+ORD0105,CUST0190,Samsung,Samsung Gaming i7,Gaming,Intel i7,4GB,512GB SSD,15.6,macOS,113599.62,20,90879.7,1,90879.7,UPI,Ahmedabad,2024-03-20,Delivered,3.6
+ORD0106,CUST0288,Lenovo,Lenovo Workstation Ryzen,Workstation,AMD Ryzen 7,32GB,1TB SSD,15.6,Windows 10,243288.41,0,243288.41,3,729865.23,Credit Card,Hyderabad,2024-08-06,Processing,3.5
+ORD0107,CUST0496,Samsung,Samsung Business Ryzen,Business,AMD Ryzen 5,32GB,512GB SSD,13.3,Windows 10,108226.1,15,91992.18,1,91992.18,UPI,Pune,2022-08-23,Delivered,4.5
+ORD0108,CUST0294,Asus,Asus Ultrabook i7,Ultrabook,Intel i7,8GB,1TB SSD,17.3,Windows 10,62136.25,5,59029.44,1,59029.44,UPI,Ahmedabad,2022-08-08,Returned,3.4
+ORD0109,CUST0231,Lenovo,Lenovo Workstation i5,Workstation,Intel i5,4GB,1TB SSD,16.0,Linux,169368.26,15,143963.02,3,431889.06,Net Banking,Pune,2023-03-03,Shipped,4.1
+ORD0110,CUST0266,Lenovo,Lenovo Business M1,Business,Apple M1,64GB,256GB SSD,13.3,Windows 10,64329.96,5,61113.46,2,122226.92,UPI,Delhi,2023-04-23,Processing,4.9
+ORD0111,CUST0369,Apple,Apple Workstation Ryzen,Workstation,AMD Ryzen 5,8GB,512GB SSD + 1TB HDD,15.6,Windows 11,165437.43,5,157165.56,3,471496.68,EMI,Pune,2022-03-19,Returned,4.1
+ORD0112,CUST0322,Dell,Dell Gaming i5,Gaming,Intel i5,4GB,512GB SSD + 1TB HDD,17.3,macOS,151158.2,20,120926.56,2,241853.12,EMI,Hyderabad,2022-11-20,Processing,3.7
+ORD0113,CUST0161,Samsung,Samsung Business M1,Business,Apple M1,16GB,1TB HDD,13.3,Windows 11,52646.44,15,44749.47,2,89498.94,Cash on Delivery,Pune,2023-04-15,Processing,4.0
+ORD0114,CUST0149,MSI,MSI Business Ryzen,Business,AMD Ryzen 7,64GB,2TB HDD,13.3,macOS,59339.03,0,59339.03,2,118678.06,Net Banking,Kolkata,2022-04-15,Shipped,2.7
+ORD0115,CUST0495,Lenovo,Lenovo Ultrabook Ryzen,Ultrabook,AMD Ryzen 7,8GB,512GB SSD,16.0,Linux,99875.97,10,89888.37,2,179776.74,Debit Card,Chennai,2023-02-01,Returned,3.8
+ORD0116,CUST0392,Acer,Acer Gaming i3,Gaming,Intel i3,16GB,1TB HDD,17.3,Linux,100004.77,0,100004.77,1,100004.77,Net Banking,Pune,2023-03-14,Delivered,4.3
+ORD0117,CUST0066,MSI,MSI Gaming i9,Gaming,Intel i9,16GB,2TB HDD,15.6,Windows 11,114088.84,15,96975.51,3,290926.53,Credit Card,Kolkata,2024-10-09,Processing,4.0
+ORD0118,CUST0266,Acer,Acer Workstation Ryzen,Workstation,AMD Ryzen 7,8GB,512GB SSD,17.3,Linux,165013.24,0,165013.24,1,165013.24,Net Banking,Bangalore,2023-12-05,Returned,4.5
+ORD0119,CUST0244,Lenovo,Lenovo Ultrabook Ryzen,Ultrabook,AMD Ryzen 7,8GB,1TB HDD,17.3,macOS,109372.47,20,87497.98,3,262493.94,Credit Card,Pune,2024-08-18,Processing,3.9
+ORD0120,CUST0088,HP,HP Budget Ryzen,Budget,AMD Ryzen 5,4GB,2TB HDD,16.0,macOS,49012.12,20,39209.7,3,117629.1,EMI,Kolkata,2022-12-08,Shipped,4.0
+ORD0121,CUST0472,Apple,Apple Gaming i5,Gaming,Intel i5,8GB,256GB SSD,16.0,macOS,118629.24,15,100834.85,3,302504.55,Net Banking,Mumbai,2024-07-07,Shipped,4.4
+ORD0122,CUST0445,Apple,Apple Workstation Ryzen,Workstation,AMD Ryzen 7,32GB,2TB HDD,16.0,macOS,242636.53,15,206241.05,3,618723.15,Cash on Delivery,Hyderabad,2023-09-11,Returned,4.2
+ORD0123,CUST0163,Samsung,Samsung Business i9,Business,Intel i9,16GB,2TB HDD,15.6,Windows 10,115318.84,10,103786.96,2,207573.92,Net Banking,Pune,2024-04-23,Returned,4.3
+ORD0124,CUST0490,Asus,Asus Ultrabook i5,Ultrabook,Intel i5,64GB,512GB SSD + 1TB HDD,17.3,Linux,139576.05,15,118639.64,2,237279.28,Cash on Delivery,Delhi,2023-03-25,Processing,2.6
+ORD0125,CUST0123,Samsung,Samsung Ultrabook M2,Ultrabook,Apple M2,8GB,512GB SSD,17.3,macOS,143302.39,25,107476.79,2,214953.58,Debit Card,Mumbai,2024-02-05,Returned,4.4
+ORD0126,CUST0451,Apple,Apple Business i3,Business,Intel i3,4GB,1TB HDD,15.6,Linux,48043.59,5,45641.41,1,45641.41,Net Banking,Ahmedabad,2023-03-18,Shipped,4.1
+ORD0127,CUST0019,Asus,Asus Ultrabook Ryzen,Ultrabook,AMD Ryzen 5,4GB,256GB SSD,17.3,Windows 10,103515.23,25,77636.42,1,77636.42,Net Banking,Ahmedabad,2022-07-06,Shipped,4.8
+ORD0128,CUST0456,Asus,Asus Gaming i3,Gaming,Intel i3,16GB,2TB HDD,17.3,Windows 11,189983.68,10,170985.31,2,341970.62,Debit Card,Ahmedabad,2024-11-15,Processing,3.8
+ORD0129,CUST0099,Apple,Apple Gaming Ryzen,Gaming,AMD Ryzen 7,8GB,512GB SSD + 1TB HDD,16.0,macOS,160603.74,0,160603.74,3,481811.22,Debit Card,Kolkata,2024-05-11,Cancelled,4.2
+ORD0130,CUST0137,Acer,Acer Gaming M1,Gaming,Apple M1,4GB,512GB SSD,14.0,Linux,105304.23,5,100039.02,1,100039.02,UPI,Hyderabad,2022-07-09,Returned,3.6
+ORD0131,CUST0328,Dell,Dell Ultrabook Ryzen,Ultrabook,AMD Ryzen 7,8GB,256GB SSD,13.3,Linux,80680.63,15,68578.54,3,205735.62,UPI,Pune,2023-12-17,Returned,4.2
+ORD0132,CUST0391,Apple,Apple Business i7,Business,Intel i7,32GB,512GB SSD,16.0,macOS,73267.65,20,58614.12,2,117228.24,Debit Card,Delhi,2024-09-25,Returned,4.6
+ORD0133,CUST0438,Samsung,Samsung Workstation Ryzen,Workstation,AMD Ryzen 7,4GB,2TB HDD,13.3,Windows 11,220891.59,20,176713.27,1,176713.27,EMI,Ahmedabad,2022-09-19,Delivered,2.9
+ORD0134,CUST0345,Apple,Apple Workstation M2,Workstation,Apple M2,4GB,2TB HDD,16.0,Windows 11,157083.49,20,125666.79,2,251333.58,UPI,Mumbai,2022-10-15,Cancelled,3.9
+ORD0135,CUST0210,Asus,Asus Gaming i9,Gaming,Intel i9,64GB,256GB SSD,13.3,Linux,108234.04,0,108234.04,3,324702.12,Debit Card,Bangalore,2023-02-02,Cancelled,2.6
+ORD0136,CUST0373,Acer,Acer Budget M2,Budget,Apple M2,32GB,1TB HDD,13.3,Windows 10,39606.02,10,35645.42,1,35645.42,Debit Card,Mumbai,2023-09-06,Delivered,3.8
+ORD0137,CUST0339,Asus,Asus Budget M1,Budget,Apple M1,64GB,1TB HDD,14.0,Windows 10,33818.76,5,32127.82,2,64255.64,Net Banking,Mumbai,2022-12-07,Shipped,2.6
+ORD0138,CUST0443,Apple,Apple Gaming i5,Gaming,Intel i5,64GB,256GB SSD,16.0,Windows 11,94262.78,0,94262.78,2,188525.56,Credit Card,Bangalore,2024-04-15,Returned,3.0
+ORD0139,CUST0032,Asus,Asus Business Ryzen,Business,AMD Ryzen 7,64GB,2TB HDD,15.6,Windows 10,64141.15,5,60934.09,3,182802.27,EMI,Bangalore,2023-04-17,Cancelled,3.3
+ORD0140,CUST0116,Samsung,Samsung Gaming Ryzen,Gaming,AMD Ryzen 7,32GB,2TB HDD,15.6,Linux,117156.28,10,105440.65,2,210881.3,UPI,Bangalore,2023-09-06,Cancelled,3.1
+ORD0141,CUST0434,Dell,Dell Workstation M1,Workstation,Apple M1,32GB,2TB HDD,17.3,Windows 10,146031.24,10,131428.12,1,131428.12,UPI,Delhi,2022-11-11,Returned,4.8
+ORD0142,CUST0107,Apple,Apple Gaming Ryzen,Gaming,AMD Ryzen 5,32GB,512GB SSD + 1TB HDD,17.3,Windows 11,182306.86,5,173191.52,3,519574.56,UPI,Hyderabad,2024-11-24,Delivered,3.0
+ORD0143,CUST0333,Apple,Apple Business i5,Business,Intel i5,32GB,512GB SSD,17.3,Windows 10,71730.56,5,68144.03,3,204432.09,UPI,Hyderabad,2023-05-11,Processing,3.7
+ORD0144,CUST0380,Acer,Acer Workstation M2,Workstation,Apple M2,32GB,256GB SSD,16.0,macOS,235436.18,10,211892.56,2,423785.12,Debit Card,Mumbai,2024-01-14,Processing,4.7
+ORD0145,CUST0391,MSI,MSI Ultrabook i7,Ultrabook,Intel i7,8GB,1TB SSD,14.0,Linux,106978.95,5,101630.0,2,203260.0,Net Banking,Ahmedabad,2024-11-18,Cancelled,3.3
+ORD0146,CUST0039,Lenovo,Lenovo Ultrabook i7,Ultrabook,Intel i7,8GB,512GB SSD + 1TB HDD,17.3,Linux,68404.78,20,54723.82,3,164171.46,Cash on Delivery,Mumbai,2022-09-02,Delivered,4.6
+ORD0147,CUST0316,MSI,MSI Business i9,Business,Intel i9,4GB,512GB SSD + 1TB HDD,14.0,Windows 11,57497.57,15,48872.93,2,97745.86,Net Banking,Ahmedabad,2024-10-02,Delivered,4.2
+ORD0148,CUST0482,Dell,Dell Workstation M1,Workstation,Apple M1,4GB,256GB SSD,17.3,macOS,171075.48,10,153967.93,1,153967.93,Debit Card,Delhi,2024-12-17,Delivered,3.6
+ORD0149,CUST0357,Lenovo,Lenovo Business i9,Business,Intel i9,64GB,2TB HDD,15.6,macOS,61385.98,15,52178.08,1,52178.08,Debit Card,Hyderabad,2023-07-12,Delivered,3.9
+ORD0150,CUST0331,Dell,Dell Gaming M1,Gaming,Apple M1,32GB,1TB HDD,17.3,Linux,67856.09,0,67856.09,3,203568.27,UPI,Delhi,2023-02-06,Returned,4.6
+ORD0151,CUST0476,Dell,Dell Business i9,Business,Intel i9,64GB,1TB HDD,15.6,Windows 11,113932.74,25,85449.56,2,170899.12,UPI,Mumbai,2024-10-18,Shipped,2.6
+ORD0152,CUST0072,Lenovo,Lenovo Budget i5,Budget,Intel i5,16GB,512GB SSD,17.3,Windows 10,37000.88,15,31450.75,3,94352.25,Cash on Delivery,Delhi,2023-06-18,Returned,4.4
+ORD0153,CUST0402,Acer,Acer Gaming i5,Gaming,Intel i5,32GB,512GB SSD,13.3,macOS,144723.62,20,115778.9,3,347336.7,Net Banking,Ahmedabad,2022-06-13,Shipped,4.1
+ORD0154,CUST0138,Acer,Acer Workstation M1,Workstation,Apple M1,32GB,512GB SSD,17.3,Linux,94568.0,20,75654.4,2,151308.8,Debit Card,Kolkata,2024-04-26,Shipped,2.7
+ORD0155,CUST0286,MSI,MSI Ultrabook Ryzen,Ultrabook,AMD Ryzen 7,4GB,256GB SSD,13.3,macOS,94473.59,10,85026.23,1,85026.23,EMI,Kolkata,2022-02-05,Delivered,3.6
+ORD0156,CUST0287,Dell,Dell Gaming Ryzen,Gaming,AMD Ryzen 7,64GB,256GB SSD,17.3,macOS,180920.54,0,180920.54,2,361841.08,Debit Card,Bangalore,2022-07-14,Cancelled,4.3
+ORD0157,CUST0185,Lenovo,Lenovo Business Ryzen,Business,AMD Ryzen 5,16GB,1TB SSD,16.0,Windows 10,45061.37,15,38302.16,2,76604.32,UPI,Chennai,2023-05-14,Cancelled,4.5
+ORD0158,CUST0418,Apple,Apple Budget i5,Budget,Intel i5,8GB,1TB SSD,13.3,Linux,29966.52,20,23973.22,2,47946.44,Cash on Delivery,Bangalore,2023-06-26,Processing,3.3
+ORD0159,CUST0401,Acer,Acer Workstation i9,Workstation,Intel i9,32GB,1TB SSD,14.0,Linux,244683.29,10,220214.96,3,660644.88,Debit Card,Pune,2023-11-23,Cancelled,4.9
+ORD0160,CUST0409,Asus,Asus Budget Ryzen,Budget,AMD Ryzen 7,4GB,2TB HDD,14.0,Windows 10,40451.38,20,32361.1,1,32361.1,UPI,Delhi,2024-08-24,Cancelled,3.0
+ORD0161,CUST0260,Samsung,Samsung Business Ryzen,Business,AMD Ryzen 5,8GB,1TB SSD,14.0,Linux,103126.14,0,103126.14,2,206252.28,Cash on Delivery,Kolkata,2024-08-20,Returned,3.5
+ORD0162,CUST0386,Dell,Dell Ultrabook i5,Ultrabook,Intel i5,4GB,512GB SSD,15.6,Windows 10,114699.98,0,114699.98,3,344099.94,UPI,Kolkata,2024-11-21,Delivered,3.5
+ORD0163,CUST0078,Dell,Dell Gaming Ryzen,Gaming,AMD Ryzen 5,8GB,2TB HDD,17.3,Windows 10,122409.0,15,104047.65,2,208095.3,UPI,Mumbai,2024-11-25,Cancelled,4.2
+ORD0164,CUST0225,HP,HP Ultrabook M1,Ultrabook,Apple M1,4GB,256GB SSD,14.0,macOS,81189.03,15,69010.68,1,69010.68,Cash on Delivery,Ahmedabad,2023-08-17,Processing,3.7
+ORD0165,CUST0170,HP,HP Ultrabook i3,Ultrabook,Intel i3,4GB,256GB SSD,15.6,Windows 11,117713.93,5,111828.23,3,335484.69,EMI,Kolkata,2022-09-08,Cancelled,3.9
+ORD0166,CUST0361,Apple,Apple Budget i7,Budget,Intel i7,8GB,512GB SSD + 1TB HDD,16.0,Linux,20875.77,20,16700.62,1,16700.62,Debit Card,Chennai,2023-10-15,Processing,3.5
+ORD0167,CUST0161,HP,HP Workstation i5,Workstation,Intel i5,64GB,512GB SSD,15.6,macOS,113502.63,0,113502.63,2,227005.26,EMI,Kolkata,2024-08-22,Returned,4.9
+ORD0168,CUST0161,MSI,MSI Workstation i5,Workstation,Intel i5,16GB,1TB SSD,16.0,Windows 10,218335.5,25,163751.62,2,327503.24,Credit Card,Chennai,2022-10-20,Processing,4.2
+ORD0169,CUST0356,HP,HP Business Ryzen,Business,AMD Ryzen 7,8GB,2TB HDD,16.0,Linux,87714.07,20,70171.26,2,140342.52,Cash on Delivery,Bangalore,2023-03-14,Returned,4.1
+ORD0170,CUST0494,Lenovo,Lenovo Budget Ryzen,Budget,AMD Ryzen 5,8GB,512GB SSD,15.6,Linux,38582.3,10,34724.07,1,34724.07,EMI,Ahmedabad,2022-03-16,Cancelled,4.5
+ORD0171,CUST0087,Samsung,Samsung Budget M2,Budget,Apple M2,32GB,512GB SSD,13.3,Windows 11,43876.43,5,41682.61,2,83365.22,Net Banking,Ahmedabad,2022-05-02,Returned,3.8
+ORD0172,CUST0335,HP,HP Workstation i5,Workstation,Intel i5,16GB,2TB HDD,15.6,Windows 11,209200.7,15,177820.6,3,533461.8,Debit Card,Hyderabad,2022-07-07,Delivered,4.3
+ORD0173,CUST0220,Samsung,Samsung Ultrabook Ryzen,Ultrabook,AMD Ryzen 7,4GB,1TB HDD,13.3,Windows 10,70987.82,25,53240.87,3,159722.61,Debit Card,Bangalore,2024-06-23,Shipped,4.0
+ORD0174,CUST0264,Apple,Apple Gaming Ryzen,Gaming,AMD Ryzen 7,64GB,1TB SSD,17.3,Windows 10,105311.51,25,78983.63,2,157967.26,Cash on Delivery,Delhi,2023-10-10,Shipped,4.9
+ORD0175,CUST0296,MSI,MSI Gaming Ryzen,Gaming,AMD Ryzen 5,8GB,512GB SSD + 1TB HDD,14.0,Windows 10,80474.08,10,72426.67,1,72426.67,Cash on Delivery,Hyderabad,2023-11-25,Cancelled,3.7
+ORD0176,CUST0397,MSI,MSI Budget i5,Budget,Intel i5,4GB,1TB HDD,17.3,macOS,40841.11,10,36757.0,2,73514.0,Cash on Delivery,Delhi,2024-06-16,Cancelled,2.5
+ORD0177,CUST0249,Acer,Acer Gaming M1,Gaming,Apple M1,8GB,1TB HDD,14.0,Linux,97595.16,10,87835.64,2,175671.28,UPI,Mumbai,2022-10-18,Delivered,3.9
+ORD0178,CUST0448,HP,HP Budget i3,Budget,Intel i3,4GB,512GB SSD,16.0,Linux,20020.28,15,17017.24,1,17017.24,UPI,Delhi,2024-03-23,Processing,3.3
+ORD0179,CUST0110,Asus,Asus Gaming Ryzen,Gaming,AMD Ryzen 7,8GB,256GB SSD,16.0,macOS,161638.37,5,153556.45,2,307112.9,Net Banking,Delhi,2024-02-21,Shipped,2.7
+ORD0180,CUST0046,Apple,Apple Workstation M2,Workstation,Apple M2,4GB,256GB SSD,15.6,Windows 11,247986.33,15,210788.38,3,632365.14,Cash on Delivery,Delhi,2022-08-05,Delivered,3.1
+ORD0181,CUST0370,Acer,Acer Ultrabook Ryzen,Ultrabook,AMD Ryzen 5,8GB,1TB HDD,14.0,Windows 10,56841.16,20,45472.93,1,45472.93,Debit Card,Bangalore,2022-11-20,Cancelled,3.6
+ORD0182,CUST0044,Samsung,Samsung Business i5,Business,Intel i5,4GB,512GB SSD,13.3,Linux,68122.85,15,57904.42,2,115808.84,Debit Card,Hyderabad,2022-03-26,Delivered,3.2
+ORD0183,CUST0456,Asus,Asus Business i9,Business,Intel i9,32GB,1TB SSD,13.3,Windows 10,79591.02,0,79591.02,1,79591.02,Credit Card,Pune,2024-11-16,Processing,2.7
+ORD0184,CUST0021,Lenovo,Lenovo Budget M1,Budget,Apple M1,16GB,2TB HDD,14.0,Linux,48633.59,0,48633.59,1,48633.59,Credit Card,Kolkata,2022-02-19,Returned,3.2
+ORD0185,CUST0262,Asus,Asus Workstation M1,Workstation,Apple M1,32GB,512GB SSD + 1TB HDD,16.0,Windows 11,188891.34,20,151113.07,3,453339.21,Debit Card,Bangalore,2022-05-05,Returned,3.3
+ORD0186,CUST0159,Acer,Acer Budget i5,Budget,Intel i5,16GB,512GB SSD + 1TB HDD,16.0,Windows 10,21737.18,0,21737.18,2,43474.36,Cash on Delivery,Bangalore,2024-08-04,Delivered,4.0
+ORD0187,CUST0395,Dell,Dell Business i3,Business,Intel i3,8GB,1TB HDD,15.6,macOS,53357.04,5,50689.19,3,152067.57,Credit Card,Pune,2024-05-25,Cancelled,4.7
+ORD0188,CUST0081,Asus,Asus Workstation i5,Workstation,Intel i5,16GB,512GB SSD + 1TB HDD,17.3,Windows 11,164345.09,20,131476.07,2,262952.14,UPI,Delhi,2024-08-02,Returned,2.9
+ORD0189,CUST0366,HP,HP Business i3,Business,Intel i3,4GB,256GB SSD,14.0,Windows 11,77741.17,15,66079.99,1,66079.99,Cash on Delivery,Kolkata,2024-01-06,Shipped,4.5
+ORD0190,CUST0489,Acer,Acer Business M1,Business,Apple M1,16GB,1TB SSD,13.3,macOS,49552.07,25,37164.05,1,37164.05,Net Banking,Delhi,2024-04-06,Cancelled,5.0
+ORD0191,CUST0238,Asus,Asus Ultrabook Ryzen,Ultrabook,AMD Ryzen 7,4GB,2TB HDD,16.0,Windows 11,86891.94,10,78202.75,3,234608.25,UPI,Ahmedabad,2024-05-26,Shipped,4.1
+ORD0192,CUST0378,Apple,Apple Business i3,Business,Intel i3,32GB,256GB SSD,14.0,macOS,90875.35,25,68156.51,1,68156.51,Cash on Delivery,Hyderabad,2024-01-11,Delivered,3.4
+ORD0193,CUST0191,Apple,Apple Workstation i9,Workstation,Intel i9,32GB,1TB HDD,13.3,Windows 10,200980.92,0,200980.92,1,200980.92,Net Banking,Delhi,2023-09-08,Returned,4.3
+ORD0194,CUST0202,HP,HP Workstation i7,Workstation,Intel i7,32GB,256GB SSD,17.3,Windows 11,153947.09,5,146249.74,1,146249.74,Cash on Delivery,Pune,2023-05-10,Processing,4.8
+ORD0195,CUST0184,Samsung,Samsung Ultrabook i9,Ultrabook,Intel i9,4GB,512GB SSD,14.0,Windows 11,65541.06,5,62264.01,2,124528.02,Debit Card,Ahmedabad,2023-06-15,Processing,2.8
+ORD0196,CUST0203,Samsung,Samsung Ultrabook i5,Ultrabook,Intel i5,4GB,512GB SSD,15.6,Windows 11,71502.08,10,64351.87,1,64351.87,EMI,Mumbai,2022-12-03,Processing,4.9
+ORD0197,CUST0114,Asus,Asus Business i3,Business,Intel i3,32GB,1TB HDD,17.3,Windows 10,47578.02,0,47578.02,1,47578.02,Debit Card,Chennai,2022-01-04,Cancelled,4.6
+ORD0198,CUST0237,Acer,Acer Gaming Ryzen,Gaming,AMD Ryzen 5,4GB,256GB SSD,13.3,Windows 10,186349.45,15,158397.03,1,158397.03,Credit Card,Bangalore,2022-06-03,Returned,2.6
+ORD0199,CUST0318,MSI,MSI Budget M2,Budget,Apple M2,4GB,1TB HDD,16.0,Windows 10,30618.3,5,29087.38,2,58174.76,EMI,Chennai,2022-08-09,Processing,2.6
+ORD0200,CUST0411,Samsung,Samsung Budget M2,Budget,Apple M2,4GB,256GB SSD,15.6,Linux,24117.08,5,22911.23,3,68733.69,EMI,Mumbai,2022-09-26,Cancelled,4.1
+ORD0201,CUST0416,Acer,Acer Budget M2,Budget,Apple M2,16GB,2TB HDD,17.3,macOS,31651.44,5,30068.87,1,30068.87,UPI,Mumbai,2022-10-11,Cancelled,2.6
+ORD0202,CUST0409,Acer,Acer Workstation i9,Workstation,Intel i9,8GB,256GB SSD,14.0,Windows 10,125309.59,25,93982.19,1,93982.19,Net Banking,Pune,2024-04-25,Shipped,4.6
+ORD0203,CUST0090,Lenovo,Lenovo Business Ryzen,Business,AMD Ryzen 7,16GB,2TB HDD,13.3,macOS,115804.7,20,92643.76,1,92643.76,Net Banking,Mumbai,2023-04-19,Delivered,3.9
+ORD0204,CUST0471,Dell,Dell Business i9,Business,Intel i9,4GB,2TB HDD,16.0,Windows 11,66538.72,20,53230.98,1,53230.98,UPI,Mumbai,2023-03-26,Delivered,4.3
+ORD0205,CUST0070,Lenovo,Lenovo Workstation i7,Workstation,Intel i7,4GB,2TB HDD,15.6,Windows 11,143510.43,25,107632.82,2,215265.64,Debit Card,Kolkata,2023-02-19,Cancelled,3.3
+ORD0206,CUST0486,Acer,Acer Business Ryzen,Business,AMD Ryzen 7,8GB,512GB SSD + 1TB HDD,17.3,Windows 10,70270.73,25,52703.05,3,158109.15,Cash on Delivery,Kolkata,2022-03-10,Returned,4.3
+ORD0207,CUST0164,Dell,Dell Business Ryzen,Business,AMD Ryzen 7,64GB,512GB SSD,17.3,Windows 11,114935.02,5,109188.27,2,218376.54,Debit Card,Delhi,2022-02-24,Processing,3.4
+ORD0208,CUST0215,Samsung,Samsung Gaming Ryzen,Gaming,AMD Ryzen 5,8GB,512GB SSD,13.3,macOS,95932.11,0,95932.11,3,287796.33,Debit Card,Kolkata,2023-01-01,Cancelled,3.6
+ORD0209,CUST0054,MSI,MSI Ultrabook M1,Ultrabook,Apple M1,4GB,1TB HDD,17.3,Windows 10,66265.65,0,66265.65,1,66265.65,Credit Card,Pune,2023-01-10,Shipped,3.2
+ORD0210,CUST0052,MSI,MSI Business i5,Business,Intel i5,64GB,256GB SSD,15.6,Linux,96360.37,15,81906.31,3,245718.93,UPI,Chennai,2023-10-06,Shipped,2.9
+ORD0211,CUST0002,MSI,MSI Workstation Ryzen,Workstation,AMD Ryzen 5,16GB,1TB SSD,14.0,Windows 11,88438.03,20,70750.42,3,212251.26,Net Banking,Delhi,2022-08-27,Processing,2.6
+ORD0212,CUST0339,Samsung,Samsung Business i5,Business,Intel i5,4GB,512GB SSD,14.0,macOS,118164.62,15,100439.93,1,100439.93,UPI,Delhi,2023-07-10,Returned,3.7
+ORD0213,CUST0078,MSI,MSI Business Ryzen,Business,AMD Ryzen 7,32GB,1TB SSD,14.0,Linux,43569.35,15,37033.95,2,74067.9,Cash on Delivery,Delhi,2023-04-09,Delivered,3.9
+ORD0214,CUST0121,Acer,Acer Workstation M1,Workstation,Apple M1,64GB,512GB SSD,17.3,Windows 11,222935.52,20,178348.42,2,356696.84,Net Banking,Hyderabad,2023-11-18,Delivered,3.9
+ORD0215,CUST0223,MSI,MSI Gaming i7,Gaming,Intel i7,4GB,1TB HDD,14.0,Windows 10,196103.08,5,186297.93,1,186297.93,Debit Card,Bangalore,2022-07-02,Returned,5.0
+ORD0216,CUST0268,Asus,Asus Ultrabook i5,Ultrabook,Intel i5,4GB,1TB HDD,17.3,Linux,105205.42,10,94684.88,3,284054.64,Net Banking,Delhi,2024-01-15,Cancelled,4.1
+ORD0217,CUST0312,Lenovo,Lenovo Business i5,Business,Intel i5,4GB,2TB HDD,13.3,macOS,109398.02,10,98458.22,2,196916.44,Net Banking,Mumbai,2024-07-09,Shipped,3.7
+ORD0218,CUST0138,Asus,Asus Budget i7,Budget,Intel i7,64GB,2TB HDD,16.0,Windows 11,31873.78,10,28686.4,3,86059.2,UPI,Mumbai,2024-01-08,Processing,3.7
+ORD0219,CUST0310,Asus,Asus Ultrabook Ryzen,Ultrabook,AMD Ryzen 5,32GB,512GB SSD + 1TB HDD,13.3,Windows 10,63438.55,25,47578.91,2,95157.82,Cash on Delivery,Delhi,2023-06-25,Shipped,4.3
+ORD0220,CUST0400,Samsung,Samsung Business M1,Business,Apple M1,32GB,2TB HDD,15.6,Windows 11,81221.58,5,77160.5,1,77160.5,EMI,Mumbai,2024-12-10,Shipped,3.5
+ORD0221,CUST0326,Apple,Apple Business i3,Business,Intel i3,8GB,256GB SSD,16.0,Windows 11,113442.49,25,85081.87,1,85081.87,Credit Card,Mumbai,2023-06-09,Shipped,3.8
+ORD0222,CUST0198,Acer,Acer Budget M2,Budget,Apple M2,8GB,1TB HDD,17.3,macOS,30327.47,10,27294.72,3,81884.16,Credit Card,Bangalore,2022-12-27,Returned,3.2
+ORD0223,CUST0411,Apple,Apple Business i9,Business,Intel i9,8GB,1TB SSD,16.0,Windows 11,109170.39,25,81877.79,1,81877.79,Credit Card,Chennai,2024-03-16,Processing,2.9
+ORD0224,CUST0004,Asus,Asus Ultrabook M1,Ultrabook,Apple M1,32GB,1TB SSD,16.0,macOS,71820.91,10,64638.82,3,193916.46,EMI,Pune,2023-10-17,Returned,4.0
+ORD0225,CUST0077,Asus,Asus Ultrabook i5,Ultrabook,Intel i5,32GB,256GB SSD,15.6,macOS,114059.47,10,102653.52,2,205307.04,EMI,Chennai,2024-12-21,Delivered,3.2
+ORD0226,CUST0293,MSI,MSI Ultrabook i7,Ultrabook,Intel i7,4GB,512GB SSD + 1TB HDD,16.0,macOS,75942.63,15,64551.24,2,129102.48,Debit Card,Pune,2022-12-13,Shipped,4.0
+ORD0227,CUST0391,Samsung,Samsung Ultrabook Ryzen,Ultrabook,AMD Ryzen 5,8GB,512GB SSD + 1TB HDD,17.3,Windows 10,79378.41,15,67471.65,1,67471.65,Debit Card,Pune,2024-05-24,Delivered,4.5
+ORD0228,CUST0325,Apple,Apple Ultrabook i9,Ultrabook,Intel i9,16GB,1TB HDD,15.6,macOS,76055.92,10,68450.33,2,136900.66,EMI,Delhi,2023-02-28,Cancelled,2.6
+ORD0229,CUST0458,Apple,Apple Workstation i5,Workstation,Intel i5,32GB,2TB HDD,15.6,Linux,89190.54,5,84731.01,1,84731.01,Net Banking,Bangalore,2023-06-07,Processing,5.0
+ORD0230,CUST0082,Lenovo,Lenovo Gaming M2,Gaming,Apple M2,16GB,512GB SSD + 1TB HDD,14.0,macOS,148829.86,0,148829.86,2,297659.72,Net Banking,Delhi,2022-04-09,Shipped,3.9
+ORD0231,CUST0272,MSI,MSI Budget M1,Budget,Apple M1,32GB,1TB HDD,16.0,Windows 11,21131.76,5,20075.17,3,60225.51,Debit Card,Mumbai,2023-01-12,Delivered,4.4
+ORD0232,CUST0234,Apple,Apple Business Ryzen,Business,AMD Ryzen 7,16GB,512GB SSD,13.3,Linux,80266.92,10,72240.23,1,72240.23,Cash on Delivery,Pune,2023-01-03,Cancelled,4.9
+ORD0233,CUST0259,Lenovo,Lenovo Ultrabook M2,Ultrabook,Apple M2,16GB,512GB SSD,14.0,Linux,51912.47,5,49316.85,3,147950.55,Debit Card,Delhi,2024-04-05,Processing,2.6
+ORD0234,CUST0195,Dell,Dell Budget Ryzen,Budget,AMD Ryzen 5,64GB,2TB HDD,13.3,Windows 11,39859.1,25,29894.32,1,29894.32,Credit Card,Hyderabad,2022-12-02,Cancelled,3.5
+ORD0235,CUST0061,Lenovo,Lenovo Business i3,Business,Intel i3,16GB,1TB HDD,13.3,macOS,89823.82,25,67367.87,1,67367.87,UPI,Delhi,2024-02-14,Delivered,4.3
+ORD0236,CUST0353,Samsung,Samsung Business i9,Business,Intel i9,16GB,2TB HDD,14.0,macOS,96274.94,10,86647.45,1,86647.45,Net Banking,Pune,2023-09-02,Shipped,4.8
+ORD0237,CUST0330,Dell,Dell Gaming i5,Gaming,Intel i5,4GB,2TB HDD,16.0,Windows 10,192922.44,20,154337.95,1,154337.95,Debit Card,Ahmedabad,2022-12-24,Processing,4.8
+ORD0238,CUST0389,Asus,Asus Budget i3,Budget,Intel i3,4GB,512GB SSD,13.3,macOS,30806.44,25,23104.83,2,46209.66,Credit Card,Mumbai,2022-12-14,Shipped,2.7
+ORD0239,CUST0140,Lenovo,Lenovo Ultrabook Ryzen,Ultrabook,AMD Ryzen 7,32GB,2TB HDD,15.6,Windows 11,87262.22,10,78536.0,1,78536.0,Net Banking,Ahmedabad,2023-07-04,Cancelled,4.9
+ORD0240,CUST0399,Lenovo,Lenovo Gaming i7,Gaming,Intel i7,4GB,512GB SSD,13.3,Linux,187571.75,15,159435.99,3,478307.97,UPI,Mumbai,2022-08-22,Shipped,4.0
+ORD0241,CUST0296,Samsung,Samsung Budget i5,Budget,Intel i5,32GB,1TB HDD,13.3,Windows 11,27848.39,10,25063.55,1,25063.55,Cash on Delivery,Chennai,2024-11-23,Processing,4.4
+ORD0242,CUST0259,HP,HP Budget i9,Budget,Intel i9,32GB,1TB SSD,16.0,Windows 10,45170.99,20,36136.79,3,108410.37,Net Banking,Ahmedabad,2024-01-02,Shipped,4.8
+ORD0243,CUST0228,HP,HP Budget Ryzen,Budget,AMD Ryzen 7,8GB,1TB SSD,15.6,Windows 11,35207.88,20,28166.3,3,84498.9,EMI,Ahmedabad,2022-07-13,Delivered,2.7
+ORD0244,CUST0494,Samsung,Samsung Budget Ryzen,Budget,AMD Ryzen 7,4GB,1TB HDD,13.3,Windows 11,32103.19,0,32103.19,3,96309.57,EMI,Hyderabad,2022-01-18,Returned,4.5
+ORD0245,CUST0232,Apple,Apple Budget Ryzen,Budget,AMD Ryzen 7,16GB,256GB SSD,14.0,Linux,29959.18,20,23967.34,3,71902.02,Credit Card,Delhi,2024-12-16,Shipped,3.4
+ORD0246,CUST0210,Dell,Dell Ultrabook Ryzen,Ultrabook,AMD Ryzen 7,16GB,2TB HDD,17.3,macOS,120209.61,0,120209.61,1,120209.61,Credit Card,Hyderabad,2024-03-16,Returned,4.4
+ORD0247,CUST0396,Apple,Apple Business i5,Business,Intel i5,32GB,512GB SSD,16.0,Windows 10,97343.03,0,97343.03,2,194686.06,Net Banking,Ahmedabad,2024-11-02,Returned,4.0
+ORD0248,CUST0375,Lenovo,Lenovo Budget i3,Budget,Intel i3,64GB,512GB SSD + 1TB HDD,13.3,Linux,45164.48,15,38389.81,3,115169.43,Debit Card,Delhi,2024-03-25,Cancelled,3.9
+ORD0249,CUST0359,Acer,Acer Workstation M1,Workstation,Apple M1,32GB,2TB HDD,14.0,macOS,147637.9,10,132874.11,2,265748.22,Cash on Delivery,Hyderabad,2022-03-15,Returned,3.5
+ORD0250,CUST0356,Acer,Acer Workstation i9,Workstation,Intel i9,8GB,512GB SSD,17.3,macOS,196723.92,25,147542.94,1,147542.94,Cash on Delivery,Pune,2022-11-23,Delivered,3.8
+ORD0251,CUST0028,Acer,Acer Workstation M2,Workstation,Apple M2,64GB,2TB HDD,16.0,macOS,229171.13,15,194795.46,1,194795.46,Cash on Delivery,Mumbai,2022-02-17,Shipped,3.5
+ORD0252,CUST0346,Asus,Asus Business Ryzen,Business,AMD Ryzen 5,16GB,512GB SSD,13.3,macOS,56320.07,20,45056.06,1,45056.06,Cash on Delivery,Chennai,2022-08-12,Returned,4.0
+ORD0253,CUST0104,MSI,MSI Business Ryzen,Business,AMD Ryzen 5,4GB,1TB HDD,16.0,Linux,116536.16,25,87402.12,2,174804.24,EMI,Ahmedabad,2022-01-18,Shipped,4.4
+ORD0254,CUST0021,Acer,Acer Workstation i9,Workstation,Intel i9,8GB,1TB SSD,16.0,Windows 10,247187.07,0,247187.07,1,247187.07,Net Banking,Hyderabad,2024-12-06,Returned,2.8
+ORD0255,CUST0478,Asus,Asus Business i7,Business,Intel i7,64GB,1TB SSD,13.3,macOS,77306.51,5,73441.18,1,73441.18,Cash on Delivery,Hyderabad,2024-06-05,Cancelled,2.6
+ORD0256,CUST0114,Acer,Acer Gaming Ryzen,Gaming,AMD Ryzen 7,64GB,512GB SSD,14.0,Windows 11,170076.15,5,161572.34,2,323144.68,Debit Card,Pune,2023-09-18,Processing,2.7
+ORD0257,CUST0125,Acer,Acer Ultrabook i9,Ultrabook,Intel i9,64GB,2TB HDD,16.0,Windows 11,61472.2,10,55324.98,2,110649.96,Credit Card,Pune,2024-11-08,Cancelled,4.8
+ORD0258,CUST0152,HP,HP Budget Ryzen,Budget,AMD Ryzen 5,64GB,512GB SSD + 1TB HDD,15.6,Windows 11,47340.08,10,42606.07,3,127818.21,Cash on Delivery,Chennai,2023-09-26,Processing,3.7
+ORD0259,CUST0106,HP,HP Gaming i7,Gaming,Intel i7,64GB,2TB HDD,13.3,Windows 11,89509.41,25,67132.06,1,67132.06,EMI,Kolkata,2023-11-28,Delivered,4.6
+ORD0260,CUST0209,Lenovo,Lenovo Gaming M2,Gaming,Apple M2,16GB,256GB SSD,13.3,Windows 11,67597.53,10,60837.78,3,182513.34,Net Banking,Ahmedabad,2022-10-03,Cancelled,4.8
+ORD0261,CUST0435,MSI,MSI Ultrabook i3,Ultrabook,Intel i3,32GB,512GB SSD + 1TB HDD,13.3,Windows 11,114142.27,20,91313.82,1,91313.82,Credit Card,Pune,2024-12-25,Returned,2.6
+ORD0262,CUST0383,HP,HP Ultrabook Ryzen,Ultrabook,AMD Ryzen 5,64GB,256GB SSD,15.6,Linux,88141.36,25,66106.02,1,66106.02,Net Banking,Hyderabad,2024-03-16,Shipped,3.0
+ORD0263,CUST0157,Asus,Asus Ultrabook i3,Ultrabook,Intel i3,64GB,2TB HDD,14.0,Windows 11,54177.31,20,43341.85,3,130025.55,Debit Card,Pune,2024-09-13,Shipped,4.9
+ORD0264,CUST0478,MSI,MSI Workstation i7,Workstation,Intel i7,8GB,512GB SSD,14.0,macOS,113035.46,5,107383.69,3,322151.07,EMI,Ahmedabad,2022-10-26,Returned,4.6
+ORD0265,CUST0318,HP,HP Ultrabook i5,Ultrabook,Intel i5,16GB,256GB SSD,14.0,Linux,145153.99,10,130638.59,1,130638.59,Credit Card,Chennai,2022-11-22,Processing,2.8
+ORD0266,CUST0403,Samsung,Samsung Budget Ryzen,Budget,AMD Ryzen 7,64GB,512GB SSD + 1TB HDD,15.6,Windows 10,36966.56,10,33269.9,2,66539.8,Debit Card,Kolkata,2022-03-14,Processing,3.3
+ORD0267,CUST0431,Acer,Acer Business Ryzen,Business,AMD Ryzen 7,32GB,1TB HDD,16.0,macOS,101981.36,15,86684.16,3,260052.48,UPI,Bangalore,2024-03-04,Returned,4.0
+ORD0268,CUST0283,Apple,Apple Ultrabook i5,Ultrabook,Intel i5,4GB,256GB SSD,17.3,Windows 11,131264.24,20,105011.39,2,210022.78,UPI,Ahmedabad,2022-10-25,Shipped,4.8
+ORD0269,CUST0123,Acer,Acer Budget i9,Budget,Intel i9,64GB,512GB SSD + 1TB HDD,15.6,Windows 10,33941.03,20,27152.82,1,27152.82,EMI,Bangalore,2024-06-13,Returned,2.5
+ORD0270,CUST0136,Lenovo,Lenovo Budget i7,Budget,Intel i7,8GB,2TB HDD,17.3,Windows 10,42077.59,15,35765.95,2,71531.9,UPI,Chennai,2023-04-02,Delivered,3.1
+ORD0271,CUST0141,Apple,Apple Workstation Ryzen,Workstation,AMD Ryzen 7,32GB,1TB HDD,16.0,Windows 11,86783.8,25,65087.85,2,130175.7,Cash on Delivery,Hyderabad,2024-12-04,Returned,4.1
+ORD0272,CUST0247,Lenovo,Lenovo Budget M1,Budget,Apple M1,16GB,2TB HDD,13.3,macOS,31289.86,5,29725.37,3,89176.11,EMI,Mumbai,2023-06-13,Returned,3.7
+ORD0273,CUST0339,Lenovo,Lenovo Budget i7,Budget,Intel i7,8GB,256GB SSD,17.3,macOS,26345.51,5,25028.23,1,25028.23,Debit Card,Kolkata,2024-10-12,Processing,4.5
+ORD0274,CUST0083,HP,HP Budget M2,Budget,Apple M2,32GB,512GB SSD,17.3,Windows 10,39417.78,15,33505.11,1,33505.11,Debit Card,Mumbai,2022-01-08,Returned,3.9
+ORD0275,CUST0146,Lenovo,Lenovo Gaming i7,Gaming,Intel i7,16GB,512GB SSD,17.3,Linux,143910.05,20,115128.04,3,345384.12,Credit Card,Chennai,2024-12-01,Cancelled,4.2
+ORD0276,CUST0352,Samsung,Samsung Budget i7,Budget,Intel i7,8GB,1TB HDD,17.3,Windows 10,43838.48,5,41646.56,3,124939.68,UPI,Ahmedabad,2023-09-22,Returned,2.9
+ORD0277,CUST0244,HP,HP Business M1,Business,Apple M1,32GB,512GB SSD,13.3,Windows 11,56187.88,20,44950.3,3,134850.9,EMI,Mumbai,2024-03-14,Returned,2.7
+ORD0278,CUST0023,HP,HP Gaming M2,Gaming,Apple M2,8GB,2TB HDD,17.3,Windows 11,185575.65,25,139181.74,3,417545.22,Cash on Delivery,Kolkata,2023-09-14,Shipped,3.4
+ORD0279,CUST0449,Samsung,Samsung Budget Ryzen,Budget,AMD Ryzen 7,64GB,512GB SSD + 1TB HDD,17.3,Windows 11,32764.68,10,29488.21,2,58976.42,EMI,Kolkata,2022-04-25,Processing,3.2
+ORD0280,CUST0080,Apple,Apple Gaming i3,Gaming,Intel i3,64GB,2TB HDD,13.3,Windows 11,112504.18,5,106878.97,3,320636.91,Net Banking,Hyderabad,2023-06-26,Processing,3.4
+ORD0281,CUST0130,MSI,MSI Workstation Ryzen,Workstation,AMD Ryzen 7,64GB,1TB SSD,16.0,Windows 10,150248.79,20,120199.03,2,240398.06,UPI,Pune,2024-06-06,Cancelled,3.9
+ORD0282,CUST0362,Lenovo,Lenovo Gaming i9,Gaming,Intel i9,32GB,512GB SSD + 1TB HDD,14.0,Windows 11,90024.14,15,76520.52,2,153041.04,Credit Card,Bangalore,2024-09-26,Cancelled,4.2
+ORD0283,CUST0477,Dell,Dell Gaming i7,Gaming,Intel i7,32GB,2TB HDD,16.0,Windows 11,68971.26,5,65522.7,2,131045.4,Net Banking,Hyderabad,2022-10-03,Returned,4.3
+ORD0284,CUST0346,Dell,Dell Business M2,Business,Apple M2,32GB,256GB SSD,14.0,macOS,55579.72,20,44463.78,3,133391.34,Credit Card,Pune,2022-12-17,Shipped,4.0
+ORD0285,CUST0047,Dell,Dell Business i5,Business,Intel i5,16GB,1TB HDD,15.6,Linux,72436.08,5,68814.28,3,206442.84,EMI,Hyderabad,2024-12-01,Returned,2.7
+ORD0286,CUST0287,Acer,Acer Ultrabook Ryzen,Ultrabook,AMD Ryzen 5,8GB,2TB HDD,14.0,Linux,142971.38,20,114377.1,1,114377.1,Credit Card,Hyderabad,2023-03-09,Processing,3.8
+ORD0287,CUST0235,HP,HP Workstation Ryzen,Workstation,AMD Ryzen 5,64GB,2TB HDD,15.6,Linux,244229.43,20,195383.54,2,390767.08,Cash on Delivery,Ahmedabad,2023-04-25,Returned,4.9
+ORD0288,CUST0359,Dell,Dell Budget i5,Budget,Intel i5,16GB,256GB SSD,16.0,Windows 10,40307.39,5,38292.02,2,76584.04,UPI,Chennai,2024-06-14,Processing,3.8
+ORD0289,CUST0466,HP,HP Budget Ryzen,Budget,AMD Ryzen 7,4GB,2TB HDD,14.0,Linux,29416.18,5,27945.37,3,83836.11,Debit Card,Ahmedabad,2024-03-09,Shipped,4.2
+ORD0290,CUST0347,Apple,Apple Business Ryzen,Business,AMD Ryzen 5,8GB,512GB SSD,14.0,Windows 10,106906.78,10,96216.1,1,96216.1,Cash on Delivery,Ahmedabad,2022-02-25,Returned,4.8
+ORD0291,CUST0114,Dell,Dell Workstation i3,Workstation,Intel i3,32GB,1TB SSD,17.3,macOS,163697.86,20,130958.29,2,261916.58,EMI,Bangalore,2024-03-16,Delivered,3.2
+ORD0292,CUST0007,MSI,MSI Budget i3,Budget,Intel i3,64GB,1TB SSD,16.0,Windows 10,33715.88,0,33715.88,3,101147.64,Cash on Delivery,Chennai,2023-08-17,Cancelled,4.2
+ORD0293,CUST0108,HP,HP Ultrabook Ryzen,Ultrabook,AMD Ryzen 7,64GB,1TB SSD,14.0,macOS,73713.92,15,62656.83,3,187970.49,Net Banking,Pune,2022-06-11,Processing,3.7
+ORD0294,CUST0196,MSI,MSI Ultrabook M2,Ultrabook,Apple M2,8GB,2TB HDD,14.0,Windows 10,131419.07,25,98564.3,2,197128.6,Debit Card,Bangalore,2024-04-26,Shipped,3.6
+ORD0295,CUST0354,Samsung,Samsung Gaming i7,Gaming,Intel i7,32GB,1TB HDD,14.0,macOS,169946.61,10,152951.95,2,305903.9,Debit Card,Mumbai,2022-10-18,Shipped,3.5
+ORD0296,CUST0063,Asus,Asus Budget i5,Budget,Intel i5,32GB,512GB SSD + 1TB HDD,15.6,macOS,30828.86,20,24663.09,3,73989.27,UPI,Chennai,2023-05-26,Returned,2.5
+ORD0297,CUST0490,Lenovo,Lenovo Ultrabook Ryzen,Ultrabook,AMD Ryzen 7,16GB,512GB SSD + 1TB HDD,17.3,Linux,127474.44,15,108353.27,1,108353.27,Debit Card,Bangalore,2023-10-13,Processing,3.7
+ORD0298,CUST0203,MSI,MSI Workstation M1,Workstation,Apple M1,4GB,256GB SSD,14.0,macOS,118797.05,10,106917.35,3,320752.05,UPI,Ahmedabad,2023-12-10,Processing,4.0
+ORD0299,CUST0053,Samsung,Samsung Budget i7,Budget,Intel i7,8GB,256GB SSD,14.0,Windows 10,39860.68,25,29895.51,3,89686.53,Credit Card,Delhi,2022-02-24,Cancelled,2.9
+ORD0300,CUST0146,Dell,Dell Gaming M1,Gaming,Apple M1,64GB,256GB SSD,13.3,macOS,146534.3,0,146534.3,3,439602.9,Net Banking,Bangalore,2022-05-13,Shipped,3.1
+ORD0301,CUST0358,Lenovo,Lenovo Gaming i3,Gaming,Intel i3,16GB,1TB SSD,16.0,Linux,196497.42,20,157197.94,2,314395.88,EMI,Bangalore,2022-08-18,Returned,4.9
+ORD0302,CUST0212,Samsung,Samsung Workstation M1,Workstation,Apple M1,64GB,512GB SSD + 1TB HDD,17.3,macOS,234516.94,15,199339.4,3,598018.2,UPI,Bangalore,2023-02-08,Processing,3.3
+ORD0303,CUST0306,Dell,Dell Gaming i7,Gaming,Intel i7,16GB,1TB SSD,16.0,Windows 11,156287.79,15,132844.62,2,265689.24,Debit Card,Mumbai,2023-01-10,Returned,4.5
+ORD0304,CUST0217,Acer,Acer Business M1,Business,Apple M1,64GB,1TB HDD,16.0,Windows 10,53061.56,25,39796.17,3,119388.51,Cash on Delivery,Chennai,2022-07-13,Returned,3.2
+ORD0305,CUST0319,Asus,Asus Ultrabook Ryzen,Ultrabook,AMD Ryzen 5,32GB,512GB SSD,13.3,Windows 10,63662.4,0,63662.4,3,190987.2,Net Banking,Chennai,2023-10-15,Processing,3.2
+ORD0306,CUST0078,Dell,Dell Business i3,Business,Intel i3,64GB,256GB SSD,14.0,Windows 11,62569.16,5,59440.7,3,178322.1,Credit Card,Ahmedabad,2022-12-15,Shipped,3.1
+ORD0307,CUST0093,Acer,Acer Budget Ryzen,Budget,AMD Ryzen 5,32GB,1TB SSD,16.0,Windows 11,29907.46,5,28412.09,1,28412.09,Debit Card,Hyderabad,2022-07-09,Cancelled,3.9
+ORD0308,CUST0349,Dell,Dell Gaming i9,Gaming,Intel i9,32GB,1TB HDD,14.0,Windows 11,87885.18,25,65913.88,1,65913.88,UPI,Pune,2022-11-17,Shipped,3.7
+ORD0309,CUST0167,Dell,Dell Workstation i5,Workstation,Intel i5,16GB,1TB HDD,15.6,Windows 10,141272.53,0,141272.53,3,423817.59,Credit Card,Bangalore,2022-02-07,Processing,4.1
+ORD0310,CUST0047,HP,HP Budget i9,Budget,Intel i9,4GB,256GB SSD,17.3,Linux,40652.2,5,38619.59,2,77239.18,Cash on Delivery,Pune,2022-02-25,Delivered,2.9
+ORD0311,CUST0011,Dell,Dell Ultrabook i7,Ultrabook,Intel i7,64GB,256GB SSD,14.0,Linux,73267.46,20,58613.97,3,175841.91,Cash on Delivery,Kolkata,2023-06-25,Processing,4.3
+ORD0312,CUST0375,Lenovo,Lenovo Ultrabook i3,Ultrabook,Intel i3,32GB,512GB SSD + 1TB HDD,16.0,macOS,104273.41,15,88632.4,1,88632.4,Net Banking,Hyderabad,2024-03-19,Returned,3.4
+ORD0313,CUST0318,Lenovo,Lenovo Gaming i7,Gaming,Intel i7,32GB,1TB SSD,15.6,macOS,123571.06,25,92678.29,3,278034.87,UPI,Chennai,2022-12-13,Processing,4.7
+ORD0314,CUST0338,HP,HP Workstation M1,Workstation,Apple M1,8GB,2TB HDD,16.0,Windows 10,184216.67,10,165795.0,2,331590.0,Credit Card,Mumbai,2022-06-21,Shipped,2.7
+ORD0315,CUST0303,Lenovo,Lenovo Gaming i9,Gaming,Intel i9,4GB,1TB HDD,14.0,Windows 11,64454.4,25,48340.8,2,96681.6,UPI,Mumbai,2024-08-22,Processing,4.1
+ORD0316,CUST0213,Apple,Apple Workstation i5,Workstation,Intel i5,4GB,512GB SSD,16.0,Windows 11,159570.05,25,119677.54,1,119677.54,UPI,Mumbai,2024-09-12,Returned,4.8
+ORD0317,CUST0099,Asus,Asus Workstation i3,Workstation,Intel i3,4GB,1TB SSD,13.3,Windows 10,243299.75,0,243299.75,1,243299.75,EMI,Chennai,2024-04-24,Returned,3.5
+ORD0318,CUST0282,Lenovo,Lenovo Workstation M1,Workstation,Apple M1,4GB,512GB SSD + 1TB HDD,17.3,macOS,194663.74,25,145997.8,3,437993.4,Net Banking,Pune,2022-02-14,Shipped,4.5
+ORD0319,CUST0110,Samsung,Samsung Ultrabook Ryzen,Ultrabook,AMD Ryzen 7,64GB,1TB SSD,15.6,Linux,126418.44,15,107455.67,3,322367.01,Net Banking,Hyderabad,2022-10-11,Processing,3.9
+ORD0320,CUST0110,Samsung,Samsung Budget M1,Budget,Apple M1,4GB,512GB SSD + 1TB HDD,13.3,macOS,37872.88,20,30298.3,1,30298.3,UPI,Mumbai,2023-01-10,Processing,5.0
+ORD0321,CUST0205,Lenovo,Lenovo Gaming i3,Gaming,Intel i3,32GB,1TB SSD,14.0,Windows 10,97098.35,20,77678.68,1,77678.68,EMI,Chennai,2023-05-08,Delivered,2.7
+ORD0322,CUST0029,Acer,Acer Budget i7,Budget,Intel i7,32GB,512GB SSD + 1TB HDD,17.3,Windows 11,37856.94,10,34071.25,1,34071.25,UPI,Pune,2023-10-24,Cancelled,2.7
+ORD0323,CUST0358,MSI,MSI Gaming i9,Gaming,Intel i9,64GB,256GB SSD,16.0,Windows 11,102669.68,0,102669.68,2,205339.36,Debit Card,Bangalore,2022-10-18,Delivered,3.3
+ORD0324,CUST0205,MSI,MSI Budget i5,Budget,Intel i5,8GB,1TB HDD,15.6,Linux,24440.37,10,21996.33,1,21996.33,UPI,Delhi,2024-10-16,Cancelled,2.6
+ORD0325,CUST0125,MSI,MSI Business i7,Business,Intel i7,32GB,2TB HDD,14.0,Linux,71625.5,20,57300.4,1,57300.4,Credit Card,Hyderabad,2024-10-18,Cancelled,3.8
+ORD0326,CUST0157,Acer,Acer Workstation i5,Workstation,Intel i5,4GB,512GB SSD + 1TB HDD,16.0,Linux,142095.5,5,134990.73,2,269981.46,Debit Card,Pune,2024-10-12,Returned,2.6
+ORD0327,CUST0125,Samsung,Samsung Workstation i7,Workstation,Intel i7,32GB,256GB SSD,14.0,Windows 10,196511.07,5,186685.52,3,560056.56,EMI,Bangalore,2022-02-28,Processing,4.3
+ORD0328,CUST0133,Dell,Dell Ultrabook i5,Ultrabook,Intel i5,16GB,1TB HDD,16.0,Windows 11,83187.67,25,62390.75,3,187172.25,EMI,Ahmedabad,2024-04-07,Returned,3.8
+ORD0329,CUST0239,Lenovo,Lenovo Gaming M1,Gaming,Apple M1,64GB,512GB SSD + 1TB HDD,17.3,Windows 11,95763.89,0,95763.89,2,191527.78,Cash on Delivery,Mumbai,2024-12-07,Delivered,3.2
+ORD0330,CUST0306,MSI,MSI Ultrabook Ryzen,Ultrabook,AMD Ryzen 7,4GB,256GB SSD,15.6,Linux,73116.86,15,62149.33,3,186447.99,EMI,Delhi,2023-02-23,Shipped,3.7
+ORD0331,CUST0010,Apple,Apple Workstation M2,Workstation,Apple M2,64GB,512GB SSD + 1TB HDD,13.3,Windows 11,122056.66,20,97645.33,2,195290.66,UPI,Pune,2023-08-11,Processing,4.4
+ORD0332,CUST0202,Asus,Asus Business Ryzen,Business,AMD Ryzen 5,4GB,512GB SSD + 1TB HDD,15.6,Linux,111232.17,0,111232.17,3,333696.51,Cash on Delivery,Bangalore,2022-04-09,Delivered,3.4
+ORD0333,CUST0335,MSI,MSI Workstation i9,Workstation,Intel i9,32GB,512GB SSD,17.3,Windows 10,152499.05,10,137249.14,3,411747.42,Debit Card,Chennai,2024-08-11,Shipped,2.8
+ORD0334,CUST0451,Asus,Asus Workstation i7,Workstation,Intel i7,32GB,512GB SSD,17.3,Windows 10,133974.36,20,107179.49,3,321538.47,Debit Card,Mumbai,2022-02-24,Processing,3.3
+ORD0335,CUST0311,MSI,MSI Budget Ryzen,Budget,AMD Ryzen 5,32GB,512GB SSD + 1TB HDD,15.6,Windows 10,43373.24,0,43373.24,1,43373.24,EMI,Chennai,2024-01-06,Returned,4.0
+ORD0336,CUST0199,Apple,Apple Business i3,Business,Intel i3,16GB,256GB SSD,16.0,Windows 10,80185.97,20,64148.78,2,128297.56,Net Banking,Ahmedabad,2023-11-23,Shipped,3.0
+ORD0337,CUST0475,Lenovo,Lenovo Business i9,Business,Intel i9,4GB,1TB HDD,13.3,macOS,116015.84,5,110215.05,3,330645.15,Net Banking,Ahmedabad,2022-04-22,Processing,2.7
+ORD0338,CUST0329,Samsung,Samsung Business M1,Business,Apple M1,32GB,256GB SSD,17.3,Linux,97616.07,15,82973.66,3,248920.98,Cash on Delivery,Mumbai,2024-10-24,Returned,3.8
+ORD0339,CUST0098,HP,HP Budget M2,Budget,Apple M2,4GB,512GB SSD,17.3,Linux,49514.92,0,49514.92,3,148544.76,UPI,Ahmedabad,2024-09-13,Cancelled,4.9
+ORD0340,CUST0257,Asus,Asus Ultrabook M2,Ultrabook,Apple M2,8GB,1TB HDD,15.6,Windows 11,118995.3,5,113045.54,2,226091.08,Credit Card,Bangalore,2023-11-27,Returned,2.7
+ORD0341,CUST0333,Lenovo,Lenovo Budget M1,Budget,Apple M1,16GB,1TB HDD,13.3,Windows 10,33610.42,25,25207.81,1,25207.81,Cash on Delivery,Bangalore,2023-02-15,Delivered,3.3
+ORD0342,CUST0394,HP,HP Gaming M2,Gaming,Apple M2,16GB,256GB SSD,17.3,Linux,161762.34,20,129409.87,3,388229.61,Debit Card,Pune,2024-07-06,Returned,3.5
+ORD0343,CUST0068,Lenovo,Lenovo Business i7,Business,Intel i7,8GB,512GB SSD + 1TB HDD,13.3,Linux,64644.98,25,48483.74,2,96967.48,Debit Card,Mumbai,2022-11-10,Returned,2.8
+ORD0344,CUST0210,Asus,Asus Gaming M2,Gaming,Apple M2,32GB,1TB HDD,17.3,Windows 11,145117.75,15,123350.09,1,123350.09,Net Banking,Delhi,2024-10-07,Returned,3.7
+ORD0345,CUST0017,Dell,Dell Business Ryzen,Business,AMD Ryzen 5,64GB,512GB SSD + 1TB HDD,17.3,Windows 10,43913.5,5,41717.82,1,41717.82,Cash on Delivery,Hyderabad,2022-06-21,Processing,2.9
+ORD0346,CUST0234,HP,HP Gaming i5,Gaming,Intel i5,32GB,512GB SSD,14.0,macOS,145552.57,25,109164.43,3,327493.29,Cash on Delivery,Pune,2024-10-20,Delivered,2.9
+ORD0347,CUST0141,HP,HP Ultrabook Ryzen,Ultrabook,AMD Ryzen 7,16GB,1TB HDD,13.3,Linux,134330.96,0,134330.96,2,268661.92,UPI,Kolkata,2022-03-16,Returned,4.2
+ORD0348,CUST0435,Apple,Apple Business i3,Business,Intel i3,4GB,2TB HDD,17.3,Windows 11,78693.04,25,59019.78,3,177059.34,UPI,Hyderabad,2023-12-26,Returned,3.6
+ORD0349,CUST0013,Acer,Acer Business M2,Business,Apple M2,64GB,512GB SSD + 1TB HDD,16.0,Linux,104638.43,20,83710.74,1,83710.74,Net Banking,Delhi,2022-05-23,Shipped,2.5
+ORD0350,CUST0260,MSI,MSI Budget i3,Budget,Intel i3,16GB,1TB SSD,17.3,Windows 10,20338.92,5,19321.97,3,57965.91,EMI,Pune,2022-05-10,Delivered,3.3
+ORD0351,CUST0243,HP,HP Ultrabook Ryzen,Ultrabook,AMD Ryzen 7,32GB,512GB SSD + 1TB HDD,17.3,Windows 11,133204.28,5,126544.07,2,253088.14,Credit Card,Bangalore,2024-06-27,Cancelled,3.7
+ORD0352,CUST0351,Lenovo,Lenovo Budget Ryzen,Budget,AMD Ryzen 7,32GB,1TB HDD,13.3,macOS,36948.28,25,27711.21,2,55422.42,UPI,Pune,2022-09-18,Delivered,3.0
+ORD0353,CUST0162,Lenovo,Lenovo Ultrabook i3,Ultrabook,Intel i3,16GB,1TB HDD,17.3,Windows 10,107098.16,15,91033.44,1,91033.44,Cash on Delivery,Mumbai,2023-02-20,Processing,4.3
+ORD0354,CUST0468,MSI,MSI Gaming M2,Gaming,Apple M2,8GB,1TB SSD,16.0,macOS,90259.58,10,81233.62,1,81233.62,Credit Card,Ahmedabad,2022-06-04,Returned,4.4
+ORD0355,CUST0106,Dell,Dell Budget i7,Budget,Intel i7,8GB,1TB SSD,16.0,macOS,43266.0,5,41102.7,1,41102.7,Cash on Delivery,Mumbai,2024-09-27,Cancelled,5.0
+ORD0356,CUST0296,MSI,MSI Workstation i5,Workstation,Intel i5,4GB,1TB SSD,13.3,Windows 11,136659.26,0,136659.26,1,136659.26,UPI,Chennai,2024-11-17,Processing,3.3
+ORD0357,CUST0319,Apple,Apple Business Ryzen,Business,AMD Ryzen 5,16GB,2TB HDD,15.6,Linux,93689.92,10,84320.93,1,84320.93,EMI,Delhi,2022-05-06,Shipped,2.5
+ORD0358,CUST0015,Acer,Acer Workstation Ryzen,Workstation,AMD Ryzen 7,16GB,512GB SSD,15.6,Windows 10,109116.75,10,98205.07,3,294615.21,Net Banking,Mumbai,2023-09-11,Delivered,2.6
+ORD0359,CUST0415,MSI,MSI Gaming i5,Gaming,Intel i5,32GB,1TB HDD,14.0,Linux,146284.15,10,131655.73,2,263311.46,EMI,Delhi,2024-04-27,Cancelled,4.4
+ORD0360,CUST0201,Lenovo,Lenovo Gaming M2,Gaming,Apple M2,4GB,1TB HDD,15.6,Linux,125876.42,5,119582.6,1,119582.6,Debit Card,Pune,2023-10-28,Processing,4.8
+ORD0361,CUST0261,Samsung,Samsung Budget i3,Budget,Intel i3,4GB,1TB HDD,13.3,macOS,34359.56,5,32641.58,2,65283.16,Credit Card,Kolkata,2024-06-25,Delivered,3.9
+ORD0362,CUST0197,Acer,Acer Workstation i5,Workstation,Intel i5,16GB,2TB HDD,16.0,Linux,180391.11,5,171371.55,3,514114.65,Credit Card,Pune,2022-09-08,Shipped,4.9
+ORD0363,CUST0306,MSI,MSI Budget Ryzen,Budget,AMD Ryzen 7,64GB,512GB SSD + 1TB HDD,14.0,Windows 10,39878.37,0,39878.37,3,119635.11,Net Banking,Pune,2023-10-23,Returned,2.8
+ORD0364,CUST0047,HP,HP Budget i7,Budget,Intel i7,16GB,1TB HDD,13.3,Windows 11,40565.26,20,32452.21,2,64904.42,Debit Card,Bangalore,2024-08-11,Returned,4.2
+ORD0365,CUST0407,Dell,Dell Business i7,Business,Intel i7,32GB,2TB HDD,15.6,Linux,89245.77,15,75858.9,1,75858.9,Cash on Delivery,Hyderabad,2023-11-07,Cancelled,3.2
+ORD0366,CUST0421,Acer,Acer Gaming i3,Gaming,Intel i3,64GB,2TB HDD,16.0,Windows 10,179350.73,0,179350.73,2,358701.46,UPI,Delhi,2022-01-18,Processing,4.3
+ORD0367,CUST0097,Dell,Dell Business M1,Business,Apple M1,64GB,1TB HDD,15.6,Linux,72482.61,15,61610.22,3,184830.66,EMI,Kolkata,2022-11-07,Processing,3.7
+ORD0368,CUST0070,MSI,MSI Business Ryzen,Business,AMD Ryzen 5,8GB,512GB SSD,13.3,Windows 11,91871.14,5,87277.58,3,261832.74,Credit Card,Bangalore,2023-11-16,Cancelled,4.9
+ORD0369,CUST0004,Samsung,Samsung Workstation M1,Workstation,Apple M1,64GB,512GB SSD,16.0,Linux,173848.51,15,147771.23,2,295542.46,EMI,Ahmedabad,2022-04-12,Shipped,3.6
+ORD0370,CUST0375,Asus,Asus Budget Ryzen,Budget,AMD Ryzen 7,4GB,256GB SSD,17.3,Linux,41146.48,0,41146.48,3,123439.44,EMI,Hyderabad,2022-12-16,Cancelled,2.9
+ORD0371,CUST0464,HP,HP Workstation i5,Workstation,Intel i5,8GB,1TB HDD,13.3,macOS,184216.65,10,165794.98,3,497384.94,Net Banking,Pune,2023-01-25,Cancelled,3.6
+ORD0372,CUST0294,Acer,Acer Ultrabook Ryzen,Ultrabook,AMD Ryzen 5,8GB,256GB SSD,17.3,macOS,122697.17,20,98157.74,2,196315.48,Credit Card,Hyderabad,2023-11-02,Returned,3.9
+ORD0373,CUST0132,Dell,Dell Ultrabook M2,Ultrabook,Apple M2,4GB,512GB SSD,17.3,Windows 11,135144.53,10,121630.08,2,243260.16,Credit Card,Delhi,2023-10-05,Returned,3.2
+ORD0374,CUST0044,Lenovo,Lenovo Workstation i7,Workstation,Intel i7,32GB,1TB SSD,14.0,macOS,213029.71,5,202378.22,2,404756.44,Debit Card,Bangalore,2022-09-06,Cancelled,3.4
+ORD0375,CUST0238,MSI,MSI Budget i9,Budget,Intel i9,32GB,512GB SSD + 1TB HDD,14.0,Windows 10,37332.72,10,33599.45,1,33599.45,Net Banking,Ahmedabad,2022-05-21,Processing,2.6
+ORD0376,CUST0162,Samsung,Samsung Workstation i9,Workstation,Intel i9,32GB,512GB SSD + 1TB HDD,16.0,Linux,124646.28,20,99717.02,2,199434.04,EMI,Mumbai,2023-05-01,Delivered,3.5
+ORD0377,CUST0345,Acer,Acer Budget Ryzen,Budget,AMD Ryzen 5,16GB,1TB SSD,15.6,Windows 11,27660.32,20,22128.26,2,44256.52,EMI,Chennai,2024-11-15,Returned,3.1
+ORD0378,CUST0372,Acer,Acer Business Ryzen,Business,AMD Ryzen 7,64GB,256GB SSD,13.3,Windows 11,40956.91,0,40956.91,3,122870.73,UPI,Hyderabad,2023-11-04,Shipped,3.4
+ORD0379,CUST0392,Dell,Dell Gaming i5,Gaming,Intel i5,4GB,2TB HDD,14.0,Windows 11,159130.51,0,159130.51,1,159130.51,Cash on Delivery,Bangalore,2022-10-28,Delivered,3.4
+ORD0380,CUST0400,Lenovo,Lenovo Ultrabook Ryzen,Ultrabook,AMD Ryzen 5,32GB,512GB SSD + 1TB HDD,13.3,Linux,142269.54,10,128042.59,2,256085.18,Credit Card,Hyderabad,2023-11-23,Delivered,3.1
+ORD0381,CUST0056,MSI,MSI Budget Ryzen,Budget,AMD Ryzen 7,4GB,1TB SSD,15.6,Windows 10,33217.24,15,28234.65,1,28234.65,Debit Card,Kolkata,2022-07-20,Shipped,4.1
+ORD0382,CUST0001,HP,HP Budget Ryzen,Budget,AMD Ryzen 5,4GB,256GB SSD,13.3,Windows 11,37140.34,10,33426.31,2,66852.62,Credit Card,Kolkata,2022-08-01,Processing,4.1
+ORD0383,CUST0197,Lenovo,Lenovo Ultrabook M1,Ultrabook,Apple M1,64GB,256GB SSD,17.3,Linux,97813.94,15,83141.85,3,249425.55,Cash on Delivery,Ahmedabad,2024-02-25,Delivered,3.1
+ORD0384,CUST0091,Acer,Acer Ultrabook Ryzen,Ultrabook,AMD Ryzen 5,32GB,256GB SSD,13.3,macOS,103462.63,10,93116.37,1,93116.37,EMI,Mumbai,2023-08-27,Cancelled,4.1
+ORD0385,CUST0013,Apple,Apple Ultrabook M1,Ultrabook,Apple M1,4GB,512GB SSD + 1TB HDD,15.6,Linux,58486.25,25,43864.69,2,87729.38,Cash on Delivery,Chennai,2022-04-24,Cancelled,2.6
+ORD0386,CUST0109,MSI,MSI Gaming Ryzen,Gaming,AMD Ryzen 5,32GB,2TB HDD,16.0,Windows 11,65185.98,0,65185.98,2,130371.96,Cash on Delivery,Ahmedabad,2022-12-26,Returned,3.5
+ORD0387,CUST0008,Lenovo,Lenovo Workstation i9,Workstation,Intel i9,4GB,256GB SSD,14.0,Linux,191151.36,15,162478.66,3,487435.98,Debit Card,Mumbai,2024-04-02,Processing,4.1
+ORD0388,CUST0428,HP,HP Budget i7,Budget,Intel i7,64GB,256GB SSD,13.3,Windows 11,34914.3,20,27931.44,1,27931.44,Cash on Delivery,Kolkata,2023-04-03,Processing,3.3
+ORD0389,CUST0284,HP,HP Workstation i7,Workstation,Intel i7,16GB,512GB SSD,13.3,Windows 10,137035.63,0,137035.63,2,274071.26,Debit Card,Ahmedabad,2022-07-05,Shipped,4.2
+ORD0390,CUST0304,Dell,Dell Business i5,Business,Intel i5,64GB,1TB HDD,14.0,Windows 11,110370.16,0,110370.16,1,110370.16,UPI,Kolkata,2022-03-01,Cancelled,4.3
+ORD0391,CUST0256,Lenovo,Lenovo Business i7,Business,Intel i7,16GB,2TB HDD,16.0,Linux,59140.3,5,56183.29,3,168549.87,EMI,Delhi,2024-01-23,Processing,3.0
+ORD0392,CUST0395,Acer,Acer Budget i3,Budget,Intel i3,64GB,512GB SSD,14.0,Windows 11,49598.11,0,49598.11,3,148794.33,Cash on Delivery,Chennai,2024-09-12,Processing,3.0
+ORD0393,CUST0223,Dell,Dell Business i5,Business,Intel i5,8GB,512GB SSD + 1TB HDD,16.0,Linux,54105.91,25,40579.43,1,40579.43,UPI,Pune,2023-11-02,Returned,3.2
+ORD0394,CUST0304,Samsung,Samsung Gaming i5,Gaming,Intel i5,4GB,2TB HDD,14.0,Windows 10,169968.88,15,144473.55,3,433420.65,EMI,Pune,2022-02-04,Cancelled,4.3
+ORD0395,CUST0249,Apple,Apple Ultrabook i9,Ultrabook,Intel i9,4GB,1TB SSD,14.0,Windows 11,73711.84,15,62655.06,1,62655.06,Credit Card,Kolkata,2022-04-13,Shipped,3.7
+ORD0396,CUST0017,Apple,Apple Workstation M2,Workstation,Apple M2,8GB,1TB HDD,15.6,Windows 10,157815.83,5,149925.04,3,449775.12,Cash on Delivery,Mumbai,2022-05-12,Processing,3.3
+ORD0397,CUST0296,Lenovo,Lenovo Gaming M2,Gaming,Apple M2,32GB,1TB HDD,14.0,macOS,90779.5,10,81701.55,3,245104.65,EMI,Chennai,2024-11-06,Delivered,4.8
+ORD0398,CUST0297,MSI,MSI Workstation M2,Workstation,Apple M2,8GB,2TB HDD,16.0,Linux,127459.05,25,95594.29,2,191188.58,Debit Card,Bangalore,2022-04-24,Returned,3.3
+ORD0399,CUST0124,Dell,Dell Budget i3,Budget,Intel i3,4GB,1TB HDD,17.3,Windows 11,32770.93,15,27855.29,2,55710.58,Credit Card,Mumbai,2022-12-26,Cancelled,3.6
+ORD0400,CUST0013,Apple,Apple Business Ryzen,Business,AMD Ryzen 7,16GB,512GB SSD,13.3,Windows 11,78382.64,10,70544.38,1,70544.38,Net Banking,Ahmedabad,2024-08-23,Shipped,4.4
+ORD0401,CUST0139,MSI,MSI Business Ryzen,Business,AMD Ryzen 7,32GB,512GB SSD + 1TB HDD,13.3,Windows 11,70790.34,25,53092.75,2,106185.5,Cash on Delivery,Chennai,2023-01-17,Delivered,3.6
+ORD0402,CUST0035,Acer,Acer Gaming Ryzen,Gaming,AMD Ryzen 7,4GB,256GB SSD,16.0,macOS,125149.4,0,125149.4,2,250298.8,EMI,Chennai,2024-03-12,Shipped,3.9
+ORD0403,CUST0142,Acer,Acer Business i5,Business,Intel i5,32GB,512GB SSD + 1TB HDD,17.3,Windows 10,100253.88,5,95241.19,2,190482.38,Credit Card,Delhi,2024-05-12,Processing,4.2
+ORD0404,CUST0345,Acer,Acer Budget M2,Budget,Apple M2,64GB,2TB HDD,13.3,Linux,41294.76,25,30971.07,3,92913.21,Cash on Delivery,Delhi,2024-08-10,Shipped,3.4
+ORD0405,CUST0105,Samsung,Samsung Gaming i5,Gaming,Intel i5,32GB,512GB SSD,15.6,Windows 11,75311.09,10,67779.98,1,67779.98,EMI,Mumbai,2023-03-23,Processing,2.9
+ORD0406,CUST0119,MSI,MSI Workstation i7,Workstation,Intel i7,32GB,1TB SSD,16.0,Linux,205410.57,0,205410.57,2,410821.14,EMI,Pune,2022-02-07,Cancelled,4.7
+ORD0407,CUST0117,Acer,Acer Ultrabook M2,Ultrabook,Apple M2,64GB,512GB SSD + 1TB HDD,17.3,Linux,95800.71,20,76640.57,1,76640.57,Net Banking,Pune,2022-05-26,Processing,4.5
+ORD0408,CUST0407,Dell,Dell Business Ryzen,Business,AMD Ryzen 7,16GB,1TB HDD,14.0,Windows 10,96944.97,10,87250.47,1,87250.47,Debit Card,Bangalore,2024-12-06,Shipped,4.8
+ORD0409,CUST0177,HP,HP Gaming Ryzen,Gaming,AMD Ryzen 7,64GB,512GB SSD,16.0,macOS,111754.1,5,106166.4,3,318499.2,Debit Card,Pune,2024-01-23,Cancelled,3.3
+ORD0410,CUST0260,Lenovo,Lenovo Workstation Ryzen,Workstation,AMD Ryzen 5,4GB,256GB SSD,16.0,Linux,210648.09,15,179050.88,2,358101.76,UPI,Hyderabad,2024-01-05,Cancelled,3.9
+ORD0411,CUST0158,Asus,Asus Workstation i7,Workstation,Intel i7,64GB,512GB SSD + 1TB HDD,16.0,macOS,197154.99,25,147866.24,2,295732.48,Credit Card,Kolkata,2024-03-02,Returned,3.9
+ORD0412,CUST0229,Apple,Apple Budget Ryzen,Budget,AMD Ryzen 7,4GB,1TB SSD,13.3,Windows 10,37502.94,5,35627.79,2,71255.58,Cash on Delivery,Delhi,2022-01-07,Returned,3.8
+ORD0413,CUST0191,MSI,MSI Business M2,Business,Apple M2,16GB,2TB HDD,17.3,Windows 11,112675.76,10,101408.18,2,202816.36,Credit Card,Hyderabad,2023-12-05,Processing,3.4
+ORD0414,CUST0218,Acer,Acer Ultrabook M2,Ultrabook,Apple M2,64GB,256GB SSD,14.0,Linux,124152.77,15,105529.85,2,211059.7,Cash on Delivery,Kolkata,2024-03-10,Shipped,4.9
+ORD0415,CUST0140,HP,HP Business i9,Business,Intel i9,16GB,1TB HDD,17.3,macOS,45289.26,20,36231.41,2,72462.82,Net Banking,Bangalore,2023-01-03,Returned,4.1
+ORD0416,CUST0379,Samsung,Samsung Workstation i7,Workstation,Intel i7,8GB,512GB SSD,16.0,macOS,174157.38,0,174157.38,2,348314.76,Net Banking,Chennai,2023-10-27,Delivered,3.7
+ORD0417,CUST0015,Dell,Dell Business Ryzen,Business,AMD Ryzen 5,16GB,512GB SSD + 1TB HDD,16.0,Windows 11,92305.04,10,83074.54,2,166149.08,Credit Card,Hyderabad,2024-08-06,Cancelled,4.1
+ORD0418,CUST0376,HP,HP Workstation Ryzen,Workstation,AMD Ryzen 7,64GB,1TB HDD,17.3,Linux,227618.81,25,170714.11,3,512142.33,EMI,Mumbai,2022-12-16,Processing,3.4
+ORD0419,CUST0183,Lenovo,Lenovo Workstation i3,Workstation,Intel i3,8GB,1TB SSD,16.0,Windows 10,140755.53,0,140755.53,2,281511.06,Credit Card,Hyderabad,2024-07-12,Processing,4.8
+ORD0420,CUST0353,HP,HP Workstation i9,Workstation,Intel i9,8GB,256GB SSD,17.3,Windows 10,172431.1,10,155187.99,3,465563.97,UPI,Delhi,2023-05-26,Returned,4.2
+ORD0421,CUST0114,Acer,Acer Business i3,Business,Intel i3,8GB,2TB HDD,15.6,macOS,102304.63,15,86958.94,2,173917.88,Debit Card,Delhi,2022-02-06,Cancelled,2.9
+ORD0422,CUST0497,Samsung,Samsung Gaming i5,Gaming,Intel i5,8GB,256GB SSD,16.0,macOS,103620.29,10,93258.26,1,93258.26,UPI,Bangalore,2024-08-27,Processing,3.8
+ORD0423,CUST0058,Dell,Dell Gaming i9,Gaming,Intel i9,8GB,512GB SSD + 1TB HDD,14.0,Windows 10,103039.97,5,97887.97,1,97887.97,Credit Card,Mumbai,2024-07-03,Cancelled,4.4
+ORD0424,CUST0050,MSI,MSI Gaming i9,Gaming,Intel i9,4GB,256GB SSD,17.3,Windows 11,125671.53,10,113104.38,1,113104.38,Credit Card,Chennai,2024-05-03,Returned,2.5
+ORD0425,CUST0259,Apple,Apple Business Ryzen,Business,AMD Ryzen 7,4GB,256GB SSD,14.0,macOS,115903.33,10,104313.0,2,208626.0,EMI,Delhi,2024-09-06,Delivered,4.0
+ORD0426,CUST0302,Dell,Dell Workstation i9,Workstation,Intel i9,8GB,1TB SSD,14.0,Windows 11,245508.58,0,245508.58,1,245508.58,Debit Card,Ahmedabad,2023-12-17,Delivered,3.4
+ORD0427,CUST0391,Lenovo,Lenovo Ultrabook M1,Ultrabook,Apple M1,32GB,512GB SSD,17.3,Windows 10,90757.8,10,81682.02,1,81682.02,UPI,Hyderabad,2024-02-15,Returned,2.8
+ORD0428,CUST0149,Dell,Dell Gaming Ryzen,Gaming,AMD Ryzen 7,32GB,256GB SSD,16.0,macOS,123972.41,25,92979.31,2,185958.62,Net Banking,Chennai,2022-08-22,Delivered,3.9
+ORD0429,CUST0206,Samsung,Samsung Ultrabook i7,Ultrabook,Intel i7,4GB,512GB SSD + 1TB HDD,16.0,Windows 11,89636.98,20,71709.58,3,215128.74,Cash on Delivery,Delhi,2022-02-22,Shipped,2.9
+ORD0430,CUST0304,HP,HP Ultrabook i9,Ultrabook,Intel i9,16GB,512GB SSD,17.3,Linux,62276.22,15,52934.79,3,158804.37,UPI,Kolkata,2024-05-16,Processing,4.4
+ORD0431,CUST0483,Samsung,Samsung Workstation M1,Workstation,Apple M1,32GB,2TB HDD,15.6,Windows 10,210559.92,0,210559.92,1,210559.92,Debit Card,Mumbai,2023-08-09,Delivered,3.1
+ORD0432,CUST0393,Dell,Dell Gaming M2,Gaming,Apple M2,4GB,512GB SSD,16.0,macOS,81383.13,20,65106.5,3,195319.5,Net Banking,Ahmedabad,2024-02-04,Shipped,4.4
+ORD0433,CUST0061,Asus,Asus Budget M2,Budget,Apple M2,64GB,1TB SSD,17.3,macOS,44284.45,20,35427.56,3,106282.68,Net Banking,Ahmedabad,2023-01-01,Processing,4.7
+ORD0434,CUST0250,MSI,MSI Budget M2,Budget,Apple M2,4GB,256GB SSD,14.0,macOS,46541.01,5,44213.96,2,88427.92,Credit Card,Ahmedabad,2023-03-14,Returned,4.3
+ORD0435,CUST0015,Samsung,Samsung Budget i7,Budget,Intel i7,64GB,256GB SSD,16.0,macOS,34840.73,15,29614.62,3,88843.86,EMI,Mumbai,2023-06-22,Shipped,3.3
+ORD0436,CUST0121,Acer,Acer Ultrabook i3,Ultrabook,Intel i3,16GB,1TB HDD,13.3,Linux,84514.3,10,76062.87,2,152125.74,Cash on Delivery,Hyderabad,2024-01-12,Returned,3.1
+ORD0437,CUST0216,HP,HP Gaming Ryzen,Gaming,AMD Ryzen 5,4GB,1TB SSD,14.0,Windows 11,135378.35,0,135378.35,2,270756.7,UPI,Mumbai,2024-07-22,Cancelled,3.8
+ORD0438,CUST0416,Dell,Dell Ultrabook M1,Ultrabook,Apple M1,64GB,1TB HDD,15.6,Windows 11,130832.66,0,130832.66,3,392497.98,Cash on Delivery,Pune,2023-04-22,Shipped,3.7
+ORD0439,CUST0491,Asus,Asus Ultrabook M1,Ultrabook,Apple M1,8GB,1TB HDD,13.3,Windows 10,78735.56,0,78735.56,2,157471.12,Credit Card,Delhi,2022-07-19,Returned,4.1
+ORD0440,CUST0222,Acer,Acer Ultrabook i5,Ultrabook,Intel i5,64GB,2TB HDD,16.0,Linux,70973.92,0,70973.92,3,212921.76,Cash on Delivery,Pune,2024-05-27,Shipped,4.5
+ORD0441,CUST0339,MSI,MSI Budget Ryzen,Budget,AMD Ryzen 5,64GB,2TB HDD,16.0,Windows 10,46426.9,25,34820.18,3,104460.54,Cash on Delivery,Ahmedabad,2024-03-17,Processing,3.7
+ORD0442,CUST0441,MSI,MSI Workstation i3,Workstation,Intel i3,64GB,512GB SSD,15.6,Linux,105116.43,5,99860.61,3,299581.83,Credit Card,Chennai,2023-05-22,Cancelled,3.5
+ORD0443,CUST0159,Asus,Asus Ultrabook i7,Ultrabook,Intel i7,16GB,512GB SSD + 1TB HDD,17.3,Windows 10,90586.59,0,90586.59,1,90586.59,Net Banking,Ahmedabad,2022-01-07,Returned,4.5
+ORD0444,CUST0494,MSI,MSI Budget i3,Budget,Intel i3,8GB,512GB SSD,15.6,Windows 10,20874.26,10,18786.83,3,56360.49,Cash on Delivery,Ahmedabad,2024-03-18,Delivered,4.6
+ORD0445,CUST0121,Dell,Dell Gaming Ryzen,Gaming,AMD Ryzen 7,64GB,1TB SSD,13.3,Linux,185548.25,25,139161.19,3,417483.57,Credit Card,Delhi,2024-07-03,Returned,4.6
+ORD0446,CUST0217,Asus,Asus Budget i5,Budget,Intel i5,8GB,2TB HDD,13.3,macOS,29878.58,20,23902.86,3,71708.58,Debit Card,Bangalore,2024-12-13,Delivered,3.1
+ORD0447,CUST0350,Lenovo,Lenovo Business Ryzen,Business,AMD Ryzen 5,32GB,1TB HDD,15.6,Windows 11,79228.69,10,71305.82,3,213917.46,Debit Card,Hyderabad,2024-06-04,Shipped,3.6
+ORD0448,CUST0197,Acer,Acer Budget Ryzen,Budget,AMD Ryzen 7,16GB,256GB SSD,17.3,Windows 11,45244.19,25,33933.14,1,33933.14,UPI,Pune,2022-11-23,Delivered,3.1
+ORD0449,CUST0451,Apple,Apple Budget M1,Budget,Apple M1,4GB,1TB HDD,15.6,macOS,22707.51,5,21572.13,2,43144.26,Cash on Delivery,Kolkata,2023-03-07,Delivered,4.1
+ORD0450,CUST0216,Asus,Asus Gaming M2,Gaming,Apple M2,32GB,512GB SSD + 1TB HDD,16.0,macOS,160434.04,0,160434.04,1,160434.04,EMI,Pune,2024-05-23,Cancelled,2.7
+ORD0451,CUST0128,Dell,Dell Gaming i7,Gaming,Intel i7,32GB,512GB SSD + 1TB HDD,14.0,Windows 11,116092.66,25,87069.49,2,174138.98,EMI,Bangalore,2022-10-11,Returned,2.8
+ORD0452,CUST0189,MSI,MSI Ultrabook M2,Ultrabook,Apple M2,32GB,512GB SSD + 1TB HDD,14.0,macOS,67347.9,20,53878.32,2,107756.64,Debit Card,Kolkata,2022-05-26,Cancelled,2.7
+ORD0453,CUST0317,Apple,Apple Gaming i3,Gaming,Intel i3,64GB,512GB SSD + 1TB HDD,17.3,Windows 10,186958.27,15,158914.53,1,158914.53,Net Banking,Hyderabad,2022-12-09,Shipped,2.6
+ORD0454,CUST0098,HP,HP Ultrabook i7,Ultrabook,Intel i7,64GB,256GB SSD,13.3,Linux,127335.93,15,108235.54,3,324706.62,UPI,Hyderabad,2022-02-16,Cancelled,4.3
+ORD0455,CUST0500,MSI,MSI Business M1,Business,Apple M1,8GB,2TB HDD,14.0,macOS,98136.65,5,93229.82,2,186459.64,UPI,Chennai,2022-07-06,Returned,2.6
+ORD0456,CUST0197,Samsung,Samsung Business Ryzen,Business,AMD Ryzen 7,64GB,512GB SSD + 1TB HDD,16.0,Windows 11,40825.62,5,38784.34,2,77568.68,Cash on Delivery,Kolkata,2024-07-23,Returned,3.0
+ORD0457,CUST0415,Asus,Asus Gaming i5,Gaming,Intel i5,64GB,256GB SSD,13.3,macOS,190349.05,15,161796.69,2,323593.38,Credit Card,Mumbai,2024-11-20,Processing,4.3
+ORD0458,CUST0068,MSI,MSI Ultrabook M1,Ultrabook,Apple M1,16GB,512GB SSD,17.3,Windows 11,108048.69,10,97243.82,1,97243.82,Credit Card,Pune,2023-08-17,Returned,4.7
+ORD0459,CUST0135,MSI,MSI Business Ryzen,Business,AMD Ryzen 5,4GB,1TB SSD,13.3,Windows 10,79936.85,10,71943.17,3,215829.51,EMI,Hyderabad,2023-07-12,Returned,4.8
+ORD0460,CUST0028,Acer,Acer Budget i7,Budget,Intel i7,16GB,512GB SSD + 1TB HDD,16.0,Windows 10,36670.24,25,27502.68,3,82508.04,Debit Card,Bangalore,2022-08-26,Delivered,3.0
+ORD0461,CUST0434,Samsung,Samsung Ultrabook i7,Ultrabook,Intel i7,32GB,1TB HDD,13.3,Linux,54079.17,10,48671.25,3,146013.75,Cash on Delivery,Bangalore,2023-08-18,Delivered,3.7
+ORD0462,CUST0293,Acer,Acer Gaming i9,Gaming,Intel i9,16GB,512GB SSD,14.0,macOS,138854.63,25,104140.97,3,312422.91,Debit Card,Kolkata,2022-10-07,Delivered,3.8
+ORD0463,CUST0236,Apple,Apple Budget i5,Budget,Intel i5,16GB,256GB SSD,15.6,Windows 11,31825.09,20,25460.07,1,25460.07,Cash on Delivery,Ahmedabad,2022-06-27,Cancelled,2.6
+ORD0464,CUST0025,Asus,Asus Workstation i3,Workstation,Intel i3,16GB,256GB SSD,17.3,Linux,135235.63,25,101426.72,3,304280.16,Cash on Delivery,Hyderabad,2022-10-26,Processing,3.0
+ORD0465,CUST0207,Dell,Dell Gaming M1,Gaming,Apple M1,4GB,1TB HDD,15.6,Windows 10,93611.22,15,79569.54,1,79569.54,UPI,Bangalore,2022-04-01,Delivered,3.5
+ORD0466,CUST0199,Asus,Asus Budget M1,Budget,Apple M1,16GB,512GB SSD + 1TB HDD,17.3,Windows 10,30771.33,0,30771.33,2,61542.66,Net Banking,Hyderabad,2023-04-17,Returned,3.6
+ORD0467,CUST0332,MSI,MSI Gaming M1,Gaming,Apple M1,16GB,2TB HDD,14.0,Linux,148296.08,0,148296.08,1,148296.08,Cash on Delivery,Bangalore,2023-06-17,Cancelled,4.2
+ORD0468,CUST0292,HP,HP Ultrabook M2,Ultrabook,Apple M2,32GB,256GB SSD,16.0,macOS,64860.65,5,61617.62,3,184852.86,Credit Card,Delhi,2024-04-10,Delivered,3.6
+ORD0469,CUST0339,HP,HP Workstation M1,Workstation,Apple M1,32GB,256GB SSD,16.0,macOS,140427.8,20,112342.24,1,112342.24,Net Banking,Bangalore,2022-09-25,Shipped,2.8
+ORD0470,CUST0471,MSI,MSI Gaming i5,Gaming,Intel i5,32GB,512GB SSD + 1TB HDD,15.6,macOS,142209.17,15,120877.79,3,362633.37,Debit Card,Chennai,2023-10-15,Shipped,3.4
+ORD0471,CUST0208,HP,HP Workstation Ryzen,Workstation,AMD Ryzen 5,4GB,1TB HDD,17.3,Windows 11,80994.0,0,80994.0,1,80994.0,Cash on Delivery,Ahmedabad,2023-11-06,Processing,3.7
+ORD0472,CUST0075,Acer,Acer Budget Ryzen,Budget,AMD Ryzen 5,4GB,512GB SSD,14.0,Windows 11,25724.06,0,25724.06,3,77172.18,Cash on Delivery,Chennai,2022-01-07,Cancelled,3.7
+ORD0473,CUST0242,Apple,Apple Gaming Ryzen,Gaming,AMD Ryzen 5,32GB,512GB SSD,16.0,Linux,63054.36,5,59901.64,1,59901.64,Credit Card,Ahmedabad,2023-12-24,Returned,4.9
+ORD0474,CUST0306,Apple,Apple Business Ryzen,Business,AMD Ryzen 5,64GB,1TB HDD,13.3,macOS,40629.94,25,30472.46,3,91417.38,Cash on Delivery,Hyderabad,2023-07-14,Delivered,4.3
+ORD0475,CUST0033,Samsung,Samsung Budget M2,Budget,Apple M2,64GB,2TB HDD,17.3,Linux,26957.17,0,26957.17,3,80871.51,UPI,Kolkata,2024-07-01,Cancelled,3.3
+ORD0476,CUST0113,HP,HP Budget Ryzen,Budget,AMD Ryzen 7,32GB,512GB SSD + 1TB HDD,16.0,Windows 11,24840.0,25,18630.0,1,18630.0,EMI,Pune,2023-06-16,Returned,3.1
+ORD0477,CUST0342,Samsung,Samsung Business Ryzen,Business,AMD Ryzen 5,32GB,1TB HDD,15.6,Linux,103980.4,5,98781.38,3,296344.14,Net Banking,Bangalore,2024-05-07,Shipped,4.4
+ORD0478,CUST0082,Apple,Apple Business M2,Business,Apple M2,4GB,1TB HDD,16.0,macOS,58777.51,20,47022.01,1,47022.01,Debit Card,Mumbai,2023-06-01,Delivered,3.4
+ORD0479,CUST0078,Acer,Acer Budget i5,Budget,Intel i5,64GB,512GB SSD,13.3,Windows 10,34590.96,10,31131.86,2,62263.72,Cash on Delivery,Delhi,2024-01-25,Delivered,3.2
+ORD0480,CUST0106,Samsung,Samsung Budget i5,Budget,Intel i5,4GB,2TB HDD,17.3,Windows 11,44708.31,0,44708.31,3,134124.93,UPI,Bangalore,2024-03-04,Processing,2.8
+ORD0481,CUST0415,Samsung,Samsung Workstation M2,Workstation,Apple M2,4GB,512GB SSD,15.6,macOS,219257.33,0,219257.33,1,219257.33,Net Banking,Pune,2022-07-15,Processing,3.1
+ORD0482,CUST0071,Lenovo,Lenovo Gaming Ryzen,Gaming,AMD Ryzen 5,16GB,512GB SSD + 1TB HDD,16.0,macOS,148121.66,5,140715.58,1,140715.58,Net Banking,Kolkata,2023-09-25,Cancelled,4.5
+ORD0483,CUST0396,Samsung,Samsung Workstation Ryzen,Workstation,AMD Ryzen 7,4GB,1TB HDD,14.0,Windows 11,201996.38,20,161597.1,1,161597.1,Debit Card,Kolkata,2023-06-03,Delivered,3.5
+ORD0484,CUST0466,MSI,MSI Gaming i7,Gaming,Intel i7,64GB,256GB SSD,17.3,macOS,118702.74,25,89027.06,3,267081.18,UPI,Mumbai,2024-05-18,Processing,4.4
+ORD0485,CUST0276,Lenovo,Lenovo Budget M2,Budget,Apple M2,8GB,2TB HDD,17.3,Linux,40924.13,25,30693.1,2,61386.2,UPI,Kolkata,2023-04-25,Shipped,2.7
+ORD0486,CUST0427,Asus,Asus Business i5,Business,Intel i5,64GB,2TB HDD,15.6,macOS,100563.71,5,95535.52,1,95535.52,UPI,Kolkata,2024-09-01,Returned,3.1
+ORD0487,CUST0233,HP,HP Gaming Ryzen,Gaming,AMD Ryzen 7,16GB,512GB SSD + 1TB HDD,17.3,macOS,77333.82,25,58000.37,1,58000.37,UPI,Chennai,2024-05-15,Returned,4.3
+ORD0488,CUST0099,Apple,Apple Ultrabook Ryzen,Ultrabook,AMD Ryzen 5,16GB,512GB SSD + 1TB HDD,17.3,Windows 10,121435.1,20,97148.08,3,291444.24,UPI,Ahmedabad,2023-02-08,Delivered,3.8
+ORD0489,CUST0207,Lenovo,Lenovo Budget M1,Budget,Apple M1,4GB,256GB SSD,13.3,Linux,46655.28,15,39656.99,1,39656.99,EMI,Kolkata,2023-02-15,Processing,4.2
+ORD0490,CUST0263,Samsung,Samsung Budget M2,Budget,Apple M2,32GB,512GB SSD + 1TB HDD,16.0,Windows 10,24330.39,5,23113.87,2,46227.74,EMI,Delhi,2022-08-23,Shipped,4.9
+ORD0491,CUST0268,Samsung,Samsung Budget i3,Budget,Intel i3,8GB,2TB HDD,15.6,Windows 11,38048.01,15,32340.81,1,32340.81,Debit Card,Delhi,2024-06-04,Processing,3.2
+ORD0492,CUST0420,Asus,Asus Ultrabook Ryzen,Ultrabook,AMD Ryzen 5,16GB,1TB HDD,13.3,Windows 10,64213.98,20,51371.18,2,102742.36,Cash on Delivery,Ahmedabad,2023-05-02,Delivered,3.0
+ORD0493,CUST0427,HP,HP Workstation Ryzen,Workstation,AMD Ryzen 7,4GB,256GB SSD,16.0,Linux,177420.05,20,141936.04,2,283872.08,EMI,Bangalore,2023-07-11,Shipped,4.6
+ORD0494,CUST0174,Samsung,Samsung Budget M2,Budget,Apple M2,8GB,512GB SSD + 1TB HDD,15.6,Windows 11,43994.35,25,32995.76,3,98987.28,EMI,Mumbai,2022-07-14,Cancelled,4.8
+ORD0495,CUST0491,Asus,Asus Gaming i7,Gaming,Intel i7,4GB,2TB HDD,15.6,Windows 11,150147.99,0,150147.99,1,150147.99,EMI,Chennai,2024-09-20,Cancelled,4.4
+ORD0496,CUST0302,Dell,Dell Gaming i7,Gaming,Intel i7,4GB,1TB SSD,14.0,Windows 10,176156.68,20,140925.34,2,281850.68,Credit Card,Ahmedabad,2024-09-03,Delivered,3.3
+ORD0497,CUST0094,Acer,Acer Budget i7,Budget,Intel i7,32GB,256GB SSD,17.3,macOS,31460.33,0,31460.33,1,31460.33,UPI,Delhi,2022-09-04,Shipped,3.2
+ORD0498,CUST0458,Asus,Asus Budget i7,Budget,Intel i7,4GB,2TB HDD,15.6,Windows 10,20815.14,0,20815.14,2,41630.28,UPI,Hyderabad,2023-02-13,Cancelled,2.9
+ORD0499,CUST0284,HP,HP Gaming i9,Gaming,Intel i9,8GB,2TB HDD,17.3,Windows 10,129017.12,20,103213.7,2,206427.4,Net Banking,Delhi,2022-05-04,Cancelled,3.3
+ORD0500,CUST0229,Dell,Dell Budget i9,Budget,Intel i9,4GB,1TB SSD,17.3,Windows 11,27389.48,20,21911.58,3,65734.74,Credit Card,Chennai,2023-03-26,Shipped,3.9
+ORD0501,CUST0478,Acer,Acer Workstation i7,Workstation,Intel i7,8GB,2TB HDD,16.0,Linux,87104.65,15,74038.95,3,222116.85,Net Banking,Hyderabad,2022-11-10,Returned,2.5
+ORD0502,CUST0358,Asus,Asus Budget Ryzen,Budget,AMD Ryzen 7,8GB,2TB HDD,17.3,macOS,21364.54,25,16023.41,3,48070.23,Credit Card,Bangalore,2023-02-19,Returned,2.7
+ORD0503,CUST0175,Asus,Asus Budget i9,Budget,Intel i9,64GB,2TB HDD,15.6,macOS,39055.1,25,29291.32,2,58582.64,Debit Card,Ahmedabad,2024-04-09,Returned,5.0
+ORD0504,CUST0391,Acer,Acer Gaming i7,Gaming,Intel i7,4GB,2TB HDD,16.0,Windows 11,186202.3,25,139651.72,1,139651.72,Net Banking,Delhi,2024-09-14,Delivered,4.3
+ORD0505,CUST0228,Dell,Dell Budget i5,Budget,Intel i5,16GB,1TB HDD,17.3,macOS,31602.53,25,23701.9,1,23701.9,Credit Card,Chennai,2023-08-04,Delivered,4.8
+ORD0506,CUST0362,Asus,Asus Ultrabook i9,Ultrabook,Intel i9,4GB,2TB HDD,15.6,Windows 10,73425.79,15,62411.92,2,124823.84,EMI,Chennai,2023-05-02,Delivered,4.8
+ORD0507,CUST0290,Apple,Apple Budget i5,Budget,Intel i5,16GB,2TB HDD,17.3,Linux,25114.31,5,23858.59,3,71575.77,Debit Card,Delhi,2024-10-24,Returned,4.2
+ORD0508,CUST0349,Lenovo,Lenovo Gaming i7,Gaming,Intel i7,16GB,2TB HDD,14.0,macOS,86859.22,25,65144.42,1,65144.42,EMI,Ahmedabad,2024-11-23,Delivered,4.0
+ORD0509,CUST0115,MSI,MSI Gaming Ryzen,Gaming,AMD Ryzen 7,32GB,1TB HDD,15.6,Windows 11,155224.29,15,131940.65,2,263881.3,Credit Card,Hyderabad,2022-09-12,Cancelled,4.7
+ORD0510,CUST0470,Samsung,Samsung Ultrabook i3,Ultrabook,Intel i3,32GB,512GB SSD,15.6,Windows 11,138009.85,0,138009.85,3,414029.55,Debit Card,Chennai,2023-12-08,Shipped,4.9
+ORD0511,CUST0123,Acer,Acer Ultrabook i5,Ultrabook,Intel i5,4GB,256GB SSD,16.0,Linux,130805.91,20,104644.73,3,313934.19,UPI,Mumbai,2022-05-11,Processing,2.8
+ORD0512,CUST0066,Apple,Apple Gaming M2,Gaming,Apple M2,4GB,512GB SSD + 1TB HDD,16.0,Windows 11,71974.86,0,71974.86,1,71974.86,Credit Card,Ahmedabad,2024-06-13,Delivered,2.7
+ORD0513,CUST0307,Asus,Asus Workstation M1,Workstation,Apple M1,4GB,256GB SSD,13.3,Windows 11,130135.85,15,110615.47,2,221230.94,Cash on Delivery,Mumbai,2023-10-04,Cancelled,3.1
+ORD0514,CUST0056,MSI,MSI Budget M1,Budget,Apple M1,64GB,2TB HDD,13.3,macOS,39527.64,25,29645.73,1,29645.73,Credit Card,Mumbai,2023-09-15,Returned,4.0
+ORD0515,CUST0409,HP,HP Workstation i9,Workstation,Intel i9,64GB,512GB SSD,17.3,macOS,140416.51,15,119354.03,3,358062.09,Credit Card,Mumbai,2022-08-20,Shipped,3.1
+ORD0516,CUST0150,Asus,Asus Workstation M1,Workstation,Apple M1,64GB,512GB SSD + 1TB HDD,15.6,macOS,179223.21,20,143378.57,1,143378.57,UPI,Mumbai,2023-08-05,Returned,4.0
+ORD0517,CUST0244,Lenovo,Lenovo Gaming i9,Gaming,Intel i9,64GB,2TB HDD,13.3,Linux,108134.25,5,102727.54,3,308182.62,Cash on Delivery,Ahmedabad,2023-02-07,Returned,3.0
+ORD0518,CUST0355,Acer,Acer Workstation Ryzen,Workstation,AMD Ryzen 7,64GB,1TB SSD,16.0,macOS,107587.6,15,91449.46,1,91449.46,Debit Card,Ahmedabad,2022-04-16,Returned,4.1
+ORD0519,CUST0059,Apple,Apple Business M2,Business,Apple M2,16GB,512GB SSD + 1TB HDD,16.0,Windows 10,72025.01,0,72025.01,2,144050.02,Debit Card,Hyderabad,2023-02-01,Cancelled,2.6
+ORD0520,CUST0126,Apple,Apple Workstation Ryzen,Workstation,AMD Ryzen 7,4GB,256GB SSD,14.0,Windows 10,128297.15,5,121882.29,2,243764.58,Debit Card,Chennai,2023-03-24,Delivered,4.6
+ORD0521,CUST0415,Lenovo,Lenovo Ultrabook i5,Ultrabook,Intel i5,4GB,512GB SSD + 1TB HDD,14.0,Linux,115486.92,0,115486.92,2,230973.84,UPI,Bangalore,2023-05-07,Returned,3.1
+ORD0522,CUST0126,MSI,MSI Gaming i5,Gaming,Intel i5,8GB,512GB SSD,14.0,Windows 10,134557.66,25,100918.24,2,201836.48,Credit Card,Chennai,2023-10-11,Returned,4.9
+ORD0523,CUST0405,Asus,Asus Business Ryzen,Business,AMD Ryzen 7,8GB,256GB SSD,15.6,Windows 10,108120.21,20,86496.17,2,172992.34,Cash on Delivery,Delhi,2022-12-07,Shipped,4.5
+ORD0524,CUST0243,MSI,MSI Workstation Ryzen,Workstation,AMD Ryzen 7,32GB,2TB HDD,16.0,Windows 10,134709.93,10,121238.94,3,363716.82,UPI,Kolkata,2024-08-23,Returned,4.9
+ORD0525,CUST0044,Dell,Dell Business i9,Business,Intel i9,8GB,1TB HDD,14.0,Linux,57487.5,15,48864.38,2,97728.76,Debit Card,Delhi,2023-03-19,Processing,3.1
+ORD0526,CUST0412,Samsung,Samsung Workstation Ryzen,Workstation,AMD Ryzen 7,8GB,2TB HDD,13.3,Linux,167084.55,10,150376.1,2,300752.2,Net Banking,Pune,2023-08-15,Processing,3.5
+ORD0527,CUST0041,MSI,MSI Gaming i7,Gaming,Intel i7,32GB,512GB SSD,15.6,Windows 11,110273.01,0,110273.01,2,220546.02,UPI,Chennai,2024-09-27,Delivered,3.9
+ORD0528,CUST0098,HP,HP Gaming Ryzen,Gaming,AMD Ryzen 7,4GB,2TB HDD,14.0,macOS,87530.49,10,78777.44,2,157554.88,Cash on Delivery,Bangalore,2024-12-10,Returned,4.6
+ORD0529,CUST0488,Asus,Asus Gaming Ryzen,Gaming,AMD Ryzen 5,16GB,1TB SSD,16.0,Linux,175060.58,25,131295.43,1,131295.43,Debit Card,Kolkata,2024-11-16,Shipped,5.0
+ORD0530,CUST0220,Apple,Apple Business M2,Business,Apple M2,8GB,2TB HDD,17.3,Linux,97800.83,15,83130.71,2,166261.42,Cash on Delivery,Kolkata,2023-02-26,Shipped,4.6
+ORD0531,CUST0215,Samsung,Samsung Budget i3,Budget,Intel i3,16GB,512GB SSD,17.3,Windows 10,29167.16,25,21875.37,1,21875.37,Net Banking,Kolkata,2023-11-16,Returned,3.3
+ORD0532,CUST0201,Asus,Asus Ultrabook i3,Ultrabook,Intel i3,64GB,256GB SSD,14.0,Windows 10,147724.33,10,132951.9,3,398855.7,Net Banking,Chennai,2024-10-21,Cancelled,3.9
+ORD0533,CUST0284,HP,HP Workstation M1,Workstation,Apple M1,8GB,1TB HDD,13.3,macOS,176817.55,15,150294.92,3,450884.76,Debit Card,Mumbai,2022-02-10,Returned,2.8
+ORD0534,CUST0266,Samsung,Samsung Gaming i7,Gaming,Intel i7,8GB,256GB SSD,16.0,macOS,88824.92,10,79942.43,3,239827.29,Credit Card,Bangalore,2023-02-17,Processing,2.6
+ORD0535,CUST0159,MSI,MSI Budget i7,Budget,Intel i7,4GB,512GB SSD,17.3,Linux,34347.53,0,34347.53,2,68695.06,Net Banking,Ahmedabad,2022-04-28,Shipped,4.7
+ORD0536,CUST0270,Asus,Asus Workstation i9,Workstation,Intel i9,64GB,512GB SSD + 1TB HDD,16.0,macOS,114289.46,5,108574.99,2,217149.98,UPI,Ahmedabad,2024-07-03,Cancelled,4.5
+ORD0537,CUST0092,Samsung,Samsung Workstation i3,Workstation,Intel i3,4GB,1TB SSD,16.0,macOS,199053.81,25,149290.36,2,298580.72,EMI,Kolkata,2022-10-13,Cancelled,3.5
+ORD0538,CUST0035,MSI,MSI Business i5,Business,Intel i5,32GB,512GB SSD + 1TB HDD,13.3,Windows 10,110843.35,5,105301.18,2,210602.36,Cash on Delivery,Chennai,2023-09-21,Cancelled,4.2
+ORD0539,CUST0038,MSI,MSI Workstation i5,Workstation,Intel i5,16GB,256GB SSD,13.3,macOS,149716.33,5,142230.51,2,284461.02,Cash on Delivery,Ahmedabad,2022-09-07,Cancelled,3.7
+ORD0540,CUST0035,Acer,Acer Budget i9,Budget,Intel i9,32GB,256GB SSD,13.3,macOS,23440.48,5,22268.46,2,44536.92,Credit Card,Chennai,2023-12-22,Cancelled,3.7
+ORD0541,CUST0391,Lenovo,Lenovo Budget Ryzen,Budget,AMD Ryzen 5,8GB,512GB SSD,13.3,Windows 11,25317.1,0,25317.1,3,75951.3,Credit Card,Hyderabad,2022-07-24,Shipped,2.7
+ORD0542,CUST0338,Samsung,Samsung Ultrabook i7,Ultrabook,Intel i7,8GB,512GB SSD + 1TB HDD,13.3,Windows 10,94205.81,0,94205.81,3,282617.43,Credit Card,Kolkata,2024-09-26,Processing,4.2
+ORD0543,CUST0008,Samsung,Samsung Gaming i3,Gaming,Intel i3,4GB,1TB HDD,14.0,Windows 10,112450.26,5,106827.75,1,106827.75,UPI,Chennai,2023-01-03,Delivered,2.6
+ORD0544,CUST0278,Apple,Apple Gaming i7,Gaming,Intel i7,8GB,256GB SSD,16.0,Windows 11,174187.41,10,156768.67,3,470306.01,Net Banking,Kolkata,2024-04-21,Delivered,3.0
+ORD0545,CUST0337,Apple,Apple Business i5,Business,Intel i5,16GB,1TB SSD,14.0,Windows 11,72171.16,10,64954.04,1,64954.04,UPI,Pune,2023-04-13,Delivered,3.1
+ORD0546,CUST0324,HP,HP Business M1,Business,Apple M1,16GB,2TB HDD,16.0,Windows 11,97002.49,20,77601.99,1,77601.99,Cash on Delivery,Kolkata,2024-02-09,Shipped,3.3
+ORD0547,CUST0258,Acer,Acer Business Ryzen,Business,AMD Ryzen 7,32GB,256GB SSD,15.6,Windows 11,88682.67,20,70946.14,2,141892.28,EMI,Mumbai,2024-09-13,Shipped,4.4
+ORD0548,CUST0193,Dell,Dell Workstation i5,Workstation,Intel i5,16GB,512GB SSD,16.0,Windows 10,185360.26,0,185360.26,1,185360.26,Debit Card,Mumbai,2023-08-12,Shipped,3.0
+ORD0549,CUST0106,Samsung,Samsung Ultrabook i7,Ultrabook,Intel i7,16GB,1TB SSD,13.3,Linux,114804.64,10,103324.18,1,103324.18,EMI,Mumbai,2023-12-08,Shipped,3.4
+ORD0550,CUST0073,Apple,Apple Workstation M1,Workstation,Apple M1,64GB,1TB SSD,14.0,Linux,187063.03,0,187063.03,2,374126.06,Debit Card,Bangalore,2022-04-03,Delivered,4.1
+ORD0551,CUST0311,Lenovo,Lenovo Workstation i9,Workstation,Intel i9,8GB,2TB HDD,13.3,Linux,203248.15,10,182923.33,1,182923.33,Debit Card,Hyderabad,2022-04-24,Processing,3.6
+ORD0552,CUST0390,Samsung,Samsung Business Ryzen,Business,AMD Ryzen 5,32GB,256GB SSD,15.6,Linux,70217.4,15,59684.79,2,119369.58,Debit Card,Ahmedabad,2024-09-14,Delivered,4.3
+ORD0553,CUST0193,MSI,MSI Budget i5,Budget,Intel i5,16GB,2TB HDD,17.3,Windows 10,36585.56,5,34756.28,2,69512.56,EMI,Ahmedabad,2023-08-13,Delivered,3.6
+ORD0554,CUST0213,Acer,Acer Business M2,Business,Apple M2,8GB,512GB SSD,14.0,Windows 11,41026.74,20,32821.39,3,98464.17,Net Banking,Pune,2023-06-24,Cancelled,3.5
+ORD0555,CUST0385,Samsung,Samsung Ultrabook i5,Ultrabook,Intel i5,32GB,256GB SSD,13.3,Linux,143212.96,5,136052.31,1,136052.31,Cash on Delivery,Pune,2023-07-25,Returned,4.4
+ORD0556,CUST0331,Samsung,Samsung Ultrabook i3,Ultrabook,Intel i3,32GB,1TB HDD,14.0,Windows 10,97772.56,10,87995.3,3,263985.9,Debit Card,Hyderabad,2022-11-23,Returned,4.2
+ORD0557,CUST0499,Samsung,Samsung Business Ryzen,Business,AMD Ryzen 5,8GB,2TB HDD,17.3,Windows 10,40986.99,0,40986.99,3,122960.97,Credit Card,Chennai,2023-07-23,Cancelled,4.3
+ORD0558,CUST0294,Lenovo,Lenovo Budget Ryzen,Budget,AMD Ryzen 5,16GB,2TB HDD,17.3,Linux,37582.39,25,28186.79,2,56373.58,UPI,Bangalore,2022-12-25,Processing,2.8
+ORD0559,CUST0221,Apple,Apple Budget Ryzen,Budget,AMD Ryzen 5,4GB,512GB SSD,16.0,Windows 11,22906.12,25,17179.59,2,34359.18,Debit Card,Bangalore,2024-07-17,Processing,3.2
+ORD0560,CUST0389,Lenovo,Lenovo Business i9,Business,Intel i9,32GB,512GB SSD,17.3,Windows 11,76052.86,5,72250.22,1,72250.22,Debit Card,Hyderabad,2024-01-07,Cancelled,3.0
+ORD0561,CUST0249,Samsung,Samsung Workstation i5,Workstation,Intel i5,8GB,256GB SSD,15.6,Windows 11,144213.85,10,129792.47,1,129792.47,Cash on Delivery,Delhi,2024-01-11,Delivered,3.1
+ORD0562,CUST0243,Dell,Dell Ultrabook i3,Ultrabook,Intel i3,64GB,256GB SSD,13.3,Windows 10,102233.45,0,102233.45,2,204466.9,UPI,Kolkata,2023-09-20,Processing,4.8
+ORD0563,CUST0358,Acer,Acer Ultrabook Ryzen,Ultrabook,AMD Ryzen 7,8GB,1TB SSD,16.0,Linux,111080.91,10,99972.82,2,199945.64,Net Banking,Bangalore,2022-02-26,Delivered,3.6
+ORD0564,CUST0185,HP,HP Workstation Ryzen,Workstation,AMD Ryzen 5,8GB,1TB SSD,16.0,Linux,167535.38,25,125651.54,1,125651.54,Credit Card,Pune,2023-11-01,Cancelled,2.5
+ORD0565,CUST0151,Apple,Apple Workstation M2,Workstation,Apple M2,32GB,512GB SSD + 1TB HDD,17.3,Windows 11,139216.77,15,118334.25,3,355002.75,EMI,Chennai,2022-12-28,Shipped,4.3
+ORD0566,CUST0109,Dell,Dell Business M2,Business,Apple M2,4GB,1TB SSD,17.3,Linux,53444.23,15,45427.6,1,45427.6,Debit Card,Delhi,2024-11-16,Delivered,3.1
+ORD0567,CUST0274,MSI,MSI Gaming i7,Gaming,Intel i7,16GB,1TB HDD,15.6,Windows 10,160684.5,25,120513.38,2,241026.76,Cash on Delivery,Ahmedabad,2024-02-22,Delivered,2.8
+ORD0568,CUST0175,Acer,Acer Business i5,Business,Intel i5,16GB,1TB HDD,16.0,Linux,104675.8,5,99442.01,2,198884.02,Cash on Delivery,Chennai,2022-05-04,Delivered,2.8
+ORD0569,CUST0187,Acer,Acer Business Ryzen,Business,AMD Ryzen 7,32GB,2TB HDD,13.3,macOS,44950.79,20,35960.63,1,35960.63,Cash on Delivery,Bangalore,2023-07-28,Returned,3.3
+ORD0570,CUST0146,Apple,Apple Gaming M1,Gaming,Apple M1,4GB,2TB HDD,16.0,macOS,80258.11,10,72232.3,1,72232.3,Debit Card,Mumbai,2023-11-16,Returned,2.9
+ORD0571,CUST0415,Acer,Acer Ultrabook i5,Ultrabook,Intel i5,16GB,512GB SSD + 1TB HDD,17.3,Linux,113107.71,5,107452.32,2,214904.64,UPI,Bangalore,2023-12-10,Shipped,2.6
+ORD0572,CUST0348,Apple,Apple Gaming i7,Gaming,Intel i7,32GB,512GB SSD + 1TB HDD,16.0,macOS,197814.54,25,148360.9,1,148360.9,Net Banking,Pune,2023-09-01,Cancelled,3.3
+ORD0573,CUST0336,MSI,MSI Gaming Ryzen,Gaming,AMD Ryzen 5,16GB,512GB SSD + 1TB HDD,14.0,Linux,73624.74,10,66262.27,3,198786.81,Debit Card,Bangalore,2024-01-28,Cancelled,3.3
+ORD0574,CUST0219,Samsung,Samsung Ultrabook i7,Ultrabook,Intel i7,8GB,512GB SSD,14.0,Windows 11,86222.58,20,68978.06,1,68978.06,Cash on Delivery,Bangalore,2023-03-22,Delivered,4.9
+ORD0575,CUST0124,HP,HP Ultrabook M2,Ultrabook,Apple M2,8GB,256GB SSD,13.3,macOS,109339.24,5,103872.28,3,311616.84,Net Banking,Ahmedabad,2022-07-24,Processing,2.6
+ORD0576,CUST0251,Lenovo,Lenovo Budget i5,Budget,Intel i5,32GB,512GB SSD + 1TB HDD,16.0,macOS,38970.01,15,33124.51,2,66249.02,Cash on Delivery,Chennai,2022-02-01,Delivered,2.7
+ORD0577,CUST0033,Samsung,Samsung Ultrabook i5,Ultrabook,Intel i5,64GB,512GB SSD,16.0,Linux,149995.42,25,112496.57,2,224993.14,Cash on Delivery,Bangalore,2022-10-10,Cancelled,2.7
+ORD0578,CUST0003,Dell,Dell Budget M2,Budget,Apple M2,4GB,2TB HDD,17.3,Windows 11,42605.25,5,40474.99,3,121424.97,EMI,Ahmedabad,2024-03-04,Processing,4.2
+ORD0579,CUST0279,HP,HP Gaming i7,Gaming,Intel i7,64GB,512GB SSD,14.0,Windows 11,138749.47,0,138749.47,1,138749.47,Debit Card,Kolkata,2023-09-04,Delivered,3.4
+ORD0580,CUST0262,Apple,Apple Ultrabook i3,Ultrabook,Intel i3,64GB,1TB SSD,17.3,Linux,63985.5,15,54387.67,3,163163.01,Debit Card,Delhi,2023-09-11,Delivered,4.0
+ORD0581,CUST0217,Apple,Apple Gaming i9,Gaming,Intel i9,8GB,1TB SSD,14.0,Windows 10,144300.21,5,137085.2,3,411255.6,Credit Card,Hyderabad,2022-05-12,Processing,4.3
+ORD0582,CUST0325,MSI,MSI Business M1,Business,Apple M1,32GB,256GB SSD,15.6,Linux,115215.95,5,109455.15,3,328365.45,Cash on Delivery,Chennai,2024-02-07,Processing,4.3
+ORD0583,CUST0281,Lenovo,Lenovo Budget i7,Budget,Intel i7,16GB,1TB HDD,16.0,Windows 11,48920.53,5,46474.5,1,46474.5,Net Banking,Delhi,2024-02-09,Processing,2.8
+ORD0584,CUST0373,HP,HP Ultrabook Ryzen,Ultrabook,AMD Ryzen 7,16GB,512GB SSD,14.0,macOS,50986.33,15,43338.38,1,43338.38,UPI,Ahmedabad,2022-02-13,Delivered,2.9
+ORD0585,CUST0380,Acer,Acer Workstation Ryzen,Workstation,AMD Ryzen 5,64GB,1TB SSD,17.3,Windows 11,232416.94,5,220796.09,2,441592.18,Cash on Delivery,Kolkata,2022-07-25,Cancelled,3.4
+ORD0586,CUST0190,Lenovo,Lenovo Ultrabook i3,Ultrabook,Intel i3,64GB,512GB SSD + 1TB HDD,14.0,Windows 10,64267.01,20,51413.61,3,154240.83,Cash on Delivery,Chennai,2024-01-09,Returned,4.1
+ORD0587,CUST0045,MSI,MSI Budget i7,Budget,Intel i7,32GB,1TB SSD,16.0,macOS,28274.69,15,24033.49,3,72100.47,UPI,Kolkata,2023-04-23,Processing,4.1
+ORD0588,CUST0478,HP,HP Gaming i5,Gaming,Intel i5,8GB,256GB SSD,14.0,Windows 11,71841.92,10,64657.73,3,193973.19,Cash on Delivery,Bangalore,2023-01-16,Cancelled,4.2
+ORD0589,CUST0177,Samsung,Samsung Workstation i5,Workstation,Intel i5,32GB,256GB SSD,17.3,Windows 10,234850.69,25,176138.02,1,176138.02,Debit Card,Mumbai,2024-07-23,Returned,3.8
+ORD0590,CUST0058,Samsung,Samsung Business i9,Business,Intel i9,8GB,256GB SSD,15.6,Windows 10,81094.76,0,81094.76,2,162189.52,UPI,Chennai,2022-07-16,Returned,3.4
+ORD0591,CUST0492,HP,HP Ultrabook Ryzen,Ultrabook,AMD Ryzen 5,32GB,1TB SSD,15.6,Windows 10,50223.43,25,37667.57,3,113002.71,Cash on Delivery,Mumbai,2023-04-13,Cancelled,4.8
+ORD0592,CUST0005,Samsung,Samsung Gaming Ryzen,Gaming,AMD Ryzen 7,4GB,2TB HDD,16.0,macOS,101769.09,0,101769.09,1,101769.09,Credit Card,Kolkata,2022-12-12,Cancelled,3.5
+ORD0593,CUST0187,Apple,Apple Gaming i7,Gaming,Intel i7,32GB,256GB SSD,16.0,Windows 11,81788.26,25,61341.19,2,122682.38,Net Banking,Bangalore,2023-08-08,Returned,3.4
+ORD0594,CUST0146,Asus,Asus Gaming M2,Gaming,Apple M2,32GB,512GB SSD,14.0,macOS,164592.75,0,164592.75,2,329185.5,Credit Card,Bangalore,2022-12-28,Cancelled,2.8
+ORD0595,CUST0350,MSI,MSI Ultrabook i3,Ultrabook,Intel i3,8GB,512GB SSD + 1TB HDD,14.0,Linux,145969.89,10,131372.9,1,131372.9,Cash on Delivery,Bangalore,2024-08-14,Processing,3.7
+ORD0596,CUST0425,MSI,MSI Workstation M1,Workstation,Apple M1,8GB,256GB SSD,13.3,Windows 11,101441.01,10,91296.91,3,273890.73,UPI,Kolkata,2022-11-01,Returned,2.6
+ORD0597,CUST0144,Dell,Dell Budget M2,Budget,Apple M2,16GB,1TB SSD,16.0,Windows 11,42827.0,5,40685.65,3,122056.95,Credit Card,Hyderabad,2024-12-05,Shipped,3.0
+ORD0598,CUST0206,MSI,MSI Business M2,Business,Apple M2,4GB,512GB SSD + 1TB HDD,17.3,Windows 10,55093.52,20,44074.82,3,132224.46,Credit Card,Hyderabad,2022-03-21,Shipped,2.8
+ORD0599,CUST0219,Lenovo,Lenovo Budget i3,Budget,Intel i3,64GB,512GB SSD,13.3,Windows 11,31410.58,20,25128.46,2,50256.92,Net Banking,Mumbai,2022-11-23,Returned,3.1
+ORD0600,CUST0001,MSI,MSI Gaming Ryzen,Gaming,AMD Ryzen 5,4GB,1TB SSD,15.6,macOS,192019.82,25,144014.86,2,288029.72,Credit Card,Pune,2022-06-08,Shipped,3.0
+ORD0601,CUST0007,Asus,Asus Budget Ryzen,Budget,AMD Ryzen 5,64GB,256GB SSD,16.0,Windows 10,27567.89,15,23432.71,2,46865.42,Cash on Delivery,Bangalore,2022-05-11,Processing,2.7
+ORD0602,CUST0022,Acer,Acer Ultrabook Ryzen,Ultrabook,AMD Ryzen 7,8GB,512GB SSD + 1TB HDD,15.6,Windows 10,108432.72,0,108432.72,1,108432.72,EMI,Chennai,2024-11-05,Shipped,4.0
+ORD0603,CUST0215,Samsung,Samsung Gaming i5,Gaming,Intel i5,64GB,2TB HDD,15.6,macOS,161549.09,5,153471.64,3,460414.92,EMI,Hyderabad,2022-03-24,Returned,2.8
+ORD0604,CUST0067,Acer,Acer Ultrabook M2,Ultrabook,Apple M2,4GB,1TB HDD,13.3,Linux,91900.42,20,73520.34,1,73520.34,UPI,Mumbai,2023-10-06,Returned,4.2
+ORD0605,CUST0106,Dell,Dell Business M1,Business,Apple M1,32GB,512GB SSD + 1TB HDD,17.3,Windows 11,53241.46,20,42593.17,2,85186.34,Debit Card,Mumbai,2023-07-18,Shipped,4.0
+ORD0606,CUST0115,Apple,Apple Workstation i3,Workstation,Intel i3,64GB,1TB HDD,17.3,macOS,131579.73,5,125000.74,2,250001.48,Credit Card,Chennai,2024-05-23,Processing,2.8
+ORD0607,CUST0310,Dell,Dell Business Ryzen,Business,AMD Ryzen 5,8GB,1TB SSD,13.3,Windows 10,119162.9,5,113204.75,3,339614.25,UPI,Pune,2024-01-04,Delivered,3.4
+ORD0608,CUST0498,Asus,Asus Business M1,Business,Apple M1,64GB,1TB SSD,15.6,Windows 11,90076.42,0,90076.42,2,180152.84,Credit Card,Delhi,2023-12-08,Cancelled,2.9
+ORD0609,CUST0223,Asus,Asus Workstation i9,Workstation,Intel i9,32GB,512GB SSD,15.6,macOS,114666.17,25,85999.63,2,171999.26,UPI,Bangalore,2022-08-05,Cancelled,4.3
+ORD0610,CUST0454,HP,HP Budget i7,Budget,Intel i7,32GB,512GB SSD,14.0,Windows 10,37089.74,25,27817.31,1,27817.31,Debit Card,Kolkata,2022-05-21,Returned,3.3
+ORD0611,CUST0414,Apple,Apple Gaming i7,Gaming,Intel i7,4GB,1TB HDD,14.0,Linux,187278.35,15,159186.6,1,159186.6,Credit Card,Delhi,2022-09-24,Cancelled,4.3
+ORD0612,CUST0495,MSI,MSI Gaming i5,Gaming,Intel i5,4GB,512GB SSD + 1TB HDD,13.3,Windows 10,94768.01,0,94768.01,2,189536.02,Credit Card,Delhi,2024-11-05,Returned,2.5
+ORD0613,CUST0355,Acer,Acer Gaming i9,Gaming,Intel i9,8GB,1TB HDD,17.3,Linux,174165.09,10,156748.58,2,313497.16,UPI,Delhi,2022-03-16,Delivered,2.6
+ORD0614,CUST0336,Dell,Dell Gaming Ryzen,Gaming,AMD Ryzen 5,4GB,2TB HDD,16.0,Windows 10,60169.46,5,57160.99,1,57160.99,UPI,Chennai,2023-07-08,Cancelled,2.9
+ORD0615,CUST0310,HP,HP Budget i7,Budget,Intel i7,4GB,512GB SSD,13.3,macOS,30719.24,20,24575.39,2,49150.78,Debit Card,Bangalore,2022-06-04,Cancelled,4.7
+ORD0616,CUST0416,Acer,Acer Workstation i7,Workstation,Intel i7,32GB,512GB SSD,15.6,macOS,139225.57,0,139225.57,2,278451.14,Cash on Delivery,Delhi,2023-11-16,Delivered,4.8
+ORD0617,CUST0166,Lenovo,Lenovo Business Ryzen,Business,AMD Ryzen 7,8GB,1TB HDD,16.0,Linux,105171.98,0,105171.98,3,315515.94,Debit Card,Bangalore,2023-12-14,Cancelled,2.9
+ORD0618,CUST0274,Acer,Acer Ultrabook M2,Ultrabook,Apple M2,32GB,1TB HDD,16.0,macOS,63822.13,25,47866.6,1,47866.6,Net Banking,Chennai,2024-07-13,Cancelled,3.7
+ORD0619,CUST0491,HP,HP Workstation M1,Workstation,Apple M1,64GB,2TB HDD,14.0,Windows 11,119982.82,0,119982.82,1,119982.82,Debit Card,Delhi,2023-01-28,Delivered,3.9
+ORD0620,CUST0361,Acer,Acer Ultrabook i7,Ultrabook,Intel i7,16GB,1TB HDD,14.0,Linux,74249.74,5,70537.25,1,70537.25,Debit Card,Kolkata,2022-03-24,Delivered,4.9
+ORD0621,CUST0126,MSI,MSI Ultrabook i3,Ultrabook,Intel i3,4GB,512GB SSD + 1TB HDD,17.3,Windows 11,97682.66,20,78146.13,1,78146.13,Credit Card,Mumbai,2023-03-01,Returned,2.9
+ORD0622,CUST0057,MSI,MSI Business i7,Business,Intel i7,32GB,512GB SSD + 1TB HDD,14.0,macOS,77614.76,25,58211.07,2,116422.14,Debit Card,Mumbai,2024-11-15,Delivered,2.5
+ORD0623,CUST0477,Lenovo,Lenovo Workstation i7,Workstation,Intel i7,4GB,1TB HDD,16.0,Linux,174206.51,10,156785.86,3,470357.58,Debit Card,Hyderabad,2024-05-17,Delivered,3.1
+ORD0624,CUST0161,MSI,MSI Business i9,Business,Intel i9,32GB,2TB HDD,13.3,Windows 10,71383.28,25,53537.46,3,160612.38,Cash on Delivery,Kolkata,2024-02-20,Cancelled,3.7
+ORD0625,CUST0084,Lenovo,Lenovo Gaming Ryzen,Gaming,AMD Ryzen 7,32GB,512GB SSD,15.6,Windows 11,74616.01,10,67154.41,3,201463.23,EMI,Delhi,2022-06-25,Delivered,3.1
+ORD0626,CUST0289,Apple,Apple Workstation i3,Workstation,Intel i3,16GB,512GB SSD,17.3,Windows 10,188526.12,0,188526.12,1,188526.12,Net Banking,Mumbai,2024-02-09,Delivered,3.9
+ORD0627,CUST0050,Acer,Acer Gaming Ryzen,Gaming,AMD Ryzen 5,4GB,1TB SSD,15.6,Linux,130030.25,10,117027.23,2,234054.46,UPI,Kolkata,2022-06-24,Returned,4.3
+ORD0628,CUST0454,HP,HP Workstation i7,Workstation,Intel i7,4GB,2TB HDD,16.0,Linux,179680.89,0,179680.89,2,359361.78,Cash on Delivery,Delhi,2024-03-06,Shipped,3.7
+ORD0629,CUST0221,Apple,Apple Business i7,Business,Intel i7,64GB,2TB HDD,17.3,macOS,75798.42,5,72008.5,2,144017.0,Credit Card,Kolkata,2024-06-10,Shipped,4.6
+ORD0630,CUST0161,Apple,Apple Workstation i5,Workstation,Intel i5,8GB,2TB HDD,16.0,Windows 11,216803.5,5,205963.32,2,411926.64,Debit Card,Hyderabad,2023-02-18,Shipped,2.7
+ORD0631,CUST0072,HP,HP Ultrabook Ryzen,Ultrabook,AMD Ryzen 7,16GB,256GB SSD,13.3,Windows 10,121065.5,15,102905.68,2,205811.36,Credit Card,Ahmedabad,2023-05-16,Delivered,4.1
+ORD0632,CUST0231,Acer,Acer Ultrabook M1,Ultrabook,Apple M1,32GB,2TB HDD,14.0,Linux,86673.23,20,69338.58,2,138677.16,UPI,Mumbai,2024-02-12,Returned,3.5
+ORD0633,CUST0179,Dell,Dell Business i3,Business,Intel i3,8GB,256GB SSD,15.6,Linux,52656.46,15,44757.99,1,44757.99,Net Banking,Ahmedabad,2023-07-08,Returned,4.2
+ORD0634,CUST0310,Samsung,Samsung Gaming i5,Gaming,Intel i5,8GB,512GB SSD + 1TB HDD,13.3,Linux,167550.33,5,159172.81,2,318345.62,Net Banking,Chennai,2023-02-11,Cancelled,3.4
+ORD0635,CUST0032,HP,HP Ultrabook M2,Ultrabook,Apple M2,4GB,2TB HDD,14.0,Linux,64551.38,5,61323.81,2,122647.62,UPI,Kolkata,2024-01-19,Cancelled,4.4
+ORD0636,CUST0153,Apple,Apple Gaming i9,Gaming,Intel i9,4GB,512GB SSD + 1TB HDD,16.0,macOS,95289.98,5,90525.48,1,90525.48,Cash on Delivery,Ahmedabad,2023-02-05,Cancelled,3.5
+ORD0637,CUST0275,Apple,Apple Ultrabook i7,Ultrabook,Intel i7,4GB,256GB SSD,16.0,macOS,146336.58,10,131702.92,1,131702.92,Cash on Delivery,Bangalore,2023-06-07,Cancelled,3.7
+ORD0638,CUST0422,Acer,Acer Workstation M1,Workstation,Apple M1,4GB,2TB HDD,17.3,Windows 10,93227.48,25,69920.61,3,209761.83,Cash on Delivery,Pune,2023-03-20,Delivered,4.2
+ORD0639,CUST0497,Lenovo,Lenovo Budget i7,Budget,Intel i7,32GB,1TB SSD,13.3,Linux,27884.08,25,20913.06,1,20913.06,EMI,Delhi,2024-03-15,Delivered,3.6
+ORD0640,CUST0187,Apple,Apple Business M1,Business,Apple M1,64GB,512GB SSD,17.3,Linux,57290.98,5,54426.43,1,54426.43,Credit Card,Hyderabad,2022-10-22,Processing,3.4
+ORD0641,CUST0235,HP,HP Budget M2,Budget,Apple M2,32GB,1TB HDD,15.6,macOS,44845.58,15,38118.74,3,114356.22,Net Banking,Pune,2022-06-25,Shipped,4.8
+ORD0642,CUST0316,Lenovo,Lenovo Workstation M1,Workstation,Apple M1,32GB,1TB SSD,16.0,macOS,199355.75,0,199355.75,1,199355.75,Net Banking,Delhi,2022-02-26,Cancelled,4.1
+ORD0643,CUST0180,HP,HP Budget i3,Budget,Intel i3,16GB,1TB HDD,14.0,Windows 10,43306.41,20,34645.13,2,69290.26,Net Banking,Kolkata,2023-04-04,Cancelled,4.9
+ORD0644,CUST0014,Dell,Dell Ultrabook i9,Ultrabook,Intel i9,64GB,1TB SSD,15.6,macOS,80739.67,15,68628.72,3,205886.16,Debit Card,Pune,2023-01-08,Returned,2.6
+ORD0645,CUST0481,Acer,Acer Ultrabook i7,Ultrabook,Intel i7,64GB,1TB HDD,14.0,Linux,69266.04,25,51949.53,2,103899.06,Cash on Delivery,Kolkata,2024-01-27,Shipped,3.6
+ORD0646,CUST0429,MSI,MSI Ultrabook i7,Ultrabook,Intel i7,32GB,512GB SSD,13.3,Windows 10,100425.7,25,75319.27,3,225957.81,EMI,Bangalore,2024-07-26,Processing,4.8
+ORD0647,CUST0376,Apple,Apple Gaming i5,Gaming,Intel i5,4GB,1TB HDD,13.3,Windows 10,63894.57,25,47920.93,3,143762.79,Debit Card,Ahmedabad,2023-10-03,Processing,2.6
+ORD0648,CUST0074,Lenovo,Lenovo Business i9,Business,Intel i9,16GB,512GB SSD,17.3,Windows 10,98105.01,15,83389.26,2,166778.52,Cash on Delivery,Mumbai,2023-01-22,Returned,2.7
+ORD0649,CUST0107,HP,HP Gaming M2,Gaming,Apple M2,64GB,256GB SSD,13.3,Windows 10,99544.83,5,94567.59,1,94567.59,Net Banking,Delhi,2023-08-03,Cancelled,4.8
+ORD0650,CUST0006,Dell,Dell Budget i5,Budget,Intel i5,32GB,512GB SSD + 1TB HDD,13.3,Windows 10,40620.09,15,34527.08,2,69054.16,Debit Card,Mumbai,2022-08-21,Delivered,2.9
+ORD0651,CUST0012,Acer,Acer Ultrabook M2,Ultrabook,Apple M2,64GB,2TB HDD,17.3,Windows 11,65838.83,25,49379.12,2,98758.24,EMI,Bangalore,2024-04-04,Shipped,2.6
+ORD0652,CUST0048,Acer,Acer Gaming i9,Gaming,Intel i9,4GB,1TB SSD,14.0,Windows 10,71681.99,25,53761.49,1,53761.49,UPI,Hyderabad,2023-05-09,Cancelled,3.0
+ORD0653,CUST0301,Samsung,Samsung Budget M1,Budget,Apple M1,8GB,1TB SSD,14.0,Windows 10,40611.72,25,30458.79,2,60917.58,UPI,Bangalore,2024-02-13,Shipped,4.5
+ORD0654,CUST0460,Samsung,Samsung Budget M2,Budget,Apple M2,32GB,2TB HDD,15.6,macOS,38687.33,20,30949.86,2,61899.72,Cash on Delivery,Delhi,2024-04-14,Cancelled,3.4
+ORD0655,CUST0184,Lenovo,Lenovo Gaming Ryzen,Gaming,AMD Ryzen 5,64GB,1TB HDD,15.6,macOS,115762.93,0,115762.93,1,115762.93,Debit Card,Delhi,2023-06-26,Shipped,4.5
+ORD0656,CUST0461,Acer,Acer Ultrabook i7,Ultrabook,Intel i7,16GB,256GB SSD,13.3,macOS,118829.24,25,89121.93,2,178243.86,Debit Card,Delhi,2024-08-07,Cancelled,4.5
+ORD0657,CUST0223,Asus,Asus Workstation i9,Workstation,Intel i9,64GB,512GB SSD,13.3,macOS,201765.16,25,151323.87,1,151323.87,UPI,Pune,2023-11-19,Shipped,4.2
+ORD0658,CUST0296,Apple,Apple Gaming M2,Gaming,Apple M2,32GB,256GB SSD,15.6,Linux,76696.26,15,65191.82,1,65191.82,Credit Card,Hyderabad,2024-06-20,Delivered,3.5
+ORD0659,CUST0141,Dell,Dell Budget Ryzen,Budget,AMD Ryzen 5,8GB,1TB HDD,13.3,Windows 11,30121.7,0,30121.7,1,30121.7,UPI,Pune,2023-02-16,Cancelled,4.3
+ORD0660,CUST0481,HP,HP Workstation Ryzen,Workstation,AMD Ryzen 7,32GB,2TB HDD,13.3,Linux,130735.45,15,111125.13,2,222250.26,EMI,Delhi,2022-11-28,Delivered,4.6
+ORD0661,CUST0479,Apple,Apple Gaming i3,Gaming,Intel i3,8GB,256GB SSD,15.6,Linux,91687.78,0,91687.78,1,91687.78,Cash on Delivery,Mumbai,2024-06-24,Processing,5.0
+ORD0662,CUST0062,Dell,Dell Gaming i3,Gaming,Intel i3,16GB,256GB SSD,15.6,macOS,156309.02,15,132862.67,2,265725.34,Debit Card,Pune,2022-03-23,Shipped,4.0
+ORD0663,CUST0136,MSI,MSI Budget i5,Budget,Intel i5,64GB,2TB HDD,14.0,Linux,39838.07,10,35854.26,2,71708.52,UPI,Delhi,2023-12-25,Processing,3.1
+ORD0664,CUST0175,Apple,Apple Business i5,Business,Intel i5,4GB,1TB HDD,13.3,Windows 10,41050.25,5,38997.74,2,77995.48,Debit Card,Pune,2022-07-27,Processing,3.7
+ORD0665,CUST0217,Samsung,Samsung Business i5,Business,Intel i5,8GB,512GB SSD,15.6,Linux,118005.17,20,94404.14,3,283212.42,Debit Card,Hyderabad,2022-07-07,Returned,2.7
+ORD0666,CUST0232,HP,HP Business M2,Business,Apple M2,4GB,512GB SSD + 1TB HDD,13.3,Windows 10,41327.03,15,35127.98,1,35127.98,UPI,Hyderabad,2023-01-09,Delivered,4.2
+ORD0667,CUST0196,HP,HP Ultrabook M1,Ultrabook,Apple M1,8GB,512GB SSD,16.0,Linux,100792.68,0,100792.68,2,201585.36,Cash on Delivery,Kolkata,2022-06-09,Shipped,2.6
+ORD0668,CUST0113,Asus,Asus Business M1,Business,Apple M1,8GB,2TB HDD,15.6,Linux,81489.48,0,81489.48,3,244468.44,Credit Card,Mumbai,2022-11-02,Delivered,4.9
+ORD0669,CUST0376,Asus,Asus Business i5,Business,Intel i5,64GB,256GB SSD,15.6,Windows 10,110608.02,25,82956.01,3,248868.03,Cash on Delivery,Hyderabad,2023-07-13,Cancelled,2.8
+ORD0670,CUST0157,Apple,Apple Business i9,Business,Intel i9,16GB,512GB SSD + 1TB HDD,15.6,macOS,98710.58,0,98710.58,1,98710.58,Cash on Delivery,Chennai,2024-12-17,Shipped,3.7
+ORD0671,CUST0136,Acer,Acer Gaming i7,Gaming,Intel i7,8GB,1TB SSD,16.0,Windows 10,194714.02,25,146035.51,2,292071.02,Credit Card,Bangalore,2022-06-14,Delivered,2.9
+ORD0672,CUST0086,Acer,Acer Budget i3,Budget,Intel i3,32GB,512GB SSD,16.0,Windows 11,21355.3,0,21355.3,3,64065.9,Debit Card,Delhi,2022-05-22,Delivered,3.8
+ORD0673,CUST0171,Asus,Asus Ultrabook M2,Ultrabook,Apple M2,32GB,512GB SSD + 1TB HDD,15.6,macOS,116340.85,10,104706.77,2,209413.54,EMI,Ahmedabad,2023-01-15,Delivered,3.3
+ORD0674,CUST0185,Asus,Asus Workstation i3,Workstation,Intel i3,8GB,1TB HDD,14.0,Windows 10,140723.05,0,140723.05,1,140723.05,Debit Card,Delhi,2024-12-19,Shipped,4.9
+ORD0675,CUST0142,MSI,MSI Gaming Ryzen,Gaming,AMD Ryzen 5,64GB,1TB HDD,17.3,Windows 10,97143.31,25,72857.48,2,145714.96,UPI,Chennai,2024-07-11,Delivered,3.5
+ORD0676,CUST0268,Acer,Acer Workstation i5,Workstation,Intel i5,32GB,1TB HDD,17.3,macOS,129029.45,0,129029.45,2,258058.9,UPI,Bangalore,2023-03-22,Processing,4.2
+ORD0677,CUST0181,Samsung,Samsung Ultrabook i5,Ultrabook,Intel i5,16GB,256GB SSD,16.0,Windows 11,71732.53,20,57386.02,1,57386.02,Cash on Delivery,Mumbai,2023-08-02,Delivered,2.5
+ORD0678,CUST0471,Asus,Asus Business Ryzen,Business,AMD Ryzen 7,16GB,2TB HDD,17.3,Windows 10,116294.82,25,87221.12,2,174442.24,Credit Card,Hyderabad,2022-12-05,Shipped,3.6
+ORD0679,CUST0224,Dell,Dell Budget Ryzen,Budget,AMD Ryzen 7,8GB,512GB SSD + 1TB HDD,16.0,Linux,31973.41,0,31973.41,2,63946.82,Cash on Delivery,Pune,2023-10-10,Returned,2.9
+ORD0680,CUST0193,Lenovo,Lenovo Business Ryzen,Business,AMD Ryzen 5,8GB,1TB HDD,17.3,Windows 10,64084.98,0,64084.98,2,128169.96,Net Banking,Delhi,2023-11-19,Shipped,3.9
+ORD0681,CUST0216,Samsung,Samsung Ultrabook Ryzen,Ultrabook,AMD Ryzen 7,32GB,1TB SSD,16.0,Linux,92050.57,15,78242.98,2,156485.96,Credit Card,Bangalore,2022-09-01,Returned,4.9
+ORD0682,CUST0391,Asus,Asus Business Ryzen,Business,AMD Ryzen 7,8GB,2TB HDD,17.3,macOS,44282.88,15,37640.45,1,37640.45,EMI,Ahmedabad,2022-11-13,Delivered,3.7
+ORD0683,CUST0300,HP,HP Gaming Ryzen,Gaming,AMD Ryzen 5,4GB,1TB SSD,17.3,Windows 11,175071.62,20,140057.3,2,280114.6,Cash on Delivery,Mumbai,2022-06-23,Shipped,2.8
+ORD0684,CUST0059,Lenovo,Lenovo Workstation M2,Workstation,Apple M2,8GB,512GB SSD,14.0,macOS,186800.71,25,140100.53,1,140100.53,Credit Card,Mumbai,2024-08-26,Shipped,4.2
+ORD0685,CUST0248,HP,HP Workstation i5,Workstation,Intel i5,8GB,512GB SSD,13.3,Linux,84191.59,20,67353.27,2,134706.54,Debit Card,Chennai,2022-01-13,Returned,3.2
+ORD0686,CUST0262,Asus,Asus Workstation M2,Workstation,Apple M2,64GB,256GB SSD,16.0,Windows 10,188153.52,5,178745.84,1,178745.84,Cash on Delivery,Chennai,2024-12-27,Cancelled,3.1
+ORD0687,CUST0218,Samsung,Samsung Ultrabook Ryzen,Ultrabook,AMD Ryzen 5,4GB,2TB HDD,16.0,macOS,116769.97,15,99254.47,2,198508.94,Debit Card,Mumbai,2023-02-23,Processing,3.5
+ORD0688,CUST0240,Samsung,Samsung Gaming M1,Gaming,Apple M1,4GB,2TB HDD,15.6,Windows 11,150315.26,25,112736.45,3,338209.35,Cash on Delivery,Ahmedabad,2023-01-15,Processing,4.9
+ORD0689,CUST0181,Dell,Dell Business Ryzen,Business,AMD Ryzen 7,64GB,2TB HDD,14.0,macOS,112204.04,20,89763.23,2,179526.46,Cash on Delivery,Pune,2022-02-17,Cancelled,4.1
+ORD0690,CUST0398,Lenovo,Lenovo Ultrabook Ryzen,Ultrabook,AMD Ryzen 5,32GB,256GB SSD,16.0,Linux,146255.5,20,117004.4,3,351013.2,Cash on Delivery,Hyderabad,2024-10-06,Shipped,4.8
+ORD0691,CUST0479,Acer,Acer Workstation Ryzen,Workstation,AMD Ryzen 7,64GB,2TB HDD,16.0,Windows 11,87637.95,25,65728.46,1,65728.46,Cash on Delivery,Ahmedabad,2024-02-08,Processing,2.8
+ORD0692,CUST0038,Apple,Apple Business i5,Business,Intel i5,8GB,512GB SSD + 1TB HDD,16.0,Linux,113790.06,0,113790.06,3,341370.18,Net Banking,Pune,2022-02-09,Returned,4.6
+ORD0693,CUST0225,Dell,Dell Business Ryzen,Business,AMD Ryzen 7,4GB,512GB SSD + 1TB HDD,16.0,Linux,50657.33,25,37993.0,3,113979.0,Cash on Delivery,Hyderabad,2022-04-18,Shipped,3.1
+ORD0694,CUST0185,Apple,Apple Business M1,Business,Apple M1,64GB,512GB SSD,13.3,Windows 11,90329.25,25,67746.94,1,67746.94,Net Banking,Delhi,2022-01-07,Processing,4.7
+ORD0695,CUST0321,Lenovo,Lenovo Workstation M2,Workstation,Apple M2,8GB,512GB SSD,17.3,Linux,165144.55,10,148630.1,3,445890.3,Net Banking,Delhi,2022-03-18,Returned,3.6
+ORD0696,CUST0129,HP,HP Business Ryzen,Business,AMD Ryzen 5,4GB,256GB SSD,16.0,Windows 10,44118.32,20,35294.66,2,70589.32,Net Banking,Pune,2023-04-01,Delivered,4.8
+ORD0697,CUST0470,Lenovo,Lenovo Ultrabook i5,Ultrabook,Intel i5,64GB,2TB HDD,14.0,macOS,89921.97,0,89921.97,3,269765.91,UPI,Mumbai,2024-02-23,Delivered,3.7
+ORD0698,CUST0038,Acer,Acer Budget Ryzen,Budget,AMD Ryzen 5,8GB,1TB SSD,13.3,Windows 10,26127.0,25,19595.25,2,39190.5,EMI,Mumbai,2022-11-25,Processing,3.1
+ORD0699,CUST0221,HP,HP Budget i5,Budget,Intel i5,64GB,1TB HDD,14.0,macOS,41699.89,0,41699.89,1,41699.89,Net Banking,Hyderabad,2022-09-16,Shipped,4.1
+ORD0700,CUST0194,Dell,Dell Gaming i3,Gaming,Intel i3,8GB,2TB HDD,17.3,Linux,155471.77,25,116603.83,1,116603.83,Cash on Delivery,Bangalore,2022-08-18,Cancelled,3.5
+ORD0701,CUST0006,MSI,MSI Workstation i7,Workstation,Intel i7,4GB,1TB HDD,13.3,macOS,139804.15,10,125823.74,2,251647.48,Debit Card,Kolkata,2022-04-02,Returned,2.7
+ORD0702,CUST0126,Dell,Dell Gaming i9,Gaming,Intel i9,4GB,256GB SSD,13.3,Windows 10,121397.82,10,109258.04,1,109258.04,UPI,Bangalore,2024-06-11,Returned,4.1
+ORD0703,CUST0483,MSI,MSI Budget i5,Budget,Intel i5,4GB,256GB SSD,15.6,Windows 10,34847.88,25,26135.91,2,52271.82,UPI,Hyderabad,2023-04-28,Shipped,4.3
+ORD0704,CUST0284,Asus,Asus Ultrabook i5,Ultrabook,Intel i5,4GB,1TB SSD,16.0,Linux,77978.38,5,74079.46,1,74079.46,Debit Card,Delhi,2022-09-27,Processing,3.3
+ORD0705,CUST0495,Lenovo,Lenovo Gaming i9,Gaming,Intel i9,32GB,512GB SSD + 1TB HDD,16.0,Windows 11,62980.55,0,62980.55,2,125961.1,Credit Card,Mumbai,2023-10-09,Processing,3.3
+ORD0706,CUST0157,MSI,MSI Budget i3,Budget,Intel i3,32GB,1TB HDD,16.0,Windows 11,26733.45,15,22723.43,1,22723.43,Credit Card,Pune,2024-07-22,Delivered,2.6
+ORD0707,CUST0488,Acer,Acer Ultrabook i9,Ultrabook,Intel i9,4GB,1TB SSD,17.3,Linux,136574.23,25,102430.67,3,307292.01,Cash on Delivery,Hyderabad,2022-01-25,Returned,3.9
+ORD0708,CUST0128,Samsung,Samsung Budget Ryzen,Budget,AMD Ryzen 5,8GB,1TB HDD,16.0,Windows 10,23956.18,0,23956.18,2,47912.36,EMI,Hyderabad,2023-11-26,Processing,2.7
+ORD0709,CUST0009,MSI,MSI Gaming Ryzen,Gaming,AMD Ryzen 5,16GB,1TB SSD,15.6,Windows 11,77402.9,20,61922.32,3,185766.96,Net Banking,Mumbai,2022-05-11,Cancelled,3.6
+ORD0710,CUST0226,Dell,Dell Ultrabook M2,Ultrabook,Apple M2,64GB,512GB SSD,16.0,Windows 11,107957.03,0,107957.03,2,215914.06,Debit Card,Hyderabad,2023-09-20,Processing,4.9
+ORD0711,CUST0351,Asus,Asus Budget i7,Budget,Intel i7,8GB,512GB SSD + 1TB HDD,14.0,Windows 10,46137.18,25,34602.89,1,34602.89,EMI,Ahmedabad,2024-02-08,Returned,2.6
+ORD0712,CUST0056,Acer,Acer Gaming i9,Gaming,Intel i9,4GB,512GB SSD + 1TB HDD,15.6,macOS,62256.54,10,56030.89,3,168092.67,Credit Card,Ahmedabad,2024-01-23,Delivered,3.1
+ORD0713,CUST0185,HP,HP Business i9,Business,Intel i9,16GB,2TB HDD,15.6,Linux,45711.45,15,38854.73,2,77709.46,UPI,Kolkata,2023-01-05,Processing,4.0
+ORD0714,CUST0262,Samsung,Samsung Ultrabook i3,Ultrabook,Intel i3,8GB,1TB SSD,13.3,macOS,143030.85,20,114424.68,1,114424.68,Cash on Delivery,Pune,2022-10-04,Shipped,4.5
+ORD0715,CUST0215,MSI,MSI Workstation i3,Workstation,Intel i3,8GB,1TB HDD,13.3,Windows 11,242966.28,5,230817.97,3,692453.91,EMI,Delhi,2024-10-17,Returned,3.9
+ORD0716,CUST0186,Dell,Dell Workstation M2,Workstation,Apple M2,64GB,2TB HDD,16.0,macOS,125761.06,20,100608.85,2,201217.7,Debit Card,Ahmedabad,2022-06-08,Processing,4.5
+ORD0717,CUST0403,HP,HP Business M2,Business,Apple M2,32GB,1TB SSD,13.3,macOS,84836.57,0,84836.57,2,169673.14,Net Banking,Chennai,2024-08-21,Returned,3.1
+ORD0718,CUST0259,Lenovo,Lenovo Workstation i9,Workstation,Intel i9,32GB,512GB SSD + 1TB HDD,17.3,Windows 10,182942.76,10,164648.48,2,329296.96,Debit Card,Ahmedabad,2022-02-11,Shipped,3.5
+ORD0719,CUST0427,Lenovo,Lenovo Budget i3,Budget,Intel i3,8GB,256GB SSD,16.0,macOS,42965.29,25,32223.97,2,64447.94,Net Banking,Mumbai,2022-02-24,Shipped,4.7
+ORD0720,CUST0460,HP,HP Business M1,Business,Apple M1,32GB,1TB SSD,14.0,Linux,95754.3,5,90966.58,3,272899.74,UPI,Delhi,2023-02-10,Delivered,4.7
+ORD0721,CUST0302,HP,HP Ultrabook M2,Ultrabook,Apple M2,32GB,512GB SSD + 1TB HDD,16.0,Linux,78929.11,15,67089.74,3,201269.22,EMI,Delhi,2022-12-05,Shipped,4.3
+ORD0722,CUST0175,Dell,Dell Workstation Ryzen,Workstation,AMD Ryzen 7,32GB,1TB HDD,15.6,Linux,110042.78,25,82532.08,3,247596.24,Credit Card,Kolkata,2022-02-09,Processing,3.2
+ORD0723,CUST0085,Acer,Acer Budget Ryzen,Budget,AMD Ryzen 7,8GB,512GB SSD,13.3,Windows 10,32916.13,10,29624.52,3,88873.56,Credit Card,Hyderabad,2022-06-20,Processing,3.4
+ORD0724,CUST0261,Samsung,Samsung Budget i9,Budget,Intel i9,8GB,1TB SSD,15.6,Windows 11,47735.48,25,35801.61,2,71603.22,Debit Card,Mumbai,2022-02-05,Returned,3.9
+ORD0725,CUST0233,Dell,Dell Workstation i9,Workstation,Intel i9,4GB,1TB HDD,13.3,macOS,114533.96,20,91627.17,2,183254.34,UPI,Delhi,2024-08-24,Delivered,2.8
+ORD0726,CUST0373,Samsung,Samsung Budget M2,Budget,Apple M2,16GB,256GB SSD,14.0,macOS,41949.01,0,41949.01,2,83898.02,Credit Card,Pune,2024-02-26,Shipped,4.5
+ORD0727,CUST0431,Acer,Acer Ultrabook M2,Ultrabook,Apple M2,64GB,512GB SSD + 1TB HDD,13.3,macOS,139227.25,0,139227.25,2,278454.5,EMI,Mumbai,2024-12-04,Delivered,3.3
+ORD0728,CUST0326,Apple,Apple Business M1,Business,Apple M1,8GB,512GB SSD + 1TB HDD,14.0,macOS,77609.23,15,65967.85,1,65967.85,Credit Card,Chennai,2023-08-24,Delivered,2.8
+ORD0729,CUST0327,MSI,MSI Gaming M2,Gaming,Apple M2,64GB,2TB HDD,14.0,Windows 10,65433.78,25,49075.33,2,98150.66,UPI,Ahmedabad,2024-07-20,Returned,4.0
+ORD0730,CUST0113,Lenovo,Lenovo Ultrabook i9,Ultrabook,Intel i9,16GB,512GB SSD + 1TB HDD,16.0,Linux,129674.62,15,110223.43,3,330670.29,Credit Card,Hyderabad,2023-09-12,Cancelled,3.2
+ORD0731,CUST0397,Samsung,Samsung Ultrabook i9,Ultrabook,Intel i9,32GB,256GB SSD,14.0,Linux,145631.55,25,109223.66,1,109223.66,Net Banking,Ahmedabad,2023-12-12,Returned,4.3
+ORD0732,CUST0211,MSI,MSI Business i3,Business,Intel i3,16GB,1TB SSD,17.3,Windows 10,111184.85,15,94507.12,1,94507.12,Net Banking,Ahmedabad,2023-06-18,Cancelled,4.2
+ORD0733,CUST0086,MSI,MSI Ultrabook i3,Ultrabook,Intel i3,16GB,1TB HDD,14.0,macOS,113626.62,0,113626.62,2,227253.24,EMI,Chennai,2022-07-15,Delivered,3.9
+ORD0734,CUST0275,Acer,Acer Business i3,Business,Intel i3,4GB,1TB HDD,13.3,macOS,112978.29,20,90382.63,1,90382.63,Debit Card,Bangalore,2024-01-21,Returned,3.0
+ORD0735,CUST0270,MSI,MSI Business Ryzen,Business,AMD Ryzen 5,8GB,1TB SSD,15.6,Linux,57249.21,25,42936.91,1,42936.91,Credit Card,Kolkata,2022-01-01,Cancelled,4.4
+ORD0736,CUST0419,Dell,Dell Business Ryzen,Business,AMD Ryzen 5,16GB,256GB SSD,14.0,Windows 10,42702.24,25,32026.68,1,32026.68,Cash on Delivery,Hyderabad,2024-07-27,Delivered,3.5
+ORD0737,CUST0218,HP,HP Gaming M1,Gaming,Apple M1,4GB,256GB SSD,17.3,Windows 10,73377.93,20,58702.34,2,117404.68,EMI,Mumbai,2023-10-07,Processing,4.5
+ORD0738,CUST0146,Asus,Asus Budget i9,Budget,Intel i9,4GB,1TB SSD,17.3,Linux,31297.42,15,26602.81,1,26602.81,Cash on Delivery,Chennai,2024-07-08,Cancelled,3.2
+ORD0739,CUST0289,Dell,Dell Budget M1,Budget,Apple M1,16GB,2TB HDD,13.3,Linux,26721.83,0,26721.83,2,53443.66,Credit Card,Hyderabad,2023-04-25,Processing,3.4
+ORD0740,CUST0430,Lenovo,Lenovo Gaming i5,Gaming,Intel i5,64GB,512GB SSD,14.0,Linux,143077.33,0,143077.33,1,143077.33,EMI,Chennai,2023-10-13,Delivered,3.8
+ORD0741,CUST0108,Samsung,Samsung Ultrabook M1,Ultrabook,Apple M1,16GB,512GB SSD + 1TB HDD,15.6,Windows 10,53650.97,25,40238.23,3,120714.69,EMI,Ahmedabad,2022-07-20,Returned,3.2
+ORD0742,CUST0083,Samsung,Samsung Ultrabook i9,Ultrabook,Intel i9,16GB,1TB HDD,16.0,Windows 11,142123.04,15,120804.58,3,362413.74,EMI,Delhi,2022-07-03,Shipped,4.4
+ORD0743,CUST0005,Apple,Apple Budget i5,Budget,Intel i5,4GB,1TB HDD,16.0,Windows 10,38784.95,20,31027.96,2,62055.92,UPI,Delhi,2024-12-05,Cancelled,3.5
+ORD0744,CUST0310,Asus,Asus Ultrabook Ryzen,Ultrabook,AMD Ryzen 7,64GB,1TB SSD,17.3,Windows 10,64151.76,20,51321.41,3,153964.23,UPI,Ahmedabad,2024-10-07,Cancelled,3.4
+ORD0745,CUST0097,Apple,Apple Ultrabook i7,Ultrabook,Intel i7,8GB,2TB HDD,16.0,Windows 11,81768.8,5,77680.36,1,77680.36,Debit Card,Delhi,2022-02-16,Returned,3.3
+ORD0746,CUST0099,Samsung,Samsung Ultrabook i5,Ultrabook,Intel i5,4GB,2TB HDD,16.0,Windows 10,56677.2,25,42507.9,3,127523.7,UPI,Hyderabad,2024-06-08,Cancelled,2.5
+ORD0747,CUST0289,Asus,Asus Ultrabook M1,Ultrabook,Apple M1,16GB,2TB HDD,17.3,Windows 10,57747.61,5,54860.23,1,54860.23,Credit Card,Bangalore,2023-04-24,Returned,2.9
+ORD0748,CUST0244,MSI,MSI Ultrabook Ryzen,Ultrabook,AMD Ryzen 5,64GB,512GB SSD + 1TB HDD,16.0,Windows 10,66809.94,5,63469.44,1,63469.44,Credit Card,Pune,2022-10-03,Delivered,2.9
+ORD0749,CUST0362,Dell,Dell Business M2,Business,Apple M2,32GB,512GB SSD + 1TB HDD,16.0,macOS,64204.67,0,64204.67,1,64204.67,Net Banking,Pune,2023-07-18,Processing,4.4
+ORD0750,CUST0351,Acer,Acer Workstation i5,Workstation,Intel i5,64GB,512GB SSD,14.0,macOS,200929.11,15,170789.74,3,512369.22,Credit Card,Kolkata,2024-08-15,Processing,4.5
+ORD0751,CUST0006,Lenovo,Lenovo Gaming Ryzen,Gaming,AMD Ryzen 7,32GB,512GB SSD + 1TB HDD,15.6,Linux,89929.19,20,71943.35,1,71943.35,Debit Card,Ahmedabad,2022-06-13,Processing,4.8
+ORD0752,CUST0246,Apple,Apple Gaming Ryzen,Gaming,AMD Ryzen 5,16GB,256GB SSD,15.6,macOS,130391.07,0,130391.07,3,391173.21,Net Banking,Mumbai,2024-01-09,Processing,3.2
+ORD0753,CUST0015,Asus,Asus Gaming i3,Gaming,Intel i3,32GB,2TB HDD,16.0,Linux,84327.94,25,63245.96,3,189737.88,EMI,Bangalore,2022-09-25,Shipped,2.6
+ORD0754,CUST0009,Lenovo,Lenovo Gaming M1,Gaming,Apple M1,4GB,256GB SSD,16.0,Windows 11,103993.12,20,83194.5,2,166389.0,UPI,Pune,2024-04-28,Shipped,4.0
+ORD0755,CUST0023,Acer,Acer Workstation i3,Workstation,Intel i3,32GB,1TB HDD,13.3,Windows 11,112799.79,20,90239.83,1,90239.83,UPI,Chennai,2022-05-24,Returned,2.9
+ORD0756,CUST0238,MSI,MSI Business i3,Business,Intel i3,16GB,1TB SSD,17.3,macOS,49417.17,15,42004.59,3,126013.77,Credit Card,Delhi,2022-12-27,Delivered,3.9
+ORD0757,CUST0483,Lenovo,Lenovo Gaming i7,Gaming,Intel i7,16GB,2TB HDD,13.3,Windows 10,170423.14,5,161901.98,3,485705.94,Debit Card,Hyderabad,2022-08-12,Shipped,4.7
+ORD0758,CUST0103,Lenovo,Lenovo Ultrabook i3,Ultrabook,Intel i3,32GB,512GB SSD + 1TB HDD,15.6,Windows 10,77896.34,20,62317.07,2,124634.14,Debit Card,Hyderabad,2022-04-14,Processing,3.2
+ORD0759,CUST0019,Samsung,Samsung Ultrabook i5,Ultrabook,Intel i5,32GB,1TB SSD,17.3,macOS,84885.92,25,63664.44,3,190993.32,EMI,Kolkata,2024-11-15,Shipped,4.6
+ORD0760,CUST0060,Apple,Apple Budget Ryzen,Budget,AMD Ryzen 7,16GB,512GB SSD,15.6,macOS,22722.73,5,21586.59,2,43173.18,EMI,Bangalore,2023-08-07,Cancelled,2.6
+ORD0761,CUST0172,Lenovo,Lenovo Budget Ryzen,Budget,AMD Ryzen 7,16GB,2TB HDD,16.0,Windows 11,29671.16,0,29671.16,3,89013.48,UPI,Delhi,2022-01-12,Shipped,3.6
+ORD0762,CUST0205,Acer,Acer Ultrabook i7,Ultrabook,Intel i7,32GB,2TB HDD,14.0,Windows 11,93900.87,20,75120.7,2,150241.4,Net Banking,Chennai,2024-10-19,Processing,3.6
+ORD0763,CUST0489,Acer,Acer Workstation Ryzen,Workstation,AMD Ryzen 7,32GB,512GB SSD + 1TB HDD,16.0,macOS,86821.92,5,82480.82,3,247442.46,EMI,Kolkata,2023-07-04,Returned,4.4
+ORD0764,CUST0028,Dell,Dell Business i7,Business,Intel i7,16GB,2TB HDD,17.3,Windows 10,116119.51,20,92895.61,1,92895.61,Credit Card,Hyderabad,2023-11-05,Shipped,4.5
+ORD0765,CUST0105,Acer,Acer Budget M1,Budget,Apple M1,8GB,1TB HDD,13.3,Windows 10,26012.2,5,24711.59,2,49423.18,Net Banking,Delhi,2022-02-10,Shipped,3.1
+ORD0766,CUST0343,Lenovo,Lenovo Workstation Ryzen,Workstation,AMD Ryzen 7,4GB,1TB HDD,14.0,macOS,96985.29,20,77588.23,3,232764.69,Net Banking,Ahmedabad,2022-12-13,Shipped,4.8
+ORD0767,CUST0037,HP,HP Budget i7,Budget,Intel i7,16GB,512GB SSD,16.0,macOS,46940.64,25,35205.48,3,105616.44,UPI,Ahmedabad,2024-07-28,Returned,3.5
+ORD0768,CUST0071,Dell,Dell Business i7,Business,Intel i7,8GB,1TB SSD,15.6,macOS,80116.47,0,80116.47,3,240349.41,Net Banking,Chennai,2022-07-20,Delivered,4.1
+ORD0769,CUST0491,Apple,Apple Ultrabook M1,Ultrabook,Apple M1,4GB,1TB SSD,16.0,Windows 10,92571.13,10,83314.02,2,166628.04,Net Banking,Bangalore,2023-11-13,Shipped,2.6
+ORD0770,CUST0197,MSI,MSI Workstation i5,Workstation,Intel i5,32GB,256GB SSD,15.6,Windows 11,191497.66,15,162773.01,1,162773.01,Cash on Delivery,Ahmedabad,2022-06-06,Delivered,3.9
+ORD0771,CUST0243,Samsung,Samsung Budget M1,Budget,Apple M1,4GB,1TB SSD,16.0,macOS,42261.95,0,42261.95,3,126785.85,Cash on Delivery,Pune,2024-08-26,Returned,3.4
+ORD0772,CUST0315,Acer,Acer Gaming i7,Gaming,Intel i7,32GB,2TB HDD,16.0,Windows 11,81054.21,10,72948.79,3,218846.37,Cash on Delivery,Ahmedabad,2022-05-19,Cancelled,3.8
+ORD0773,CUST0152,Dell,Dell Budget Ryzen,Budget,AMD Ryzen 5,4GB,256GB SSD,16.0,Linux,31013.12,20,24810.5,3,74431.5,Credit Card,Hyderabad,2023-05-12,Shipped,3.3
+ORD0774,CUST0203,Asus,Asus Ultrabook M1,Ultrabook,Apple M1,4GB,1TB HDD,15.6,macOS,113598.27,20,90878.62,1,90878.62,Debit Card,Bangalore,2022-12-12,Delivered,3.8
+ORD0775,CUST0021,HP,HP Business i7,Business,Intel i7,32GB,1TB HDD,15.6,macOS,117748.22,25,88311.17,3,264933.51,Credit Card,Pune,2024-12-08,Processing,3.9
+ORD0776,CUST0383,Dell,Dell Business i5,Business,Intel i5,32GB,2TB HDD,13.3,macOS,114195.24,25,85646.43,2,171292.86,UPI,Delhi,2022-07-14,Cancelled,3.0
+ORD0777,CUST0224,HP,HP Business Ryzen,Business,AMD Ryzen 5,16GB,2TB HDD,17.3,Windows 10,95540.57,0,95540.57,2,191081.14,UPI,Bangalore,2022-08-19,Processing,4.4
+ORD0778,CUST0137,Dell,Dell Workstation M1,Workstation,Apple M1,8GB,512GB SSD + 1TB HDD,15.6,macOS,80858.68,5,76815.75,1,76815.75,Net Banking,Pune,2024-07-26,Delivered,2.8
+ORD0779,CUST0278,Apple,Apple Business i3,Business,Intel i3,16GB,512GB SSD,13.3,macOS,98253.12,20,78602.5,2,157205.0,Net Banking,Ahmedabad,2024-07-19,Returned,4.0
+ORD0780,CUST0200,Dell,Dell Ultrabook Ryzen,Ultrabook,AMD Ryzen 7,16GB,1TB SSD,16.0,Windows 10,96194.76,25,72146.07,2,144292.14,UPI,Kolkata,2024-09-07,Delivered,2.9
+ORD0781,CUST0300,HP,HP Budget Ryzen,Budget,AMD Ryzen 7,4GB,512GB SSD,17.3,macOS,29120.98,10,26208.88,2,52417.76,Debit Card,Pune,2022-08-22,Returned,2.9
+ORD0782,CUST0112,MSI,MSI Budget i3,Budget,Intel i3,16GB,2TB HDD,16.0,Windows 10,31258.53,20,25006.82,1,25006.82,Debit Card,Delhi,2022-10-13,Returned,2.7
+ORD0783,CUST0341,Asus,Asus Business i7,Business,Intel i7,32GB,2TB HDD,16.0,macOS,100102.47,15,85087.1,3,255261.3,Cash on Delivery,Pune,2023-06-09,Returned,4.1
+ORD0784,CUST0391,MSI,MSI Business M1,Business,Apple M1,32GB,1TB HDD,15.6,Linux,52557.42,5,49929.55,2,99859.1,Net Banking,Bangalore,2024-01-10,Delivered,4.6
+ORD0785,CUST0375,MSI,MSI Workstation M1,Workstation,Apple M1,32GB,1TB HDD,14.0,Windows 11,185208.91,5,175948.46,3,527845.38,Net Banking,Mumbai,2022-09-20,Processing,4.0
+ORD0786,CUST0090,Apple,Apple Business M2,Business,Apple M2,4GB,1TB SSD,13.3,Linux,84164.59,5,79956.36,1,79956.36,Net Banking,Chennai,2024-06-15,Processing,4.7
+ORD0787,CUST0257,Lenovo,Lenovo Ultrabook i5,Ultrabook,Intel i5,4GB,512GB SSD,17.3,Linux,95919.29,25,71939.47,3,215818.41,Cash on Delivery,Delhi,2022-04-15,Returned,4.9
+ORD0788,CUST0037,Acer,Acer Business i9,Business,Intel i9,32GB,512GB SSD + 1TB HDD,13.3,Windows 11,99888.69,25,74916.52,3,224749.56,Net Banking,Hyderabad,2023-09-14,Returned,4.7
+ORD0789,CUST0323,HP,HP Workstation i3,Workstation,Intel i3,32GB,1TB HDD,13.3,macOS,217982.61,25,163486.96,1,163486.96,Cash on Delivery,Ahmedabad,2024-07-12,Cancelled,4.8
+ORD0790,CUST0050,HP,HP Gaming i7,Gaming,Intel i7,16GB,2TB HDD,13.3,Windows 10,111305.03,25,83478.77,2,166957.54,UPI,Delhi,2023-04-05,Cancelled,3.0
+ORD0791,CUST0072,Samsung,Samsung Business Ryzen,Business,AMD Ryzen 5,16GB,1TB SSD,16.0,macOS,102989.92,25,77242.44,2,154484.88,Debit Card,Hyderabad,2024-05-19,Delivered,2.6
+ORD0792,CUST0066,Apple,Apple Ultrabook Ryzen,Ultrabook,AMD Ryzen 7,16GB,1TB SSD,14.0,macOS,97528.48,15,82899.21,3,248697.63,Debit Card,Hyderabad,2024-03-10,Cancelled,4.5
+ORD0793,CUST0265,Asus,Asus Business i3,Business,Intel i3,8GB,2TB HDD,15.6,Windows 10,86738.78,10,78064.9,2,156129.8,Net Banking,Ahmedabad,2024-09-24,Returned,4.7
+ORD0794,CUST0460,Lenovo,Lenovo Ultrabook i7,Ultrabook,Intel i7,64GB,2TB HDD,15.6,macOS,87797.87,15,74628.19,3,223884.57,Net Banking,Mumbai,2023-09-06,Delivered,2.9
+ORD0795,CUST0292,Acer,Acer Business Ryzen,Business,AMD Ryzen 5,8GB,512GB SSD,14.0,macOS,88691.3,25,66518.48,1,66518.48,Cash on Delivery,Mumbai,2023-04-21,Returned,3.7
+ORD0796,CUST0497,Apple,Apple Business Ryzen,Business,AMD Ryzen 7,4GB,1TB HDD,13.3,macOS,80593.32,10,72533.99,3,217601.97,Credit Card,Ahmedabad,2024-12-18,Returned,4.7
+ORD0797,CUST0047,Apple,Apple Business Ryzen,Business,AMD Ryzen 5,8GB,512GB SSD + 1TB HDD,14.0,Windows 10,95171.0,15,80895.35,1,80895.35,Cash on Delivery,Chennai,2023-10-02,Delivered,3.9
+ORD0798,CUST0027,Lenovo,Lenovo Workstation Ryzen,Workstation,AMD Ryzen 5,4GB,512GB SSD,14.0,Windows 10,179565.16,20,143652.13,2,287304.26,UPI,Delhi,2024-02-15,Shipped,4.7
+ORD0799,CUST0221,Samsung,Samsung Gaming M2,Gaming,Apple M2,4GB,1TB HDD,14.0,Windows 11,135931.64,5,129135.06,3,387405.18,Credit Card,Ahmedabad,2024-05-16,Shipped,2.5
+ORD0800,CUST0154,Samsung,Samsung Gaming Ryzen,Gaming,AMD Ryzen 5,32GB,2TB HDD,15.6,Linux,148357.95,10,133522.16,3,400566.48,UPI,Chennai,2023-09-16,Processing,4.9
+ORD0801,CUST0222,Asus,Asus Workstation Ryzen,Workstation,AMD Ryzen 5,32GB,256GB SSD,14.0,Linux,81107.94,20,64886.35,2,129772.7,Cash on Delivery,Hyderabad,2022-03-16,Delivered,2.7
+ORD0802,CUST0154,Samsung,Samsung Ultrabook i7,Ultrabook,Intel i7,8GB,256GB SSD,14.0,Windows 10,80720.03,10,72648.03,2,145296.06,EMI,Chennai,2023-09-25,Returned,2.8
+ORD0803,CUST0214,Lenovo,Lenovo Ultrabook i7,Ultrabook,Intel i7,8GB,1TB HDD,14.0,Windows 10,111012.32,5,105461.7,2,210923.4,Cash on Delivery,Hyderabad,2024-08-17,Shipped,4.0
+ORD0804,CUST0391,Asus,Asus Budget Ryzen,Budget,AMD Ryzen 5,16GB,512GB SSD,15.6,macOS,41801.29,25,31350.97,2,62701.94,Net Banking,Mumbai,2023-05-15,Cancelled,3.9
+ORD0805,CUST0192,Dell,Dell Budget Ryzen,Budget,AMD Ryzen 7,8GB,1TB HDD,15.6,Windows 11,44555.99,5,42328.19,1,42328.19,Credit Card,Pune,2023-12-22,Cancelled,3.2
+ORD0806,CUST0483,MSI,MSI Ultrabook i9,Ultrabook,Intel i9,8GB,2TB HDD,17.3,Linux,135640.34,0,135640.34,1,135640.34,Cash on Delivery,Ahmedabad,2023-03-08,Delivered,4.3
+ORD0807,CUST0473,MSI,MSI Budget i9,Budget,Intel i9,16GB,2TB HDD,17.3,Linux,21779.5,0,21779.5,3,65338.5,UPI,Delhi,2024-05-11,Cancelled,3.4
+ORD0808,CUST0391,Lenovo,Lenovo Gaming Ryzen,Gaming,AMD Ryzen 7,32GB,512GB SSD,14.0,macOS,140372.34,20,112297.87,1,112297.87,Cash on Delivery,Hyderabad,2023-04-15,Returned,3.9
+ORD0809,CUST0236,Asus,Asus Gaming i7,Gaming,Intel i7,4GB,512GB SSD + 1TB HDD,15.6,macOS,186714.49,15,158707.32,3,476121.96,UPI,Pune,2023-03-07,Shipped,3.7
+ORD0810,CUST0263,Asus,Asus Ultrabook i3,Ultrabook,Intel i3,8GB,256GB SSD,16.0,Linux,89630.8,15,76186.18,1,76186.18,UPI,Mumbai,2022-09-27,Returned,4.8
+ORD0811,CUST0273,MSI,MSI Gaming Ryzen,Gaming,AMD Ryzen 7,64GB,1TB HDD,15.6,macOS,148812.34,25,111609.26,1,111609.26,Debit Card,Delhi,2024-02-19,Returned,4.5
+ORD0812,CUST0295,Samsung,Samsung Workstation i9,Workstation,Intel i9,4GB,512GB SSD + 1TB HDD,16.0,macOS,159171.58,25,119378.68,1,119378.68,UPI,Ahmedabad,2022-06-21,Returned,3.0
+ORD0813,CUST0300,MSI,MSI Gaming M1,Gaming,Apple M1,64GB,1TB SSD,13.3,Linux,62642.03,5,59509.93,2,119019.86,Cash on Delivery,Pune,2023-03-14,Returned,4.6
+ORD0814,CUST0021,Samsung,Samsung Business Ryzen,Business,AMD Ryzen 7,64GB,512GB SSD,14.0,Windows 10,56491.53,5,53666.95,1,53666.95,Debit Card,Pune,2024-09-01,Delivered,4.9
+ORD0815,CUST0461,Acer,Acer Ultrabook i9,Ultrabook,Intel i9,8GB,512GB SSD,15.6,Windows 10,92428.36,10,83185.52,1,83185.52,Net Banking,Delhi,2022-06-07,Cancelled,2.8
+ORD0816,CUST0260,Dell,Dell Budget i9,Budget,Intel i9,32GB,256GB SSD,16.0,Linux,31975.35,5,30376.58,2,60753.16,EMI,Delhi,2022-02-19,Shipped,4.9
+ORD0817,CUST0484,Apple,Apple Gaming M2,Gaming,Apple M2,64GB,1TB SSD,15.6,Linux,86737.36,0,86737.36,3,260212.08,Net Banking,Mumbai,2023-08-12,Delivered,3.8
+ORD0818,CUST0330,MSI,MSI Budget M1,Budget,Apple M1,4GB,1TB SSD,15.6,macOS,45096.04,15,38331.63,3,114994.89,Net Banking,Ahmedabad,2024-04-10,Delivered,2.7
+ORD0819,CUST0411,Asus,Asus Ultrabook i3,Ultrabook,Intel i3,8GB,512GB SSD,14.0,Windows 11,62794.83,5,59655.09,1,59655.09,Debit Card,Hyderabad,2022-08-23,Processing,2.7
+ORD0820,CUST0105,MSI,MSI Business M1,Business,Apple M1,8GB,512GB SSD,17.3,Windows 10,99357.33,25,74518.0,1,74518.0,UPI,Kolkata,2022-02-12,Processing,2.6
+ORD0821,CUST0194,Asus,Asus Workstation Ryzen,Workstation,AMD Ryzen 7,4GB,256GB SSD,15.6,Windows 11,231099.48,0,231099.48,3,693298.44,EMI,Bangalore,2023-03-28,Shipped,2.6
+ORD0822,CUST0309,HP,HP Gaming Ryzen,Gaming,AMD Ryzen 7,8GB,256GB SSD,16.0,Windows 11,75737.48,15,64376.86,2,128753.72,Cash on Delivery,Mumbai,2023-09-14,Processing,2.8
+ORD0823,CUST0437,Samsung,Samsung Budget Ryzen,Budget,AMD Ryzen 5,8GB,1TB SSD,17.3,macOS,48707.16,25,36530.37,3,109591.11,EMI,Chennai,2023-08-04,Shipped,4.4
+ORD0824,CUST0374,Apple,Apple Workstation i7,Workstation,Intel i7,8GB,512GB SSD,13.3,Windows 11,201935.57,10,181742.01,3,545226.03,Cash on Delivery,Hyderabad,2022-04-04,Processing,3.1
+ORD0825,CUST0198,Samsung,Samsung Workstation Ryzen,Workstation,AMD Ryzen 5,8GB,1TB SSD,16.0,macOS,192404.31,20,153923.45,3,461770.35,Cash on Delivery,Mumbai,2024-01-28,Shipped,4.8
+ORD0826,CUST0419,Lenovo,Lenovo Gaming i7,Gaming,Intel i7,4GB,512GB SSD,14.0,Linux,105154.53,20,84123.62,2,168247.24,EMI,Kolkata,2022-06-16,Cancelled,4.1
+ORD0827,CUST0447,Apple,Apple Budget Ryzen,Budget,AMD Ryzen 5,64GB,1TB HDD,13.3,macOS,39663.82,20,31731.06,2,63462.12,Net Banking,Ahmedabad,2023-03-11,Delivered,3.4
+ORD0828,CUST0365,Acer,Acer Workstation Ryzen,Workstation,AMD Ryzen 5,4GB,1TB SSD,16.0,Windows 11,244008.1,5,231807.7,1,231807.7,UPI,Bangalore,2022-08-08,Processing,2.8
+ORD0829,CUST0102,Asus,Asus Budget M1,Budget,Apple M1,64GB,256GB SSD,17.3,Windows 10,31926.74,20,25541.39,1,25541.39,Cash on Delivery,Pune,2022-11-05,Returned,4.4
+ORD0830,CUST0326,Lenovo,Lenovo Workstation i3,Workstation,Intel i3,64GB,1TB SSD,17.3,Windows 10,197928.11,20,158342.49,1,158342.49,Cash on Delivery,Chennai,2022-03-12,Shipped,4.2
+ORD0831,CUST0154,MSI,MSI Business Ryzen,Business,AMD Ryzen 5,4GB,1TB HDD,15.6,Linux,112076.53,15,95265.05,2,190530.1,Credit Card,Delhi,2022-06-15,Processing,4.3
+ORD0832,CUST0303,Asus,Asus Business i5,Business,Intel i5,4GB,1TB HDD,14.0,Windows 10,78474.57,5,74550.84,1,74550.84,Debit Card,Chennai,2024-03-13,Processing,3.5
+ORD0833,CUST0267,HP,HP Business Ryzen,Business,AMD Ryzen 5,8GB,1TB HDD,13.3,Windows 10,56466.49,5,53643.17,3,160929.51,UPI,Delhi,2022-06-09,Returned,4.1
+ORD0834,CUST0131,Samsung,Samsung Business M2,Business,Apple M2,16GB,256GB SSD,17.3,Linux,52294.13,25,39220.6,2,78441.2,Credit Card,Ahmedabad,2023-01-09,Cancelled,4.6
+ORD0835,CUST0341,Lenovo,Lenovo Budget Ryzen,Budget,AMD Ryzen 5,8GB,2TB HDD,13.3,Windows 11,49928.16,20,39942.53,3,119827.59,Net Banking,Kolkata,2022-06-28,Cancelled,4.7
+ORD0836,CUST0249,Dell,Dell Gaming Ryzen,Gaming,AMD Ryzen 5,16GB,1TB SSD,17.3,macOS,118750.35,10,106875.32,2,213750.64,Debit Card,Ahmedabad,2022-01-03,Shipped,4.3
+ORD0837,CUST0407,MSI,MSI Ultrabook i5,Ultrabook,Intel i5,32GB,2TB HDD,17.3,Linux,110662.78,25,82997.08,2,165994.16,Cash on Delivery,Delhi,2022-10-02,Returned,4.0
+ORD0838,CUST0437,HP,HP Gaming i9,Gaming,Intel i9,16GB,2TB HDD,17.3,Linux,174139.7,25,130604.78,3,391814.34,Net Banking,Mumbai,2024-06-02,Cancelled,4.5
+ORD0839,CUST0350,MSI,MSI Gaming i9,Gaming,Intel i9,64GB,512GB SSD,13.3,macOS,73832.59,15,62757.7,1,62757.7,UPI,Pune,2023-08-24,Shipped,3.4
+ORD0840,CUST0400,Asus,Asus Budget i3,Budget,Intel i3,16GB,1TB HDD,15.6,Windows 10,26281.43,20,21025.14,3,63075.42,Debit Card,Ahmedabad,2023-12-11,Delivered,4.4
+ORD0841,CUST0104,Acer,Acer Ultrabook i9,Ultrabook,Intel i9,16GB,1TB SSD,13.3,Windows 11,113945.17,10,102550.65,3,307651.95,UPI,Ahmedabad,2022-11-16,Processing,4.4
+ORD0842,CUST0388,Acer,Acer Budget Ryzen,Budget,AMD Ryzen 7,8GB,512GB SSD,15.6,Windows 11,23344.42,20,18675.54,2,37351.08,EMI,Bangalore,2024-12-17,Cancelled,3.9
+ORD0843,CUST0472,HP,HP Business i5,Business,Intel i5,4GB,512GB SSD + 1TB HDD,17.3,Linux,108176.7,5,102767.86,3,308303.58,Net Banking,Delhi,2023-09-11,Processing,3.5
+ORD0844,CUST0126,HP,HP Ultrabook i9,Ultrabook,Intel i9,32GB,256GB SSD,14.0,Windows 10,116752.13,10,105076.92,1,105076.92,Debit Card,Ahmedabad,2024-04-16,Shipped,5.0
+ORD0845,CUST0435,Lenovo,Lenovo Gaming Ryzen,Gaming,AMD Ryzen 5,8GB,256GB SSD,17.3,Linux,177310.3,15,150713.75,3,452141.25,EMI,Kolkata,2022-10-18,Returned,3.5
+ORD0846,CUST0069,MSI,MSI Ultrabook Ryzen,Ultrabook,AMD Ryzen 7,16GB,1TB HDD,15.6,macOS,140005.29,5,133005.03,2,266010.06,UPI,Chennai,2022-06-18,Returned,4.9
+ORD0847,CUST0295,Lenovo,Lenovo Gaming M2,Gaming,Apple M2,64GB,1TB SSD,13.3,Windows 10,160814.87,25,120611.15,3,361833.45,Credit Card,Ahmedabad,2022-09-21,Returned,3.7
+ORD0848,CUST0182,Samsung,Samsung Budget M1,Budget,Apple M1,4GB,512GB SSD,13.3,Linux,36769.88,0,36769.88,2,73539.76,Credit Card,Hyderabad,2022-12-16,Returned,2.7
+ORD0849,CUST0120,Asus,Asus Gaming M2,Gaming,Apple M2,32GB,512GB SSD + 1TB HDD,14.0,Linux,90128.58,15,76609.29,2,153218.58,EMI,Kolkata,2024-12-18,Shipped,3.3
+ORD0850,CUST0308,Acer,Acer Gaming i3,Gaming,Intel i3,16GB,2TB HDD,13.3,Windows 11,145939.06,20,116751.25,2,233502.5,Debit Card,Bangalore,2024-03-24,Delivered,3.0
+ORD0851,CUST0160,Samsung,Samsung Gaming Ryzen,Gaming,AMD Ryzen 7,4GB,256GB SSD,16.0,Linux,172687.95,15,146784.76,3,440354.28,UPI,Bangalore,2023-03-16,Cancelled,3.0
+ORD0852,CUST0269,Asus,Asus Budget i5,Budget,Intel i5,8GB,1TB SSD,16.0,Windows 10,26799.21,25,20099.41,3,60298.23,UPI,Mumbai,2023-06-03,Returned,4.4
+ORD0853,CUST0410,Dell,Dell Workstation i3,Workstation,Intel i3,16GB,256GB SSD,14.0,Windows 11,243811.96,20,195049.57,1,195049.57,EMI,Pune,2023-06-01,Delivered,3.3
+ORD0854,CUST0226,Lenovo,Lenovo Business M2,Business,Apple M2,8GB,2TB HDD,14.0,macOS,47757.26,25,35817.94,1,35817.94,Cash on Delivery,Bangalore,2024-06-20,Returned,2.9
+ORD0855,CUST0266,Lenovo,Lenovo Budget i3,Budget,Intel i3,64GB,256GB SSD,17.3,Windows 11,44216.15,10,39794.54,2,79589.08,Debit Card,Delhi,2024-06-04,Cancelled,3.0
+ORD0856,CUST0073,Apple,Apple Workstation i7,Workstation,Intel i7,64GB,1TB SSD,16.0,Linux,213290.65,0,213290.65,3,639871.95,Debit Card,Ahmedabad,2023-02-18,Shipped,3.1
+ORD0857,CUST0360,MSI,MSI Gaming Ryzen,Gaming,AMD Ryzen 7,4GB,1TB HDD,17.3,Windows 11,178688.38,0,178688.38,3,536065.14,EMI,Kolkata,2024-06-21,Returned,3.9
+ORD0858,CUST0252,Apple,Apple Ultrabook Ryzen,Ultrabook,AMD Ryzen 7,8GB,1TB HDD,14.0,macOS,144424.73,15,122761.02,2,245522.04,Credit Card,Pune,2022-07-14,Returned,3.7
+ORD0859,CUST0293,Samsung,Samsung Workstation M1,Workstation,Apple M1,16GB,1TB HDD,15.6,Windows 11,169683.52,0,169683.52,1,169683.52,EMI,Bangalore,2024-05-03,Processing,4.4
+ORD0860,CUST0269,Dell,Dell Workstation i3,Workstation,Intel i3,4GB,1TB SSD,16.0,Windows 10,139800.15,20,111840.12,1,111840.12,Debit Card,Pune,2023-11-27,Delivered,4.3
+ORD0861,CUST0473,Apple,Apple Gaming M2,Gaming,Apple M2,8GB,512GB SSD,15.6,Windows 11,159964.84,15,135970.11,1,135970.11,Net Banking,Chennai,2024-11-19,Delivered,2.5
+ORD0862,CUST0343,Asus,Asus Gaming i9,Gaming,Intel i9,16GB,512GB SSD,16.0,Windows 10,112049.73,15,95242.27,1,95242.27,UPI,Kolkata,2024-03-05,Returned,3.1
+ORD0863,CUST0006,Asus,Asus Business Ryzen,Business,AMD Ryzen 5,32GB,512GB SSD + 1TB HDD,13.3,Linux,105884.39,15,90001.73,2,180003.46,Cash on Delivery,Kolkata,2023-04-27,Delivered,3.1
+ORD0864,CUST0379,Samsung,Samsung Business i9,Business,Intel i9,4GB,512GB SSD + 1TB HDD,13.3,Windows 11,52713.91,15,44806.82,1,44806.82,UPI,Kolkata,2023-09-06,Processing,2.9
+ORD0865,CUST0241,Asus,Asus Ultrabook Ryzen,Ultrabook,AMD Ryzen 5,4GB,256GB SSD,16.0,Windows 10,145020.91,20,116016.73,2,232033.46,Net Banking,Delhi,2024-03-07,Delivered,5.0
+ORD0866,CUST0022,Apple,Apple Gaming M1,Gaming,Apple M1,8GB,256GB SSD,13.3,Windows 10,121032.81,10,108929.53,2,217859.06,Cash on Delivery,Chennai,2023-03-24,Shipped,4.0
+ORD0867,CUST0150,Acer,Acer Gaming i3,Gaming,Intel i3,8GB,1TB SSD,15.6,Windows 10,109016.41,5,103565.59,3,310696.77,EMI,Delhi,2023-07-02,Shipped,2.9
+ORD0868,CUST0494,Lenovo,Lenovo Business Ryzen,Business,AMD Ryzen 7,32GB,256GB SSD,16.0,Windows 11,107473.78,20,85979.02,3,257937.06,UPI,Mumbai,2022-09-10,Delivered,2.9
+ORD0869,CUST0289,HP,HP Budget i3,Budget,Intel i3,64GB,512GB SSD + 1TB HDD,14.0,macOS,31111.16,5,29555.6,1,29555.6,Credit Card,Kolkata,2022-04-22,Returned,3.5
+ORD0870,CUST0199,HP,HP Business i3,Business,Intel i3,64GB,2TB HDD,13.3,Windows 11,91909.01,15,78122.66,3,234367.98,Net Banking,Chennai,2023-07-21,Cancelled,4.2
+ORD0871,CUST0452,Asus,Asus Ultrabook M2,Ultrabook,Apple M2,32GB,512GB SSD,16.0,macOS,72383.98,10,65145.58,3,195436.74,Debit Card,Pune,2023-03-24,Delivered,5.0
+ORD0872,CUST0214,MSI,MSI Ultrabook i7,Ultrabook,Intel i7,4GB,1TB HDD,16.0,Windows 10,148748.94,5,141311.49,3,423934.47,Net Banking,Ahmedabad,2023-04-12,Cancelled,3.6
+ORD0873,CUST0486,MSI,MSI Budget Ryzen,Budget,AMD Ryzen 7,16GB,1TB SSD,16.0,Windows 10,41699.23,5,39614.27,1,39614.27,Cash on Delivery,Pune,2022-12-07,Cancelled,3.9
+ORD0874,CUST0112,MSI,MSI Ultrabook Ryzen,Ultrabook,AMD Ryzen 5,8GB,1TB HDD,14.0,Linux,60865.02,25,45648.76,2,91297.52,UPI,Bangalore,2023-10-10,Cancelled,2.6
+ORD0875,CUST0329,MSI,MSI Business M2,Business,Apple M2,4GB,512GB SSD + 1TB HDD,14.0,Linux,85391.43,5,81121.86,2,162243.72,Net Banking,Chennai,2024-11-24,Shipped,4.4
+ORD0876,CUST0403,MSI,MSI Ultrabook M2,Ultrabook,Apple M2,8GB,512GB SSD + 1TB HDD,14.0,Linux,81621.46,20,65297.17,3,195891.51,Credit Card,Delhi,2022-11-24,Delivered,4.2
+ORD0877,CUST0162,Dell,Dell Gaming Ryzen,Gaming,AMD Ryzen 7,4GB,1TB SSD,15.6,Windows 10,164101.8,5,155896.71,2,311793.42,EMI,Ahmedabad,2023-02-27,Cancelled,4.1
+ORD0878,CUST0210,Acer,Acer Business Ryzen,Business,AMD Ryzen 5,16GB,256GB SSD,17.3,Windows 10,112065.36,5,106462.09,1,106462.09,Debit Card,Ahmedabad,2024-02-14,Processing,4.8
+ORD0879,CUST0419,Apple,Apple Gaming i7,Gaming,Intel i7,32GB,256GB SSD,13.3,Windows 10,183232.45,15,155747.58,2,311495.16,UPI,Ahmedabad,2022-03-16,Returned,4.0
+ORD0880,CUST0347,Lenovo,Lenovo Budget i3,Budget,Intel i3,32GB,512GB SSD + 1TB HDD,17.3,macOS,46568.12,0,46568.12,2,93136.24,Net Banking,Bangalore,2022-03-03,Delivered,4.1
+ORD0881,CUST0144,Apple,Apple Ultrabook Ryzen,Ultrabook,AMD Ryzen 5,4GB,1TB SSD,17.3,Linux,51595.55,20,41276.44,2,82552.88,EMI,Mumbai,2023-06-06,Cancelled,3.0
+ORD0882,CUST0337,Acer,Acer Business i3,Business,Intel i3,8GB,512GB SSD + 1TB HDD,15.6,macOS,75914.49,15,64527.32,2,129054.64,Net Banking,Delhi,2024-05-02,Processing,5.0
+ORD0883,CUST0357,Dell,Dell Business i3,Business,Intel i3,64GB,256GB SSD,15.6,Linux,55971.39,15,47575.68,2,95151.36,Net Banking,Pune,2024-01-13,Processing,4.2
+ORD0884,CUST0468,MSI,MSI Budget Ryzen,Budget,AMD Ryzen 7,8GB,1TB SSD,15.6,Windows 10,34664.91,10,31198.42,1,31198.42,UPI,Delhi,2022-11-15,Delivered,4.5
+ORD0885,CUST0378,Lenovo,Lenovo Gaming i9,Gaming,Intel i9,4GB,512GB SSD,15.6,Windows 11,81560.86,5,77482.82,1,77482.82,UPI,Delhi,2022-02-28,Shipped,4.3
+ORD0886,CUST0002,Samsung,Samsung Ultrabook i5,Ultrabook,Intel i5,64GB,256GB SSD,13.3,Windows 10,69952.13,25,52464.1,1,52464.1,Net Banking,Chennai,2024-02-06,Shipped,4.9
+ORD0887,CUST0148,Dell,Dell Gaming M1,Gaming,Apple M1,16GB,512GB SSD + 1TB HDD,17.3,Windows 10,126646.18,5,120313.87,3,360941.61,Cash on Delivery,Mumbai,2024-10-16,Cancelled,3.0
+ORD0888,CUST0039,Lenovo,Lenovo Workstation i3,Workstation,Intel i3,4GB,512GB SSD,14.0,macOS,104461.77,20,83569.42,3,250708.26,Debit Card,Bangalore,2022-12-07,Processing,4.3
+ORD0889,CUST0272,Apple,Apple Business M1,Business,Apple M1,64GB,1TB SSD,17.3,Linux,80532.36,10,72479.12,1,72479.12,Credit Card,Hyderabad,2023-05-14,Processing,4.3
+ORD0890,CUST0382,Lenovo,Lenovo Gaming i3,Gaming,Intel i3,4GB,1TB HDD,15.6,Windows 11,146778.35,15,124761.6,1,124761.6,Cash on Delivery,Delhi,2023-12-22,Processing,2.5
+ORD0891,CUST0382,Acer,Acer Workstation i5,Workstation,Intel i5,64GB,1TB SSD,15.6,Linux,140879.13,15,119747.26,2,239494.52,Debit Card,Chennai,2023-05-16,Returned,3.3
+ORD0892,CUST0378,Lenovo,Lenovo Gaming Ryzen,Gaming,AMD Ryzen 7,32GB,1TB HDD,16.0,macOS,189282.44,15,160890.07,2,321780.14,Net Banking,Kolkata,2023-08-28,Delivered,2.9
+ORD0893,CUST0009,Lenovo,Lenovo Ultrabook M1,Ultrabook,Apple M1,8GB,1TB HDD,15.6,Windows 11,93438.13,25,70078.6,1,70078.6,Net Banking,Ahmedabad,2022-10-05,Shipped,3.0
+ORD0894,CUST0256,Asus,Asus Ultrabook i9,Ultrabook,Intel i9,4GB,1TB HDD,16.0,Windows 10,80352.21,20,64281.77,2,128563.54,Net Banking,Kolkata,2023-04-08,Shipped,4.0
+ORD0895,CUST0007,Samsung,Samsung Gaming Ryzen,Gaming,AMD Ryzen 7,4GB,256GB SSD,15.6,Linux,145094.47,5,137839.75,1,137839.75,UPI,Bangalore,2022-08-17,Processing,3.5
+ORD0896,CUST0497,Asus,Asus Workstation M1,Workstation,Apple M1,64GB,256GB SSD,17.3,Windows 10,170038.24,10,153034.42,3,459103.26,Net Banking,Delhi,2022-12-12,Delivered,3.4
+ORD0897,CUST0407,Samsung,Samsung Ultrabook M1,Ultrabook,Apple M1,8GB,512GB SSD,15.6,Windows 10,141014.61,10,126913.15,3,380739.45,UPI,Chennai,2024-05-16,Shipped,3.4
+ORD0898,CUST0076,Acer,Acer Workstation i9,Workstation,Intel i9,64GB,2TB HDD,14.0,Windows 10,163059.95,15,138600.96,1,138600.96,EMI,Pune,2022-09-11,Delivered,3.5
+ORD0899,CUST0115,Samsung,Samsung Budget Ryzen,Budget,AMD Ryzen 5,4GB,1TB HDD,16.0,Windows 10,43738.45,10,39364.6,3,118093.8,Cash on Delivery,Mumbai,2022-06-05,Processing,3.7
+ORD0900,CUST0473,Acer,Acer Workstation M2,Workstation,Apple M2,64GB,512GB SSD,15.6,macOS,162398.61,10,146158.75,3,438476.25,EMI,Delhi,2024-04-18,Processing,3.0
+ORD0901,CUST0391,Dell,Dell Business Ryzen,Business,AMD Ryzen 5,8GB,1TB HDD,16.0,Windows 11,63854.16,5,60661.45,1,60661.45,Net Banking,Delhi,2022-01-10,Processing,4.1
+ORD0902,CUST0233,Samsung,Samsung Business M2,Business,Apple M2,32GB,2TB HDD,14.0,Linux,100676.93,0,100676.93,2,201353.86,UPI,Bangalore,2022-05-15,Returned,4.3
+ORD0903,CUST0331,Lenovo,Lenovo Ultrabook i3,Ultrabook,Intel i3,4GB,256GB SSD,15.6,Linux,86882.2,10,78193.98,3,234581.94,UPI,Kolkata,2022-09-13,Shipped,4.1
+ORD0904,CUST0475,Acer,Acer Workstation i3,Workstation,Intel i3,16GB,1TB SSD,17.3,Windows 11,230154.13,0,230154.13,3,690462.39,Credit Card,Bangalore,2022-12-23,Shipped,3.7
+ORD0905,CUST0032,HP,HP Workstation i7,Workstation,Intel i7,8GB,256GB SSD,15.6,macOS,137486.87,15,116863.84,2,233727.68,EMI,Kolkata,2023-02-25,Cancelled,3.5
+ORD0906,CUST0013,Lenovo,Lenovo Workstation i5,Workstation,Intel i5,8GB,1TB HDD,14.0,Windows 11,209669.89,10,188702.9,1,188702.9,Credit Card,Chennai,2024-01-08,Cancelled,4.2
+ORD0907,CUST0253,Dell,Dell Gaming i9,Gaming,Intel i9,8GB,512GB SSD,14.0,macOS,105213.04,25,78909.78,3,236729.34,Credit Card,Kolkata,2024-01-13,Returned,4.4
+ORD0908,CUST0261,HP,HP Gaming i9,Gaming,Intel i9,64GB,256GB SSD,14.0,Windows 10,141583.49,0,141583.49,2,283166.98,Debit Card,Kolkata,2024-02-23,Shipped,4.7
+ORD0909,CUST0168,Lenovo,Lenovo Workstation i3,Workstation,Intel i3,64GB,1TB SSD,15.6,macOS,166849.54,5,158507.06,1,158507.06,UPI,Kolkata,2023-10-25,Delivered,3.3
+ORD0910,CUST0106,Asus,Asus Budget i3,Budget,Intel i3,32GB,2TB HDD,17.3,Linux,26137.7,0,26137.7,1,26137.7,Debit Card,Hyderabad,2024-02-13,Shipped,4.8
+ORD0911,CUST0106,Asus,Asus Ultrabook M2,Ultrabook,Apple M2,4GB,512GB SSD + 1TB HDD,14.0,macOS,71680.61,0,71680.61,2,143361.22,Net Banking,Kolkata,2022-04-01,Processing,4.7
+ORD0912,CUST0437,Samsung,Samsung Budget i7,Budget,Intel i7,32GB,1TB HDD,17.3,macOS,43850.1,25,32887.57,1,32887.57,Credit Card,Mumbai,2022-10-03,Delivered,4.7
+ORD0913,CUST0191,Asus,Asus Gaming Ryzen,Gaming,AMD Ryzen 5,32GB,1TB HDD,17.3,Windows 10,73612.57,10,66251.31,1,66251.31,Credit Card,Hyderabad,2023-04-21,Cancelled,4.4
+ORD0914,CUST0451,Dell,Dell Ultrabook i3,Ultrabook,Intel i3,4GB,1TB SSD,14.0,macOS,95692.76,5,90908.12,1,90908.12,Net Banking,Bangalore,2024-12-21,Delivered,4.5
+ORD0915,CUST0111,HP,HP Gaming i9,Gaming,Intel i9,32GB,2TB HDD,17.3,macOS,97809.36,25,73357.02,3,220071.06,Credit Card,Kolkata,2024-02-16,Cancelled,4.2
+ORD0916,CUST0369,Dell,Dell Gaming M2,Gaming,Apple M2,32GB,1TB HDD,16.0,Windows 10,196207.0,20,156965.6,1,156965.6,Net Banking,Chennai,2023-02-22,Processing,4.3
+ORD0917,CUST0251,Dell,Dell Ultrabook i9,Ultrabook,Intel i9,8GB,512GB SSD + 1TB HDD,16.0,Windows 11,149583.75,0,149583.75,3,448751.25,Debit Card,Mumbai,2024-07-27,Processing,4.9
+ORD0918,CUST0328,Acer,Acer Gaming Ryzen,Gaming,AMD Ryzen 7,32GB,1TB HDD,17.3,Windows 10,112257.44,10,101031.7,3,303095.1,UPI,Kolkata,2022-09-18,Shipped,3.3
+ORD0919,CUST0071,MSI,MSI Ultrabook M2,Ultrabook,Apple M2,16GB,1TB SSD,14.0,Linux,117571.07,15,99935.41,2,199870.82,UPI,Pune,2024-02-14,Cancelled,3.1
+ORD0920,CUST0294,Samsung,Samsung Workstation i7,Workstation,Intel i7,4GB,1TB SSD,17.3,Windows 10,181794.73,20,145435.78,3,436307.34,Debit Card,Chennai,2022-12-27,Cancelled,4.6
+ORD0921,CUST0364,HP,HP Budget i5,Budget,Intel i5,64GB,2TB HDD,13.3,Windows 11,37263.94,10,33537.55,3,100612.65,UPI,Ahmedabad,2024-03-22,Delivered,3.1
+ORD0922,CUST0233,Acer,Acer Ultrabook M1,Ultrabook,Apple M1,64GB,512GB SSD + 1TB HDD,16.0,Windows 10,107701.94,25,80776.46,2,161552.92,Debit Card,Chennai,2022-02-23,Delivered,4.1
+ORD0923,CUST0098,HP,HP Budget i7,Budget,Intel i7,4GB,512GB SSD + 1TB HDD,15.6,Windows 10,42674.02,10,38406.62,1,38406.62,Credit Card,Mumbai,2022-11-18,Delivered,4.9
+ORD0924,CUST0306,Asus,Asus Gaming i9,Gaming,Intel i9,8GB,512GB SSD + 1TB HDD,13.3,Windows 11,95480.75,0,95480.75,2,190961.5,UPI,Pune,2023-11-12,Cancelled,2.5
+ORD0925,CUST0180,Acer,Acer Business Ryzen,Business,AMD Ryzen 5,32GB,2TB HDD,17.3,Linux,90817.57,20,72654.06,1,72654.06,Credit Card,Hyderabad,2022-08-22,Cancelled,3.7
+ORD0926,CUST0389,MSI,MSI Workstation i5,Workstation,Intel i5,32GB,512GB SSD + 1TB HDD,17.3,macOS,241350.79,25,181013.09,2,362026.18,Credit Card,Ahmedabad,2022-07-01,Processing,4.9
+ORD0927,CUST0438,HP,HP Gaming i9,Gaming,Intel i9,4GB,1TB HDD,16.0,macOS,93793.01,15,79724.06,1,79724.06,Net Banking,Chennai,2024-05-11,Returned,4.4
+ORD0928,CUST0474,MSI,MSI Gaming i3,Gaming,Intel i3,8GB,2TB HDD,13.3,Linux,69673.95,5,66190.25,2,132380.5,EMI,Mumbai,2024-12-09,Processing,3.5
+ORD0929,CUST0429,HP,HP Workstation M2,Workstation,Apple M2,8GB,1TB HDD,15.6,Windows 10,86768.8,20,69415.04,2,138830.08,Credit Card,Chennai,2024-02-14,Cancelled,2.9
+ORD0930,CUST0118,Samsung,Samsung Business i3,Business,Intel i3,32GB,512GB SSD + 1TB HDD,14.0,Linux,43509.97,5,41334.47,1,41334.47,Cash on Delivery,Ahmedabad,2024-11-11,Delivered,4.6
+ORD0931,CUST0356,HP,HP Business i7,Business,Intel i7,8GB,512GB SSD + 1TB HDD,17.3,Windows 11,75047.78,10,67543.0,3,202629.0,UPI,Delhi,2024-01-14,Cancelled,3.8
+ORD0932,CUST0125,Samsung,Samsung Gaming Ryzen,Gaming,AMD Ryzen 5,32GB,2TB HDD,16.0,Windows 11,69124.55,10,62212.1,3,186636.3,Debit Card,Delhi,2023-08-12,Delivered,3.8
+ORD0933,CUST0060,Lenovo,Lenovo Gaming i7,Gaming,Intel i7,8GB,1TB HDD,17.3,macOS,138031.59,15,117326.85,1,117326.85,EMI,Mumbai,2022-11-26,Shipped,4.0
+ORD0934,CUST0272,Apple,Apple Business Ryzen,Business,AMD Ryzen 5,8GB,512GB SSD + 1TB HDD,16.0,Windows 11,69748.68,20,55798.94,1,55798.94,Credit Card,Hyderabad,2024-09-04,Shipped,3.2
+ORD0935,CUST0440,Acer,Acer Business M2,Business,Apple M2,8GB,512GB SSD,16.0,Linux,78298.75,0,78298.75,1,78298.75,Credit Card,Bangalore,2024-09-13,Shipped,4.1
+ORD0936,CUST0386,Lenovo,Lenovo Gaming M2,Gaming,Apple M2,64GB,256GB SSD,17.3,Windows 10,94589.49,15,80401.07,3,241203.21,Net Banking,Mumbai,2023-04-12,Processing,3.5
+ORD0937,CUST0387,MSI,MSI Gaming i9,Gaming,Intel i9,16GB,1TB HDD,16.0,Windows 10,164805.19,5,156564.93,2,313129.86,Cash on Delivery,Bangalore,2023-09-20,Shipped,4.1
+ORD0938,CUST0143,Asus,Asus Budget i5,Budget,Intel i5,32GB,2TB HDD,13.3,Linux,21990.02,0,21990.02,3,65970.06,Net Banking,Hyderabad,2024-03-25,Cancelled,2.6
+ORD0939,CUST0339,Acer,Acer Ultrabook Ryzen,Ultrabook,AMD Ryzen 7,16GB,1TB HDD,17.3,Linux,88609.39,25,66457.04,3,199371.12,EMI,Bangalore,2024-09-23,Cancelled,4.0
+ORD0940,CUST0161,Acer,Acer Gaming M2,Gaming,Apple M2,16GB,2TB HDD,17.3,Windows 11,95223.01,10,85700.71,2,171401.42,UPI,Chennai,2024-05-28,Returned,3.8
+ORD0941,CUST0456,Apple,Apple Ultrabook Ryzen,Ultrabook,AMD Ryzen 5,8GB,1TB SSD,17.3,Linux,77852.21,20,62281.77,2,124563.54,Debit Card,Hyderabad,2022-11-22,Shipped,4.4
+ORD0942,CUST0325,Acer,Acer Workstation Ryzen,Workstation,AMD Ryzen 7,8GB,1TB HDD,17.3,Windows 10,99925.83,25,74944.37,2,149888.74,UPI,Bangalore,2022-04-21,Cancelled,4.0
+ORD0943,CUST0193,Acer,Acer Business M1,Business,Apple M1,32GB,512GB SSD + 1TB HDD,15.6,Linux,82992.69,5,78843.06,2,157686.12,EMI,Kolkata,2023-02-20,Delivered,2.8
+ORD0944,CUST0251,HP,HP Business Ryzen,Business,AMD Ryzen 5,32GB,1TB HDD,17.3,macOS,80889.47,15,68756.05,1,68756.05,EMI,Delhi,2023-01-09,Cancelled,4.1
+ORD0945,CUST0275,MSI,MSI Budget Ryzen,Budget,AMD Ryzen 7,4GB,512GB SSD,14.0,Windows 11,30840.05,0,30840.05,1,30840.05,UPI,Bangalore,2023-02-28,Delivered,2.8
+ORD0946,CUST0113,MSI,MSI Business i3,Business,Intel i3,64GB,256GB SSD,13.3,Windows 11,67008.47,20,53606.78,3,160820.34,EMI,Hyderabad,2023-05-09,Returned,3.1
+ORD0947,CUST0083,Acer,Acer Business i7,Business,Intel i7,4GB,2TB HDD,17.3,macOS,100988.1,5,95938.7,2,191877.4,Credit Card,Hyderabad,2024-09-07,Cancelled,2.5
+ORD0948,CUST0158,HP,HP Gaming i9,Gaming,Intel i9,32GB,512GB SSD,14.0,Linux,145345.01,5,138077.76,1,138077.76,Net Banking,Kolkata,2022-02-09,Cancelled,3.1
+ORD0949,CUST0140,Apple,Apple Business i5,Business,Intel i5,4GB,1TB HDD,16.0,Linux,52030.84,15,44226.21,3,132678.63,Debit Card,Ahmedabad,2022-07-25,Cancelled,3.9
+ORD0950,CUST0429,Acer,Acer Ultrabook i3,Ultrabook,Intel i3,32GB,2TB HDD,17.3,Linux,133821.9,20,107057.52,1,107057.52,Cash on Delivery,Kolkata,2024-03-12,Shipped,2.7
+ORD0951,CUST0352,MSI,MSI Business i9,Business,Intel i9,16GB,1TB SSD,16.0,macOS,59901.25,10,53911.12,1,53911.12,EMI,Chennai,2023-10-13,Delivered,4.9
+ORD0952,CUST0179,Samsung,Samsung Gaming M1,Gaming,Apple M1,64GB,1TB SSD,15.6,Linux,62869.18,15,53438.8,3,160316.4,Debit Card,Hyderabad,2022-07-15,Processing,3.6
+ORD0953,CUST0082,Asus,Asus Budget i7,Budget,Intel i7,8GB,512GB SSD,17.3,Windows 10,45377.08,15,38570.52,2,77141.04,Credit Card,Mumbai,2022-04-02,Processing,4.3
+ORD0954,CUST0035,HP,HP Workstation Ryzen,Workstation,AMD Ryzen 5,32GB,512GB SSD,15.6,Windows 10,225945.04,10,203350.54,1,203350.54,Debit Card,Delhi,2023-07-08,Returned,2.9
+ORD0955,CUST0035,Dell,Dell Workstation i7,Workstation,Intel i7,16GB,2TB HDD,16.0,Linux,232136.74,5,220529.9,1,220529.9,Credit Card,Hyderabad,2024-04-26,Shipped,4.3
+ORD0956,CUST0011,HP,HP Budget Ryzen,Budget,AMD Ryzen 7,8GB,512GB SSD,17.3,Windows 10,27369.4,0,27369.4,2,54738.8,EMI,Mumbai,2023-03-28,Cancelled,3.8
+ORD0957,CUST0090,Lenovo,Lenovo Business i3,Business,Intel i3,32GB,512GB SSD,14.0,Windows 10,108935.06,10,98041.55,3,294124.65,Cash on Delivery,Delhi,2023-05-26,Shipped,3.1
+ORD0958,CUST0207,Lenovo,Lenovo Workstation i3,Workstation,Intel i3,4GB,1TB HDD,14.0,Windows 11,128824.42,20,103059.54,2,206119.08,EMI,Ahmedabad,2024-07-22,Returned,3.9
+ORD0959,CUST0189,Acer,Acer Workstation M1,Workstation,Apple M1,16GB,2TB HDD,16.0,Windows 10,165535.93,15,140705.54,1,140705.54,UPI,Delhi,2022-01-26,Returned,2.7
+ORD0960,CUST0303,MSI,MSI Budget M1,Budget,Apple M1,16GB,1TB SSD,13.3,macOS,34616.65,0,34616.65,1,34616.65,Cash on Delivery,Bangalore,2022-11-14,Processing,3.6
+ORD0961,CUST0213,MSI,MSI Business i7,Business,Intel i7,4GB,512GB SSD,16.0,macOS,78942.07,15,67100.76,3,201302.28,Credit Card,Chennai,2022-06-15,Shipped,3.7
+ORD0962,CUST0283,HP,HP Ultrabook Ryzen,Ultrabook,AMD Ryzen 7,4GB,1TB SSD,16.0,Linux,138704.65,15,117898.95,1,117898.95,Net Banking,Mumbai,2023-05-20,Cancelled,4.6
+ORD0963,CUST0013,HP,HP Ultrabook Ryzen,Ultrabook,AMD Ryzen 7,8GB,1TB SSD,17.3,Windows 10,51105.62,0,51105.62,1,51105.62,EMI,Chennai,2024-12-24,Returned,3.2
+ORD0964,CUST0453,Acer,Acer Gaming M2,Gaming,Apple M2,32GB,1TB SSD,17.3,Linux,108569.6,10,97712.64,2,195425.28,Net Banking,Ahmedabad,2024-01-12,Cancelled,4.0
+ORD0965,CUST0197,Dell,Dell Workstation i5,Workstation,Intel i5,8GB,1TB HDD,15.6,Linux,204346.47,25,153259.85,2,306519.7,UPI,Kolkata,2022-03-05,Shipped,2.7
+ORD0966,CUST0470,Dell,Dell Gaming Ryzen,Gaming,AMD Ryzen 5,4GB,512GB SSD,14.0,Linux,139701.28,15,118746.09,1,118746.09,Debit Card,Mumbai,2024-09-14,Delivered,3.1
+ORD0967,CUST0416,Lenovo,Lenovo Gaming Ryzen,Gaming,AMD Ryzen 5,32GB,256GB SSD,14.0,Linux,188118.76,5,178712.82,3,536138.46,UPI,Pune,2022-02-16,Cancelled,4.2
+ORD0968,CUST0169,Asus,Asus Workstation Ryzen,Workstation,AMD Ryzen 7,16GB,2TB HDD,14.0,macOS,217052.12,5,206199.51,1,206199.51,EMI,Hyderabad,2023-01-27,Cancelled,3.7
+ORD0969,CUST0259,MSI,MSI Gaming Ryzen,Gaming,AMD Ryzen 5,16GB,256GB SSD,14.0,Windows 10,178228.35,5,169316.93,1,169316.93,UPI,Kolkata,2022-03-15,Cancelled,4.2
+ORD0970,CUST0418,MSI,MSI Workstation Ryzen,Workstation,AMD Ryzen 7,16GB,256GB SSD,14.0,Windows 10,185919.88,25,139439.91,1,139439.91,Net Banking,Bangalore,2022-06-25,Cancelled,3.6
+ORD0971,CUST0121,Samsung,Samsung Gaming Ryzen,Gaming,AMD Ryzen 7,16GB,256GB SSD,15.6,Windows 10,128112.79,15,108895.87,2,217791.74,UPI,Chennai,2023-04-19,Returned,3.6
+ORD0972,CUST0220,Lenovo,Lenovo Ultrabook i7,Ultrabook,Intel i7,64GB,1TB SSD,17.3,Linux,135319.86,0,135319.86,1,135319.86,Net Banking,Delhi,2022-12-03,Shipped,2.9
+ORD0973,CUST0045,Dell,Dell Gaming M2,Gaming,Apple M2,8GB,256GB SSD,14.0,macOS,197718.15,10,177946.33,3,533838.99,Credit Card,Bangalore,2023-12-22,Processing,4.2
+ORD0974,CUST0150,Acer,Acer Gaming i3,Gaming,Intel i3,64GB,256GB SSD,13.3,Windows 11,175000.17,5,166250.16,1,166250.16,EMI,Delhi,2022-08-13,Returned,3.2
+ORD0975,CUST0146,Asus,Asus Business i5,Business,Intel i5,32GB,2TB HDD,15.6,Windows 10,91477.12,25,68607.84,3,205823.52,Credit Card,Kolkata,2024-08-04,Processing,3.1
+ORD0976,CUST0108,Lenovo,Lenovo Budget M2,Budget,Apple M2,16GB,2TB HDD,15.6,macOS,39604.68,15,33663.98,2,67327.96,Debit Card,Ahmedabad,2023-04-26,Shipped,4.2
+ORD0977,CUST0171,Lenovo,Lenovo Gaming i5,Gaming,Intel i5,4GB,2TB HDD,13.3,Windows 10,75074.43,15,63813.27,1,63813.27,Cash on Delivery,Pune,2022-12-05,Returned,3.2
+ORD0978,CUST0099,Apple,Apple Budget M1,Budget,Apple M1,32GB,256GB SSD,17.3,macOS,48123.09,5,45716.94,2,91433.88,UPI,Delhi,2023-01-21,Delivered,2.9
+ORD0979,CUST0217,Dell,Dell Ultrabook M1,Ultrabook,Apple M1,8GB,1TB HDD,16.0,Linux,128372.48,10,115535.23,2,231070.46,Cash on Delivery,Pune,2024-06-05,Returned,4.9
+ORD0980,CUST0254,Lenovo,Lenovo Gaming i7,Gaming,Intel i7,16GB,1TB HDD,13.3,Linux,182572.93,10,164315.64,1,164315.64,UPI,Chennai,2022-03-02,Shipped,3.8
+ORD0981,CUST0171,MSI,MSI Gaming i3,Gaming,Intel i3,16GB,512GB SSD + 1TB HDD,15.6,macOS,107205.17,0,107205.17,2,214410.34,Cash on Delivery,Hyderabad,2022-09-25,Returned,3.0
+ORD0982,CUST0171,MSI,MSI Workstation i9,Workstation,Intel i9,32GB,512GB SSD + 1TB HDD,13.3,Linux,243904.23,20,195123.38,3,585370.14,Credit Card,Kolkata,2023-09-10,Returned,2.6
+ORD0983,CUST0437,HP,HP Budget M1,Budget,Apple M1,32GB,2TB HDD,17.3,Windows 10,47692.69,20,38154.15,1,38154.15,Credit Card,Chennai,2023-05-15,Returned,4.7
+ORD0984,CUST0039,Asus,Asus Budget Ryzen,Budget,AMD Ryzen 5,4GB,2TB HDD,14.0,Windows 11,26654.03,15,22655.93,1,22655.93,UPI,Kolkata,2023-01-13,Delivered,2.6
+ORD0985,CUST0336,Asus,Asus Workstation i3,Workstation,Intel i3,32GB,2TB HDD,14.0,macOS,212544.72,5,201917.48,2,403834.96,Debit Card,Mumbai,2023-12-18,Cancelled,2.9
+ORD0986,CUST0213,HP,HP Ultrabook i9,Ultrabook,Intel i9,32GB,256GB SSD,13.3,Windows 10,143108.2,25,107331.15,2,214662.3,Debit Card,Kolkata,2023-11-06,Shipped,4.2
+ORD0987,CUST0395,Lenovo,Lenovo Ultrabook i5,Ultrabook,Intel i5,16GB,1TB SSD,17.3,Windows 11,57622.58,5,54741.45,1,54741.45,UPI,Bangalore,2022-01-28,Delivered,2.7
+ORD0988,CUST0181,Samsung,Samsung Ultrabook i5,Ultrabook,Intel i5,64GB,2TB HDD,16.0,Windows 11,98124.19,20,78499.35,2,156998.7,Debit Card,Kolkata,2023-02-26,Shipped,4.5
+ORD0989,CUST0175,Asus,Asus Gaming i5,Gaming,Intel i5,4GB,512GB SSD,14.0,macOS,82447.58,25,61835.68,3,185507.04,Net Banking,Kolkata,2024-08-07,Delivered,3.4
+ORD0990,CUST0235,MSI,MSI Business i7,Business,Intel i7,8GB,2TB HDD,16.0,Windows 11,118090.98,25,88568.24,1,88568.24,Net Banking,Pune,2023-11-27,Processing,3.9
+ORD0991,CUST0004,Apple,Apple Gaming i3,Gaming,Intel i3,32GB,512GB SSD,13.3,macOS,62396.99,25,46797.74,2,93595.48,UPI,Ahmedabad,2023-06-21,Delivered,4.4
+ORD0992,CUST0017,Lenovo,Lenovo Gaming i5,Gaming,Intel i5,64GB,512GB SSD,16.0,Linux,137501.91,20,110001.53,3,330004.59,Cash on Delivery,Pune,2022-06-25,Shipped,4.1
+ORD0993,CUST0144,Asus,Asus Workstation M1,Workstation,Apple M1,16GB,256GB SSD,13.3,Windows 11,239638.26,25,179728.7,1,179728.7,UPI,Kolkata,2023-05-23,Delivered,5.0
+ORD0994,CUST0477,Acer,Acer Gaming M2,Gaming,Apple M2,16GB,512GB SSD + 1TB HDD,15.6,Linux,63182.51,10,56864.26,2,113728.52,EMI,Delhi,2022-12-06,Processing,4.7
+ORD0995,CUST0390,HP,HP Gaming Ryzen,Gaming,AMD Ryzen 5,16GB,1TB SSD,13.3,Windows 10,140697.59,20,112558.07,1,112558.07,EMI,Delhi,2023-01-08,Returned,3.3
+ORD0996,CUST0071,Asus,Asus Workstation Ryzen,Workstation,AMD Ryzen 5,4GB,1TB HDD,13.3,macOS,236202.51,15,200772.13,1,200772.13,Credit Card,Delhi,2023-06-22,Returned,4.4
+ORD0997,CUST0087,Dell,Dell Gaming M2,Gaming,Apple M2,4GB,1TB HDD,15.6,Linux,135875.02,10,122287.52,1,122287.52,Debit Card,Delhi,2022-09-19,Delivered,2.7
+ORD0998,CUST0398,Samsung,Samsung Business i7,Business,Intel i7,8GB,512GB SSD + 1TB HDD,17.3,Windows 10,119171.75,0,119171.75,3,357515.25,Debit Card,Ahmedabad,2024-05-17,Returned,4.5
+ORD0999,CUST0297,Apple,Apple Gaming M1,Gaming,Apple M1,8GB,2TB HDD,16.0,Windows 10,175503.55,10,157953.2,2,315906.4,UPI,Hyderabad,2024-07-05,Shipped,3.5
+ORD1000,CUST0417,HP,HP Budget Ryzen,Budget,AMD Ryzen 5,64GB,1TB HDD,13.3,Windows 11,32166.35,5,30558.03,3,91674.09,Cash on Delivery,Delhi,2022-12-09,Shipped,3.9
